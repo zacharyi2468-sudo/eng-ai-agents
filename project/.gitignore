@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+lake/
+show/
+build.log
+history.sqlite
+findings_draft.md
