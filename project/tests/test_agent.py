@@ -64,7 +64,7 @@ def make_paper(path: Path, second: bool = False):
     pdf.text(60, 80, "Table 1: Success rates (%) on LIBERO.")
     pdf.text(330, 80, "Table 2: WidowX real-world success (%).")
     rows = [("Method", "Spatial", "Long"), ("Octo", "78.9", "51.1" if not second else "44.0"), ("Ours", "84.7", "53.7")]
-    right = [("Method", "Tasks"), ("Octo", "29.0"), ("Ours", "70.6")]
+    right = [("Method", "Tasks"), ("Octo", "29.0"), ("Ours", "70.6±2.1")]
     for n, (a, b, c) in enumerate(rows):
         pdf.text(60, 100 + 14 * n, a)
         pdf.text(150, 100 + 14 * n, b)
@@ -315,3 +315,43 @@ def test_a_model_run_that_fails_is_a_clear_message(project, monkeypatch, capsys)
     monkeypatch.setattr(ask, "answer", fails)
     assert kdb(project, "ask", "What is OpenVLA?") == 1
     assert "the model run failed" in capsys.readouterr().err
+
+
+def test_repair_moves_word_boxes_to_value_boxes(project, monkeypatch):
+    import importlib.util
+
+    from kdb_tools.actions.objects import UpsertObjects
+    from kdbagent import registry as R
+
+    pdf = project / "kdb" / "papers" / "2406.09246.pdf"
+    model, _ = scripted(first_paper_output(pdf))
+    monkeypatch.setattr("kdbagent.llm.model_from", lambda server: model)
+    monkeypatch.setattr("kdbagent.llm.check_usage", lambda result, est: None)
+    assert kdb(project, "ingest", str(pdf)) == 0
+    # make the 70.6 row look like an old ingest: its bbox is the whole word "70.6±2.1"
+    ctx = KL.open_context(project / "kdb.toml", project / "kdb")
+    try:
+        row = next(r for r in R.rows(ctx, "results") if r["value"] == 70.6)
+        view = P.read_pdf(pdf)[1]
+        seg = next(s for s in view.segments if "70.6" in s.text)
+        word = next(w for w in seg.words if w.text.startswith("70.6"))
+        ev = row["evidence"]
+        ev[0]["bbox"] = [round(word.x0, 2), round(view.height - word.bottom, 2), round(word.x1, 2),
+                         round(view.height - word.top, 2)]
+        params = {"class_iri": R.CLASS["results"], "rows": [{"iri": row["iri"], "evidence": ev}]}
+        UpsertObjects().submit(ctx, params, UpsertObjects().dry_run(ctx, params))
+        g = G.ground(project / "kdb", lake=ctx.lake, store=ctx.store)
+        assert any(f.rule == "ground.highlight" for f in g.findings)
+    finally:
+        ctx.lake.close()
+    spec = importlib.util.spec_from_file_location("repair", STARTER / "scripts" / "repair_highlights.py")
+    repair = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(repair)
+    monkeypatch.setattr(repair, "ROOT", project)
+    assert repair.main() == 0
+    ctx = KL.open_context(project / "kdb.toml", project / "kdb")
+    try:
+        g = G.ground(project / "kdb", lake=ctx.lake, store=ctx.store)
+        assert [f for f in g.findings if f.level == "error"] == [], g.findings
+    finally:
+        ctx.lake.close()

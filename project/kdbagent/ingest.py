@@ -21,6 +21,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Literal
@@ -352,14 +353,22 @@ def ingest(ctx: Context, pdf: Path, agent, context: int, pages_per_chunk: int = 
     for pages in plan:
         deps = ChunkDeps(paper.pdf, pages, views, terms, pending)
         prompt = prompt_for(paper, title, pages, views, reg, presented)
-        try:
-            out = extract(agent, deps, prompt, context, log)
-        except Exception as e:  # one bad chunk must not lose the paper
-            from pydantic_ai.exceptions import UnexpectedModelBehavior
-            if not isinstance(e, UnexpectedModelBehavior):
-                raise
-            log(f"  pages {pages}: the model gave no usable answer ({e}); skipped")
-            out = ChunkFacts()
+        out = None
+        for attempt in range(3):
+            try:
+                out = extract(agent, deps, prompt, context, log)
+                break
+            except Exception as e:  # one bad chunk must not lose the paper
+                from pydantic_ai.exceptions import UnexpectedModelBehavior
+                if not isinstance(e, UnexpectedModelBehavior):
+                    raise
+                first = str(e).splitlines()[0][:160]
+                if attempt < 2:
+                    log(f"  pages {pages}: the model gave no usable answer ({first}); trying again")
+                    time.sleep(20 * (attempt + 1))
+                else:
+                    log(f"  pages {pages}: the model gave no usable answer ({first}); skipped")
+        out = out or ChunkFacts()
         for t in out.new_terms:
             pending.add(T.normalize_name(t.label))
         for m in out.models + out.datasets:
@@ -422,8 +431,10 @@ class Writer:
         text, bbox = found
         with pdfplumber.open(self.paper.pdf) as doc:
             spans = find_quote(doc.pages[page - 1], text)
-        if not any(_inside(s, bbox) for s in spans):
+        span = next((s for s in spans if _inside(s, bbox)), None)
+        if span is None:
             return None
+        bbox = [round(v, 2) for v in span]  # the value's own box, not its word's ("84.7" in "84.7±1.2")
         if comment:
             self.marks.append((page, text, comment, bbox))
         return {"sha256": self.paper.sha256, "page": page, "bbox": bbox, "value": text}
@@ -436,8 +447,10 @@ class Writer:
         text, bbox = found
         with pdfplumber.open(self.paper.pdf) as doc:
             spans = find_quote(doc.pages[page - 1], text, allow_gaps=True)
-        if not any(_inside(s, bbox) for s in spans):
+        span = next((s for s in spans if _inside(s, bbox)), None)
+        if span is None:
             return None
+        bbox = [round(v, 2) for v in span]
         self.marks.append((page, text, comment, bbox))
         return {"sha256": self.paper.sha256, "page": page, "bbox": bbox, "value": text}
 
