@@ -12,6 +12,7 @@ papers:
   2308x12952: '2308.12952'
   2310x08864: '2310.08864'
   2403x12945: '2403.12945'
+  2212x06817: '2212.06817'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -306,3 +307,165 @@ terms:
         introducing distractor objects or switching the manipulated object.
   broader:
   - droid-real-world-evaluation
+- slug: rt-1-training-evaluation
+  kind: benchmarks
+  pref_label: RT-1 training evaluation
+  alt_labels:
+  - RT-1 training set evaluation
+  scope:
+  - text: Evaluation of RT-1 on the 700+ training instructions from its own dataset,
+      measuring success rate on seen tasks.
+    quote:
+      paper: 2212x06817
+      page: 2
+      text: RT-1 can perform over 700 training instructions at 97% success rate, and
+        can generalize to new tasks, distractors, and backgrounds 25%, 36% and 18%
+        better than the next best baseline, respectively.
+- slug: everyday-robots-kitchen-evaluation
+  kind: benchmarks
+  pref_label: Everyday Robots kitchen evaluation
+  alt_labels:
+  - Kitchen1
+  - Kitchen2
+  - training kitchen
+  scope:
+  - text: Real-world evaluation in two office kitchens (Kitchen1, Kitchen2) and a
+      simulated training kitchen, testing generalization across lighting, background,
+      and geometry variations.
+    quote:
+      paper: 2212x06817
+      page: 4
+      text: We evaluate the performance of our policies across these different environments,
+        measuring the policy's performance and ability to generalize.
+  broader:
+  - real-world-evaluation
+- slug: classroom-eval
+  kind: benchmarks
+  pref_label: Classroom eval
+  alt_labels: []
+  scope:
+  - text: Evaluation on the original RT-1 tasks in a classroom environment, measuring
+      retention of learned skills when adding new data.
+    quote:
+      paper: 2212x06817
+      page: 12
+      text: we refer to as the standard “Classroom eval”, as well as the performance
+        on the newly constructed tasks that reflect the bin-picking setup present
+        in the Kuka data, which we refer to as the “Bin-picking eval”
+  broader:
+  - google-robot-real-world-evaluation
+- slug: bin-picking-eval
+  kind: benchmarks
+  pref_label: Bin-picking eval
+  alt_labels: []
+  scope:
+  - text: Evaluation on bin-picking tasks transferred from Kuka IIWA data to Everyday
+      Robots, testing cross-embodiment generalization.
+    quote:
+      paper: 2212x06817
+      page: 12
+      text: we refer to as the standard “Classroom eval”, as well as the performance
+        on the newly constructed tasks that reflect the bin-picking setup present
+        in the Kuka data, which we refer to as the “Bin-picking eval”
+  broader:
+  - google-robot-real-world-evaluation
+- slug: rt-1-generalization-evaluation
+  kind: benchmarks
+  pref_label: RT-1 Generalization Evaluation
+  alt_labels: []
+  scope:
+  - text: A benchmark suite measuring RT-1's success rates on seen tasks, all unseen
+      tasks, and robustness to distractors, background changes, and unseen objects/environments
+      under varying data quantity and diversity.
+    quote:
+      paper: 2212x06817
+      page: 14
+      text: In Table 7 we show the performance, generalization, and robustness of
+        RT-1 as we decrease the dataset size (% data) and the dataset diversity (%
+        tasks).
+- slug: data-quantity-ablation
+  kind: benchmarks
+  pref_label: Data Quantity Ablation
+  alt_labels:
+  - Smaller Data
+  scope:
+  - text: An ablation suite where dataset size is reduced (51%, 37%, 22% of data)
+      while keeping task diversity at 100%.
+    quote:
+      paper: 2212x06817
+      page: 14
+      text: Smaller Data
+  broader:
+  - rt-1-generalization-evaluation
+- slug: data-diversity-ablation
+  kind: benchmarks
+  pref_label: Data Diversity Ablation
+  alt_labels:
+  - Narrower Data
+  scope:
+  - text: An ablation suite where task diversity is reduced (75% of tasks) while keeping
+      dataset size at 97%.
+    quote:
+      paper: 2212x06817
+      page: 15
+      text: To create a narrow dataset, we remove the tasks with the least data, thus
+        keeping 97% of the overall data but only 75% of the tasks.
+  broader:
+  - rt-1-generalization-evaluation
+- slug: unseen-tasks-evaluation
+  kind: benchmarks
+  pref_label: Unseen Tasks evaluation
+  alt_labels:
+  - Unseen Instructions evaluation
+  scope:
+  - text: An evaluation benchmark where 53 task instructions are held out from training
+      to test generalization to unseen language instructions while keeping objects
+      and skills familiar.
+    quote:
+      paper: 2212x06817
+      page: 25
+      text: For the "Unseen Tasks" evaluation, we exclude a total of 53 tasks during
+        training.
+- slug: classroom-evaluation
+  kind: benchmarks
+  pref_label: Classroom evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation benchmark on the Everyday Robots manipulator in
+      a classroom-like environment, testing pick-and-place skills.
+    quote:
+      paper: 2212x06817
+      page: 28
+      text: classroom evaluation performance and results in almost a 2x improvement
+        in generalization to the
+  broader:
+  - real-world-evaluation
+- slug: bin-picking-evaluation
+  kind: benchmarks
+  pref_label: Bin-picking evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation benchmark on the Everyday Robots manipulator testing
+      bin-picking generalization, similar to the Kuka data collection setup.
+    quote:
+      paper: 2212x06817
+      page: 28
+      text: Bin-picking evaluation (that is similar to the setup in the Kuka data)
+        on the Everyday Robots ma-
+  broader:
+  - real-world-evaluation
+- slug: saycan-long-horizon-tasks
+  kind: benchmarks
+  pref_label: SayCan long-horizon tasks
+  alt_labels:
+  - SayCan evaluation
+  scope:
+  - text: A long-horizon manipulation benchmark using the SayCan framework with natural
+      language instructions in kitchen environments, evaluating planning and execution
+      success rates.
+    quote:
+      paper: 2212x06817
+      page: 29
+      text: SayCan style long horizon tasks in Kitchen1 and Kitchen2.
+  broader:
+  - real-world-evaluation

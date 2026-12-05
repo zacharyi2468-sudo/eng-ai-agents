@@ -1,12 +1,19 @@
 # Robotics extensions ontology
 
 * [About this ontology](ontology.md) - what it covers and what it extends
+* [Bin-picking eval](benchmarks/bin-picking-eval.md) - a term
+* [Bin-picking evaluation](benchmarks/bin-picking-evaluation.md) - a term
 * [BridgeData V2 real-world evaluation](benchmarks/bridgedata-v2-real-world-evaluation.md) - a term
 * [CALVIN LH-MTLC](benchmarks/calvin-lh-mtlc.md) - a term
 * [CALVIN MTLC](benchmarks/calvin-mtlc.md) - a term
 * [CALVIN Single Environment](benchmarks/calvin-single-environment.md) - a term
+* [Classroom eval](benchmarks/classroom-eval.md) - a term
+* [Classroom evaluation](benchmarks/classroom-evaluation.md) - a term
+* [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
+* [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
 * [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
+* [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
 * [in-distribution](benchmarks/in-distribution.md) - a term
@@ -15,6 +22,10 @@
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
 * [out-of-distribution](benchmarks/out-of-distribution.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
+* [RT-1 Generalization Evaluation](benchmarks/rt-1-generalization-evaluation.md) - a term
+* [RT-1 training evaluation](benchmarks/rt-1-training-evaluation.md) - a term
+* [SayCan long-horizon tasks](benchmarks/saycan-long-horizon-tasks.md) - a term
+* [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Robot arm texture](perturbations/robot-arm-texture.md) - a term
