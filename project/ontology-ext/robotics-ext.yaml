@@ -8,6 +8,7 @@ extends:
 papers:
   2306x03310: '2306.03310'
   2112x03227: '2112.03227'
+  2405x05941: '2405.05941'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -108,3 +109,85 @@ terms:
         poorly on CALVIN's long-horizon tasks
   broader:
   - robotics/benchmarks/calvin
+- slug: google-robot-real-world-evaluation
+  kind: benchmarks
+  pref_label: Google Robot real-world evaluation
+  alt_labels:
+  - Google Robot tasks
+  - Google Robot evaluation
+  scope:
+  - text: The set of real-world robot manipulation tasks performed on the Google Robot
+      platform, including Pick Coke Can, Move Near, Open/Close Drawer, and Open Drawer
+      and Place Apple.
+    quote:
+      paper: 2405x05941
+      page: 7
+      text: For evaluations in the Google Robot environments, we additionally use
+        a number of RT-1 [6] checkpoints at various stages of training
+  broader:
+  - robotics/benchmarks/simpler
+- slug: robot-arm-texture
+  kind: perturbations
+  pref_label: Robot arm texture
+  alt_labels:
+  - Arm texture
+  - Robot arm texture variation
+  scope:
+  - text: A distribution shift where the visual appearance (texture/color) of the
+      robot arm is changed in simulation or real world, e.g., by wrapping the arm
+      with gift wrapping paper.
+    quote:
+      paper: 2405x05941
+      page: 9
+      text: Octo-Base is particularly sensitive to changes in the simulated robot
+        arm textures.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: table-texture
+  kind: perturbations
+  pref_label: Table texture
+  alt_labels:
+  - Table surface texture
+  - Table color and pattern
+  scope:
+  - text: A distribution shift where the visual texture of the table surface is changed,
+      including solid colors and patterned textures.
+    quote:
+      paper: 2405x05941
+      page: 9
+      text: when varying the table texture in our real-world evaluations, we find
+        that both policies are more robust to unseen solid table colors than unseen
+        patterned table textures (4% vs 25% performance decrease on average).
+  broader:
+  - robotics/perturbations/perturbation
+- slug: distractors
+  kind: perturbations
+  pref_label: Distractors
+  alt_labels:
+  - Visual distractors
+  - Background clutter
+  scope:
+  - text: A distribution shift where additional visual clutter or distractor objects
+      are placed in the scene, altering the visual background without affecting the
+      task geometry.
+    quote:
+      paper: 2405x05941
+      page: 8
+      text: 'controlled experiments along five distribution shift axes inspired by
+        Xie et al. [69]: background, lighting, distractors, table texture, and robot
+        camera pose.'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: real-world-evaluation
+  kind: benchmarks
+  pref_label: Real-world evaluation
+  alt_labels:
+  - Real Eval
+  scope:
+  - text: The real-world evaluation of robot manipulation policies on physical Google
+      Robot and WidowX setups.
+    quote:
+      paper: 2405x05941
+      page: 19
+      text: Real-world and SAPIEN evaluation results across different policies on
+        Google Robot tasks.
