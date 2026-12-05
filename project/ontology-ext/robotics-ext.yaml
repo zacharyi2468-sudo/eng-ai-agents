@@ -11,6 +11,7 @@ papers:
   2405x05941: '2405.05941'
   2308x12952: '2308.12952'
   2310x08864: '2310.08864'
+  2403x12945: '2403.12945'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -264,3 +265,44 @@ terms:
       text: We first conduct the same evaluation of generalization properties as proposed
         in [9], testing for the ability to manipulate unseen objects in unseen environments
         and against unseen backgrounds.
+- slug: droid-real-world-evaluation
+  kind: benchmarks
+  pref_label: DROID real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation of policies trained on DROID across 6 tasks and
+      4 locations including labs, offices, and households.
+    quote:
+      paper: 2403x12945
+      page: 2
+      text: In experiments across 6 tasks and 4 locations, from labs
+  broader:
+  - real-world-evaluation
+- slug: in-distribution
+  kind: benchmarks
+  pref_label: in-distribution
+  alt_labels: []
+  scope:
+  - text: Evaluation setting that reflects the distribution of tasks in the in-domain
+      demonstrations with noise added to the initial robot and object positions.
+    quote:
+      paper: 2403x12945
+      page: 8
+      text: 'we evaluate each task and method in two settings: “in-distribution,”'
+  broader:
+  - droid-real-world-evaluation
+- slug: out-of-distribution
+  kind: benchmarks
+  pref_label: out-of-distribution
+  alt_labels:
+  - OOD
+  scope:
+  - text: Evaluation setting that tests policy robustness by introducing distractor
+      objects, novel objects, or camera shifts.
+    quote:
+      paper: 2403x12945
+      page: 8
+      text: and “out-of-distribution” (OOD), which tests policy robustness e.g., by
+        introducing distractor objects or switching the manipulated object.
+  broader:
+  - droid-real-world-evaluation

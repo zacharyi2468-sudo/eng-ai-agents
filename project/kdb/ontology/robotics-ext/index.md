@@ -5,12 +5,15 @@
 * [CALVIN LH-MTLC](benchmarks/calvin-lh-mtlc.md) - a term
 * [CALVIN MTLC](benchmarks/calvin-mtlc.md) - a term
 * [CALVIN Single Environment](benchmarks/calvin-single-environment.md) - a term
+* [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
+* [in-distribution](benchmarks/in-distribution.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
+* [out-of-distribution](benchmarks/out-of-distribution.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
