@@ -13,6 +13,7 @@ papers:
   2310x08864: '2310.08864'
   2403x12945: '2403.12945'
   2212x06817: '2212.06817'
+  2307x15818: '2307.15818'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -469,3 +470,143 @@ terms:
       text: SayCan style long horizon tasks in Kitchen1 and Kitchen2.
   broader:
   - real-world-evaluation
+- slug: language-table-simulation
+  kind: benchmarks
+  pref_label: Language-Table simulation
+  alt_labels:
+  - Language-Table benchmark
+  - Language-Table
+  scope:
+  - text: A simulated benchmark for language-conditioned tabletop manipulation tasks,
+      used to evaluate policy performance in simulation.
+    quote:
+      paper: 2307x15818
+      page: 8
+      text: we leverage the open-source Language-Table simulation environment from
+        Lynch et al. (2022)
+- slug: language-table-simulated-robot
+  kind: embodiments
+  pref_label: Language-Table simulated robot
+  alt_labels:
+  - Language-Table robot
+  scope:
+  - text: A simulated robot used in the Language-Table environment for tabletop manipulation
+      tasks such as pushing and pick-and-place.
+    quote:
+      paper: 2307x15818
+      page: 8
+      text: simulation with a different robot
+- slug: unseen-objects-easy
+  kind: perturbations
+  pref_label: Unseen objects (Easy)
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where objects not seen during training are presented
+      in an easy difficulty setting.
+    quote:
+      paper: 2307x15818
+      page: 23
+      text: Overall performance of two instantiations of RT-2 and baselines across
+        seen training tasks as well as unseen evaluations measuring generalization
+        to novel objects, novel backgrounds, and novel environments.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: unseen-backgrounds-hard
+  kind: perturbations
+  pref_label: Unseen backgrounds (Hard)
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where background textures or scenes not seen during
+      training are presented in a hard difficulty setting.
+    quote:
+      paper: 2307x15818
+      page: 23
+      text: Overall performance of two instantiations of RT-2 and baselines across
+        seen training tasks as well as unseen evaluations measuring generalization
+        to novel objects, novel backgrounds, and novel environments.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: unseen-backgrounds-easy
+  kind: perturbations
+  pref_label: Unseen backgrounds (Easy)
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where background textures or scenes not seen during
+      training are presented in an easy difficulty setting.
+    quote:
+      paper: 2307x15818
+      page: 23
+      text: Overall performance of two instantiations of RT-2 and baselines across
+        seen training tasks as well as unseen evaluations measuring generalization
+        to novel objects, novel backgrounds, and novel environments.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: unseen-environments-hard
+  kind: perturbations
+  pref_label: Unseen environments (Hard)
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where entire environment configurations not seen during
+      training are presented in a hard difficulty setting.
+    quote:
+      paper: 2307x15818
+      page: 23
+      text: Overall performance of two instantiations of RT-2 and baselines across
+        seen training tasks as well as unseen evaluations measuring generalization
+        to novel objects, novel backgrounds, and novel environments.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: unseen-environments-easy
+  kind: perturbations
+  pref_label: Unseen environments (Easy)
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where entire environment configurations not seen during
+      training are presented in an easy difficulty setting.
+    quote:
+      paper: 2307x15818
+      page: 23
+      text: Overall performance of two instantiations of RT-2 and baselines across
+        seen training tasks as well as unseen evaluations measuring generalization
+        to novel objects, novel backgrounds, and novel environments.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: symbol-understanding
+  kind: benchmarks
+  pref_label: Symbol Understanding
+  alt_labels: []
+  scope:
+  - text: Suite of emergent evaluation tasks testing the robot's ability to interpret
+      and act on symbolic instructions.
+    quote:
+      paper: 2307x15818
+      page: 24
+      text: Table 5 | Performance of RT-2 and baselines on quantitative emergent evaluations.
+  broader:
+  - emergent-skills-evaluation
+- slug: reasoning
+  kind: benchmarks
+  pref_label: Reasoning
+  alt_labels: []
+  scope:
+  - text: Suite of emergent evaluation tasks testing the robot's reasoning capabilities
+      including math, logo recognition, nutrition, and color/multilingual understanding.
+    quote:
+      paper: 2307x15818
+      page: 24
+      text: Table 5 | Performance of RT-2 and baselines on quantitative emergent evaluations.
+  broader:
+  - emergent-skills-evaluation
+- slug: person-recognition
+  kind: benchmarks
+  pref_label: Person Recognition
+  alt_labels: []
+  scope:
+  - text: Suite of emergent evaluation tasks testing the robot's ability to recognize
+      and act towards specific people or person attributes.
+    quote:
+      paper: 2307x15818
+      page: 24
+      text: Table 5 | Performance of RT-2 and baselines on quantitative emergent evaluations.
+  broader:
+  - emergent-skills-evaluation
