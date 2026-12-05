@@ -1,0 +1,51 @@
+# Copy to kdb.toml. Any OpenAI-compatible server works; at grading time we point this at ours.
+# Never write an API key here: api_key_env names the environment variable that holds it.
+
+# OpenRouter, free model (ids end in :free). Pick one that supports tool calling at
+# https://openrouter.ai/models?q=free&supported_parameters=tools and paste its id below.
+base_url = "https://openrouter.ai/api/v1"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+api_key_env = "OPENROUTER_API_KEY"
+context = 65536                          # the model's context, in tokens (at most what the model page says)
+min_interval = 3.2                       # seconds between requests: free models allow 20 per minute
+max_retries = 8                          # retries on 429 / 5xx, honouring Retry-After
+pages_per_chunk = 3                      # PDF pages per extraction call
+# output_mode = "prompted"               # only for a model that cannot call tools
+# reasoning_effort = "none"              # for a model that reasons by default (such as Gemma 4)
+ask_request_limit = 12                   # model requests one question may use
+# ask_token_budget = 60000               # total tokens one question may use
+
+# A local server instead (Ollama shown; llama.cpp, vLLM, SGLang and LM Studio serve the same API):
+# base_url = "http://localhost:11434/v1"
+# model = "gemma4:31b-it-qat"
+# context = 32768
+# reasoning_effort = "none"
+# min_interval = 0
+
+# Your lake. `kdb lake init --team <team>` adds this table below, local by default: a catalog file
+# and a data folder next to this file. Keep the model settings above it.
+#
+# [lake]
+# catalog = "lake/catalog.ducklake"
+# data_path = "lake/data/"
+# team = "team-7"
+# iri_base = "https://data.aegean.ai/vla/team-7/"
+#
+# To keep the data in RustFS instead (S3 storage on your own machine), decide before your first
+# lake init. Write the [lake] table yourself with the lines above, but with data_path replaced by
+# the four lines below. The first lake init writes compose.yml and stops, because RustFS is not
+# running yet. Start it with `docker compose up -d` and run lake init again. key_env and
+# secret_env name environment variables, so the key is never written here. compose.yml uses
+# kdblocal and kdblocalsecret when the variables are not set; set them to the same values so kdb
+# can reach RustFS.
+# data_path = "s3://kdb/lake/"
+# s3_endpoint = "http://localhost:9000"
+# key_env = "RUSTFS_ACCESS_KEY"
+# secret_env = "RUSTFS_SECRET_KEY"
+
+[lake]
+# Written by `kdb lake init`. Paths are relative to this file. See kdb.toml.example for RustFS.
+catalog = "lake/catalog.ducklake"
+data_path = "lake/data/"
+team = "zai"
+iri_base = "https://data.aegean.ai/vla/zai/"

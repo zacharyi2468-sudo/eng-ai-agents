@@ -1,0 +1,17 @@
+# Log
+
+## 2026-12-05
+* **SeedOntology** (zack2468): seeded the core ontology, 25 pages written
+* **SeedOntology** (zack2468): seeded the vla ontology, 36 pages written
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/paper to table papers
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/model to table models
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/dataset to table datasets
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/trained-on to table trained_on
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/result to table results
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/contested to table contested
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/computation to table computations
+* **BindTable** (zack2468): bound https://kdb.aegean.ai/vla/classes/analysis to table analyses
+* **SeedOntology** (zack2468): seeded the datasets ontology, 8 pages written
+* **SeedOntology** (zack2468): seeded the robotics ontology, 31 pages written
+* **SeedOntology** (zack2468): seeded the vla-datasets ontology, 8 pages written
+* **SeedOntology** (zack2468): seeded the robotics-ext ontology, 4 pages written

@@ -451,8 +451,14 @@ class Writer:
 
         # 1. new terms, seeded before anything cites them
         terms = T.Terms.load(ctx.root)
+        # only terms a result actually uses (and the broader terms those need) go into the ontology
+        used = {T.normalize_name(getattr(r, c) or "") for r in all_.results for c in COND_KINDS}
+        wanted = [t for t in all_.new_terms
+                  if {T.normalize_name(x) for x in [t.label, *t.alt_labels]} & used]
+        parents = {T.normalize_name(t.broader or "") for t in wanted}
+        wanted += [t for t in all_.new_terms if t not in wanted and T.normalize_name(t.label) in parents]
         new = [T.NewTerm(t.kind, t.label.strip(), t.alt_labels, t.broader, t.quote, t.page, t.scope)
-               for t in all_.new_terms if t.label.strip()]
+               for t in wanted if t.label.strip()]
         if new:
             added = T.add_terms(ctx, self.project, terms, self.paper.arxiv_id, new)
             if added:

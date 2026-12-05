@@ -1,0 +1,53 @@
+domain: robotics-ext
+base_iri: https://kdb.aegean.ai/vla/zai/robotics-ext/
+title: Robotics extensions
+description: Terms team zai added to the seed ontology, each defined by a quote from
+  a library paper.
+extends:
+- robotics
+papers:
+  2306x03310: '2306.03310'
+terms:
+- slug: libero-100
+  kind: benchmarks
+  pref_label: LIBERO-100
+  alt_labels: []
+  scope:
+  - text: A suite of 100 tasks requiring transfer of entangled knowledge across diverse
+      objects, layouts, and backgrounds.
+    quote:
+      paper: 2306x03310
+      page: 2
+      text: 'LIBERO has four procedurally-generated task suites: LIBERO-SPATIAL, LIBERO-OBJECT,
+        and LIBERO-GOAL have 10 tasks each and require transferring knowledge about
+        spatial relationships, objects, and task goals; LIBERO-100 has 100 tasks and
+        requires the transfer of'
+  broader:
+  - robotics/benchmarks/libero
+- slug: lifelong-learning-in-decision-making-lldm
+  kind: benchmarks
+  pref_label: Lifelong learning in decision making (LLDM)
+  alt_labels:
+  - LLDM
+  scope:
+  - text: The problem setting of lifelong learning applied to decision-making tasks,
+      involving transfer of both declarative and procedural knowledge.
+    quote:
+      paper: 2306x03310
+      page: 2
+      text: To bridge this research gap, this paper introduces a new simulation benchmark,
+        LIfelong learning BEchmark on RObot manipulation tasks, LIBERO, to facilitate
+        the systematic study of lifelong learning in decision making (LLDM).
+- slug: libero-task-suites
+  kind: benchmarks
+  pref_label: LIBERO task suites
+  alt_labels: []
+  scope:
+  - text: LIBERO includes four task suites generated for benchmarking lifelong robot
+      learning, though their specific names are not given on this page.
+    quote:
+      paper: 2306x03310
+      page: 4
+      text: the four task suites we generate for benchmarking (Section 4.2)
+  broader:
+  - robotics/benchmarks/libero
