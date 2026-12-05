@@ -5,6 +5,10 @@
 * [ALOHA real-world evaluation](benchmarks/aloha-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
+* [Berkeley Bimanual](benchmarks/berkeley-bimanual.md) - a term
+* [Berkeley Coke](benchmarks/berkeley-coke.md) - a term
+* [Berkeley Insertion](benchmarks/berkeley-insertion.md) - a term
+* [Berkeley Pick-Up](benchmarks/berkeley-pick-up.md) - a term
 * [Bimanual Egg Beater real-world evaluation](benchmarks/bimanual-egg-beater-real-world-evaluation.md) - a term
 * [Bimanual Insertion](benchmarks/bimanual-insertion.md) - a term
 * [Bimanual Mat Unrolling real-world evaluation](benchmarks/bimanual-mat-unrolling-real-world-evaluation.md) - a term
@@ -31,6 +35,8 @@
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
+* [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
+* [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
 * [out-of-distribution](benchmarks/out-of-distribution.md) - a term
 * [Person Recognition](benchmarks/person-recognition.md) - a term
@@ -46,6 +52,7 @@
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
+* [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
 * [Thread Velcro](benchmarks/thread-velcro.md) - a term
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
@@ -54,6 +61,12 @@
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Multi-human demonstrations](perturbations/multi-human-demonstrations.md) - a term
+* [New action space (joint position control)](perturbations/new-action-space-joint-position-control.md) - a term
+* [New observation input (force-torque proprioception)](perturbations/new-observation-input-force-torque-proprioception.md) - a term
+* [New robot embodiment](perturbations/new-robot-embodiment.md) - a term
+* [Novel environment](perturbations/novel-environment.md) - a term
+* [Novel objects](perturbations/novel-objects.md) - a term
+* [Novel skill](perturbations/novel-skill.md) - a term
 * [Proficient-human demonstrations](perturbations/proficient-human-demonstrations.md) - a term
 * [Robot arm texture](perturbations/robot-arm-texture.md) - a term
 * [Seen objects, unseen environment](perturbations/seen-objects-unseen-environment.md) - a term

@@ -16,6 +16,7 @@ papers:
   2307x15818: '2307.15818'
   2304x13705: '2304.13705'
   2303x04137: '2303.04137'
+  2405x12213: '2405.12213'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -914,3 +915,173 @@ terms:
       text: For each task i (column) reported in Tab. 1, Tab. 2 and Tab. 4 (mh results
         ignored), we find the maximum performance for baseline methods max baseline
         i
+- slug: stanford-coffee
+  kind: benchmarks
+  pref_label: Stanford Coffee
+  alt_labels: []
+  scope:
+  - text: Long-horizon manipulation task (coffee making) evaluated on a Stanford robot,
+      testing multi-step reasoning.
+    quote:
+      paper: 2405x12213
+      page: 6
+      text: interactions (e.g., "WidowX BridgeV2"), long task horizons (e.g., "Stanford
+        Coffee") and precise manipulation (e.g.,
+- slug: berkeley-insertion
+  kind: benchmarks
+  pref_label: Berkeley Insertion
+  alt_labels:
+  - Berkeley Insert
+  - Berkeley Peg Insertion
+  scope:
+  - text: Finetuning evaluation adding force-torque observations for precise insertion
+      tasks on a Berkeley robot.
+    quote:
+      paper: 2405x12213
+      page: 6
+      text: observations (force-torque inputs for "Berkeley Peg Insertion"), action
+        spaces (joint position control in "Berkeley Pick-Up" and
+- slug: berkeley-pick-up
+  kind: benchmarks
+  pref_label: Berkeley Pick-Up
+  alt_labels: []
+  scope:
+  - text: Finetuning evaluation with joint position control action space for pick-up
+      tasks on a Berkeley robot.
+    quote:
+      paper: 2405x12213
+      page: 6
+      text: observations (force-torque inputs for "Berkeley Peg Insertion"), action
+        spaces (joint position control in "Berkeley Pick-Up" and
+- slug: berkeley-coke
+  kind: benchmarks
+  pref_label: Berkeley Coke
+  alt_labels: []
+  scope:
+  - text: Finetuning evaluation on a new robot embodiment (Berkeley Coke) not seen
+      during pretraining.
+    quote:
+      paper: 2405x12213
+      page: 6
+      text: '"Berkeley Bimanual") and new robot embodiments (e.g., "Berkeley Bimanual"
+        and "Berkeley Coke").'
+- slug: berkeley-bimanual
+  kind: benchmarks
+  pref_label: Berkeley Bimanual
+  alt_labels: []
+  scope:
+  - text: Finetuning evaluation on a new bimanual robot embodiment (Berkeley Bimanual)
+      not seen during pretraining.
+    quote:
+      paper: 2405x12213
+      page: 6
+      text: '"Berkeley Bimanual") and new robot embodiments (e.g., "Berkeley Bimanual"
+        and "Berkeley Coke").'
+- slug: octo-finetuning-evaluation
+  kind: benchmarks
+  pref_label: Octo Finetuning Evaluation
+  alt_labels:
+  - Table I Finetuning Evaluation
+  scope:
+  - text: A benchmark evaluating finetuning performance on six new robot domains using
+      100 target demonstrations each.
+    quote:
+      paper: 2405x12213
+      page: 7
+      text: 'TABLE I: Finetuning Evaluation. Octo enables data-efficient finetuning
+        to new domains and out-performs training from'
+- slug: octo-model-ablations
+  kind: benchmarks
+  pref_label: Octo Model Ablations
+  alt_labels:
+  - Table II Model Ablations
+  scope:
+  - text: An ablation benchmark evaluating model architecture, training data mixture,
+      training objective, and model scale on WidowX tasks.
+    quote:
+      paper: 2405x12213
+      page: 7
+      text: 'TABLE II: Model Ablations. We achieve best performance when using the
+        ViT architecture, diffusion action head, and wide training data mixture.'
+- slug: new-observation-input-force-torque-proprioception
+  kind: perturbations
+  pref_label: New observation input (force-torque proprioception)
+  alt_labels:
+  - Force-torque proprioception
+  scope:
+  - text: A perturbation where the robot receives force-torque sensor input not seen
+      during pretraining.
+    quote:
+      paper: 2405x12213
+      page: 7
+      text: ': New observation input (force-torque proprioception).'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: new-action-space-joint-position-control
+  kind: perturbations
+  pref_label: New action space (joint position control)
+  alt_labels:
+  - Joint position control
+  scope:
+  - text: A perturbation where the robot uses joint position control instead of end-effector
+      position control.
+    quote:
+      paper: 2405x12213
+      page: 7
+      text: ': New action space (joint position control).'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: new-robot-embodiment
+  kind: perturbations
+  pref_label: New robot embodiment
+  alt_labels:
+  - Unseen robot embodiment
+  scope:
+  - text: A perturbation where the policy is evaluated on robot morphologies not seen
+      during pretraining.
+    quote:
+      paper: 2405x12213
+      page: 7
+      text: and new robot embodiments ("Berkeley Coke" and "Berkeley Bimanual")
+  broader:
+  - robotics/perturbations/perturbation
+- slug: novel-objects
+  kind: perturbations
+  pref_label: Novel objects
+  alt_labels: []
+  scope:
+  - text: A generalization axis where the robot must manipulate objects not seen during
+      training, e.g., novel toy bread shapes or coffee pod colors.
+    quote:
+      paper: 2405x12213
+      page: 17
+      text: Novel objects
+  broader:
+  - robotics/perturbations/perturbation
+- slug: novel-environment
+  kind: perturbations
+  pref_label: Novel environment
+  alt_labels: []
+  scope:
+  - text: A generalization axis where the robot operates in an environment with changes
+      such as different camera view, background, or lighting.
+    quote:
+      paper: 2405x12213
+      page: 17
+      text: Novel environment
+  broader:
+  - robotics/perturbations/perturbation
+- slug: novel-skill
+  kind: perturbations
+  pref_label: Novel skill
+  alt_labels: []
+  scope:
+  - text: A generalization axis where the robot must perform a skill not seen in the
+      training data for that embodiment, e.g., flipping a cup or inserting a block
+      into a slot.
+    quote:
+      paper: 2405x12213
+      page: 17
+      text: Novel skill
+  broader:
+  - robotics/perturbations/perturbation
