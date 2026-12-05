@@ -10,6 +10,7 @@ papers:
   2112x03227: '2112.03227'
   2405x05941: '2405.05941'
   2308x12952: '2308.12952'
+  2310x08864: '2310.08864'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -233,3 +234,33 @@ terms:
       text: ‡ Seen objects, unseen environment
   broader:
   - robotics/perturbations/perturbation
+- slug: emergent-skills-evaluation
+  kind: benchmarks
+  pref_label: Emergent Skills Evaluation
+  alt_labels:
+  - Cross-embodiment skill transfer evaluation
+  scope:
+  - text: Evaluation of a policy on skills (e.g., wiping, assembling) present in the
+      Bridge dataset (WidowX) but absent from the Google Robot dataset, testing cross-embodiment
+      skill transfer.
+    quote:
+      paper: 2310x08864
+      page: 6
+      text: These tasks involve objects and skills that are not present in the RT-2
+        dataset but occur in the Bridge dataset [95] for a different robot (the WidowX
+        robot).
+- slug: generalization-evaluation
+  kind: benchmarks
+  pref_label: Generalization Evaluation
+  alt_labels:
+  - RT-2 Generalization Evaluation
+  - Out-of-distribution generalization evaluation
+  scope:
+  - text: Evaluation on unseen objects, unseen environments, and unseen backgrounds
+      to measure generalization capability of the policy.
+    quote:
+      paper: 2310x08864
+      page: 6
+      text: We first conduct the same evaluation of generalization properties as proposed
+        in [9], testing for the ability to manipulate unseen objects in unseen environments
+        and against unseen backgrounds.

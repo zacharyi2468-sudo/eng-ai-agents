@@ -5,6 +5,8 @@
 * [CALVIN LH-MTLC](benchmarks/calvin-lh-mtlc.md) - a term
 * [CALVIN MTLC](benchmarks/calvin-mtlc.md) - a term
 * [CALVIN Single Environment](benchmarks/calvin-single-environment.md) - a term
+* [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
+* [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
