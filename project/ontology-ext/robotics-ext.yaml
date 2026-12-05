@@ -20,6 +20,7 @@ papers:
   2406x09246: '2406.09246'
   2410x07864: '2410.07864'
   2411x19650: '2411.19650'
+  2409x12514: '2409.12514'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1591,3 +1592,306 @@ terms:
       page: 20
       text: Figure IX. Visual examples of real-world tasks on the Franka robot using
         our model.
+- slug: metaworld
+  kind: benchmarks
+  pref_label: MetaWorld
+  alt_labels:
+  - MetaWorld simulation
+  scope:
+  - text: A simulation benchmark with 50 robotic manipulation tasks categorized into
+      easy, medium, hard, and very hard difficulty levels, used for evaluating multi-task
+      policy learning.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: The 50 tasks in MetaWorld [36] can be categorized into multiple levels
+        [37], i.e., easy, medium, hard, and very hard.
+- slug: metaworld-easy
+  kind: benchmarks
+  pref_label: MetaWorld Easy
+  alt_labels:
+  - MetaWorld easy (28 tasks)
+  scope:
+  - text: The easy difficulty subset of MetaWorld containing 28 tasks.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: The 50 tasks in MetaWorld [36] can be categorized into multiple levels
+        [37], i.e., easy, medium, hard, and very hard.
+  broader:
+  - metaworld
+- slug: metaworld-medium
+  kind: benchmarks
+  pref_label: MetaWorld Medium
+  alt_labels:
+  - MetaWorld medium (11 tasks)
+  scope:
+  - text: The medium difficulty subset of MetaWorld containing 11 tasks.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: The 50 tasks in MetaWorld [36] can be categorized into multiple levels
+        [37], i.e., easy, medium, hard, and very hard.
+  broader:
+  - metaworld
+- slug: metaworld-hard
+  kind: benchmarks
+  pref_label: MetaWorld Hard
+  alt_labels:
+  - MetaWorld hard (6 tasks)
+  scope:
+  - text: The hard difficulty subset of MetaWorld containing 6 tasks.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: The 50 tasks in MetaWorld [36] can be categorized into multiple levels
+        [37], i.e., easy, medium, hard, and very hard.
+  broader:
+  - metaworld
+- slug: metaworld-very-hard
+  kind: benchmarks
+  pref_label: MetaWorld Very Hard
+  alt_labels:
+  - MetaWorld very hard (5 tasks)
+  scope:
+  - text: The very hard difficulty subset of MetaWorld containing 5 tasks.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: The 50 tasks in MetaWorld [36] can be categorized into multiple levels
+        [37], i.e., easy, medium, hard, and very hard.
+  broader:
+  - metaworld
+- slug: metaworld-simulated-robot
+  kind: embodiments
+  pref_label: MetaWorld simulated robot
+  alt_labels:
+  - MetaWorld sim robot
+  scope:
+  - text: The simulated robot embodiment used in the MetaWorld benchmark for manipulation
+      tasks.
+    quote:
+      paper: 2409x12514
+      page: 3
+      text: We evaluate our approach on MetaWorld.
+- slug: tinyvla-ur5-single-arm-real-world-evaluation
+  kind: benchmarks
+  pref_label: TinyVLA UR5 single-arm real-world evaluation
+  alt_labels:
+  - RealWorld(5 tasks)
+  scope:
+  - text: Real-world evaluation on UR5 single-arm robot across 5 tasks with 20 trials
+      per task and 3 checkpoints.
+    quote:
+      paper: 2409x12514
+      page: 4
+      text: We evaluate each model 20 trials per task in single arm setting.
+  broader:
+  - real-world-evaluation
+- slug: tinyvla-ur5-bimanual-real-world-evaluation
+  kind: benchmarks
+  pref_label: TinyVLA UR5 bimanual real-world evaluation
+  alt_labels:
+  - RealWorld(3 tasks)
+  scope:
+  - text: Real-world evaluation on bimanual UR5 robot across 3 tasks with 10 trials
+      per task.
+    quote:
+      paper: 2409x12514
+      page: 4
+      text: Quantitative results for bimanual UR5 real robot experiments. We report
+        the average success rate over 10 trials.
+  broader:
+  - real-world-evaluation
+- slug: tinyvla-view-generalization
+  kind: benchmarks
+  pref_label: TinyVLA View Generalization
+  alt_labels:
+  - View Generalization
+  scope:
+  - text: Evaluation of robustness to camera viewpoint changes up to ±30 degrees on
+      three tasks with 2 trials per view angle.
+    quote:
+      paper: 2409x12514
+      page: 5
+      text: We evaluated the view generalization capability of our model in a new
+        environment, which we designed to be as consistent with the training environment
+        as possible.
+- slug: tinyvla-background-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Background Generalization
+  alt_labels:
+  - Background Generalization
+  scope:
+  - text: Evaluation of robustness to six distinct background textures on two tasks
+      with 2 trials per background.
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: We utilized six different backgrounds, testing three of them on Task a
+        and the remaining three on Task b. For each background, we evaluate each model
+        for two trials.
+- slug: tinyvla-distractor-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Distractor Generalization
+  alt_labels:
+  - Distractor Generalization
+  scope:
+  - text: 'Evaluation of robustness to visual distractors at two difficulty levels
+      (L1: unrelated objects, L2: similar colored cubes) with 6 trials per level.'
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: For distractor settings, Level L1 involves the addition of objects such
+        as books and cups, which are unrelated to the task. Level L2 involves the
+        inclusion of identical cubes in various colors, adding complexity to the visual
+        environment.
+- slug: tinyvla-illumination-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Illumination Generalization
+  alt_labels:
+  - Illumination Generalization
+  scope:
+  - text: Evaluation of robustness to three lighting conditions with 6 trials per
+      level.
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: For illumination settings, Level L1 represents conditions with reduced
+        lighting, while Level L2 describes scenarios with minimal lighting.
+- slug: tinyvla-object-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Object Generalization
+  alt_labels:
+  - Object Generalization
+  scope:
+  - text: Evaluation of generalization to unseen object shapes and colors with 6 trials
+      per setting.
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: For object generalization, we replace the objects with previously unseen
+        ones that have different shapes or colors. For appearance generalization,
+        we only alter the colors of the objects.
+- slug: tinyvla-appearance-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Appearance Generalization
+  alt_labels:
+  - Appearance Generalization
+  scope:
+  - text: Evaluation of generalization to color changes of known objects with 6 trials
+      per setting.
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: For object generalization, we replace the objects with previously unseen
+        ones that have different shapes or colors. For appearance generalization,
+        we only alter the colors of the objects.
+- slug: tinyvla-spatial-generalization
+  kind: benchmarks
+  pref_label: TinyVLA Spatial Generalization
+  alt_labels:
+  - Spatial Generalization
+  scope:
+  - text: Evaluation of generalization to unseen object positions outside the training
+      zone on two position-sensitive tasks with 2 trials per position.
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: We conducted evaluations at multiple positions thoroughly outside the
+        training zone on two position-sensitive tasks:place tennis and flip mug.
+- slug: flipmug
+  kind: benchmarks
+  pref_label: FlipMug
+  alt_labels:
+  - flipping a mug
+  - uprighting a tipped-over mug
+  scope:
+  - text: A single-arm task where the robot uprights a tipped-over mug by inserting
+      the gripper laterally.
+    quote:
+      paper: 2409x12514
+      page: 4
+      text: TinyVLA-H attained a 98.3% success rate in flipping a mug, stacking cubes,
+        and a 90% success rate in place tennis, leading a large margin over other
+        baselines.
+  broader:
+  - tinyvla-ur5-single-arm-real-world-evaluation
+- slug: stackcubes
+  kind: benchmarks
+  pref_label: StackCubes
+  alt_labels:
+  - stacking cubes
+  scope:
+  - text: A single-arm task where the robot stacks a pink cube on top of a blue cube.
+    quote:
+      paper: 2409x12514
+      page: 4
+      text: TinyVLA-H attained a 98.3% success rate in flipping a mug, stacking cubes,
+        and a 90% success rate in place tennis, leading a large margin over other
+        baselines.
+  broader:
+  - tinyvla-ur5-single-arm-real-world-evaluation
+- slug: placetennis
+  kind: benchmarks
+  pref_label: PlaceTennis
+  alt_labels:
+  - placing a tennis ball into the ball box
+  scope:
+  - text: A single-arm task where the robot places a tennis ball into a ball box.
+    quote:
+      paper: 2409x12514
+      page: 4
+      text: TinyVLA-H attained a 98.3% success rate in flipping a mug, stacking cubes,
+        and a 90% success rate in place tennis, leading a large margin over other
+        baselines.
+  broader:
+  - tinyvla-ur5-single-arm-real-world-evaluation
+- slug: distractor-l1
+  kind: benchmarks
+  pref_label: Distractor L1
+  alt_labels: []
+  scope:
+  - text: 'Distractor Level 1: addition of unrelated objects like books and cups.'
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: Distractor L1
+  broader:
+  - tinyvla-distractor-generalization
+- slug: illumination-l1
+  kind: benchmarks
+  pref_label: Illumination L1
+  alt_labels: []
+  scope:
+  - text: 'Illumination Level 1: reduced lighting conditions.'
+    quote:
+      paper: 2409x12514
+      page: 6
+      text: Illumination L1
+  broader:
+  - tinyvla-illumination-generalization
+- slug: tinyvla-inference-latency-benchmark
+  kind: benchmarks
+  pref_label: TinyVLA inference latency benchmark
+  alt_labels: []
+  scope:
+  - text: A benchmark measuring per-action prediction latency in milliseconds on a
+      single A6000 GPU for OpenVLA and TinyVLA models.
+    quote:
+      paper: 2409x12514
+      page: 7
+      text: 'TABLE IV: Inference latency is measured quantitatively and'
+  broader:
+  - simulation-benchmark
+- slug: a6000-gpu
+  kind: embodiments
+  pref_label: A6000 GPU
+  alt_labels: []
+  scope:
+  - text: The NVIDIA A6000 GPU used as the compute platform for inference latency
+      measurements.
+    quote:
+      paper: 2409x12514
+      page: 7
+      text: Experiments are conducted using a single A6000 GPU.

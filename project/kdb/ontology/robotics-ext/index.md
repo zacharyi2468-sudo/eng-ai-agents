@@ -27,9 +27,11 @@
 * [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
 * [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
 * [Diffusion Policy main paper benchmark](benchmarks/diffusion-policy-main-paper-benchmark.md) - a term
+* [Distractor L1](benchmarks/distractor-l1.md) - a term
 * [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
 * [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
+* [FlipMug](benchmarks/flipmug.md) - a term
 * [Franka-DROID real-world evaluation](benchmarks/franka-droid-real-world-evaluation.md) - a term
 * [Franka real-world evaluation tasks](benchmarks/franka-real-world-evaluation-tasks.md) - a term
 * [Franka real-world evaluation](benchmarks/franka-real-world-evaluation.md) - a term
@@ -37,11 +39,17 @@
 * [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
+* [Illumination L1](benchmarks/illumination-l1.md) - a term
 * [in-distribution](benchmarks/in-distribution.md) - a term
 * [Language-Table simulation](benchmarks/language-table-simulation.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
+* [MetaWorld Easy](benchmarks/metaworld-easy.md) - a term
+* [MetaWorld Hard](benchmarks/metaworld-hard.md) - a term
+* [MetaWorld Medium](benchmarks/metaworld-medium.md) - a term
+* [MetaWorld Very Hard](benchmarks/metaworld-very-hard.md) - a term
+* [MetaWorld](benchmarks/metaworld.md) - a term
 * [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
 * [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
@@ -51,6 +59,7 @@
 * [Person Recognition](benchmarks/person-recognition.md) - a term
 * [Pick Bowl](benchmarks/pick-bowl.md) - a term
 * [Pick Brush](benchmarks/pick-brush.md) - a term
+* [PlaceTennis](benchmarks/placetennis.md) - a term
 * [Prep Tape](benchmarks/prep-tape.md) - a term
 * [Put On Shoe](benchmarks/put-on-shoe.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
@@ -68,10 +77,21 @@
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
+* [StackCubes](benchmarks/stackcubes.md) - a term
 * [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
 * [Task (All)](benchmarks/task-all.md) - a term
 * [Thread Velcro](benchmarks/thread-velcro.md) - a term
+* [TinyVLA Appearance Generalization](benchmarks/tinyvla-appearance-generalization.md) - a term
+* [TinyVLA Background Generalization](benchmarks/tinyvla-background-generalization.md) - a term
+* [TinyVLA Distractor Generalization](benchmarks/tinyvla-distractor-generalization.md) - a term
+* [TinyVLA Illumination Generalization](benchmarks/tinyvla-illumination-generalization.md) - a term
+* [TinyVLA inference latency benchmark](benchmarks/tinyvla-inference-latency-benchmark.md) - a term
+* [TinyVLA Object Generalization](benchmarks/tinyvla-object-generalization.md) - a term
+* [TinyVLA Spatial Generalization](benchmarks/tinyvla-spatial-generalization.md) - a term
+* [TinyVLA UR5 bimanual real-world evaluation](benchmarks/tinyvla-ur5-bimanual-real-world-evaluation.md) - a term
+* [TinyVLA UR5 single-arm real-world evaluation](benchmarks/tinyvla-ur5-single-arm-real-world-evaluation.md) - a term
+* [TinyVLA View Generalization](benchmarks/tinyvla-view-generalization.md) - a term
 * [Unseen Categories](benchmarks/unseen-categories.md) - a term
 * [Unseen Colors](benchmarks/unseen-colors.md) - a term
 * [Unseen Cups evaluation](benchmarks/unseen-cups-evaluation.md) - a term
@@ -82,9 +102,11 @@
 * [Visual Aggregation](benchmarks/visual-aggregation.md) - a term
 * [Visual Matching](benchmarks/visual-matching.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
+* [A6000 GPU](embodiments/a6000-gpu.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
+* [MetaWorld simulated robot](embodiments/metaworld-simulated-robot.md) - a term
 * [Realman Robot](embodiments/realman-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
