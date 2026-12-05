@@ -1,10 +1,14 @@
 # Robotics extensions ontology
 
 * [About this ontology](ontology.md) - what it covers and what it extends
+* [6DoF Mug Flipping real-world evaluation](benchmarks/6dof-mug-flipping-real-world-evaluation.md) - a term
 * [ALOHA real-world evaluation](benchmarks/aloha-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
+* [Bimanual Egg Beater real-world evaluation](benchmarks/bimanual-egg-beater-real-world-evaluation.md) - a term
 * [Bimanual Insertion](benchmarks/bimanual-insertion.md) - a term
+* [Bimanual Mat Unrolling real-world evaluation](benchmarks/bimanual-mat-unrolling-real-world-evaluation.md) - a term
+* [Bimanual Shirt Folding real-world evaluation](benchmarks/bimanual-shirt-folding-real-world-evaluation.md) - a term
 * [Bin-picking eval](benchmarks/bin-picking-eval.md) - a term
 * [Bin-picking evaluation](benchmarks/bin-picking-evaluation.md) - a term
 * [BridgeData V2 real-world evaluation](benchmarks/bridgedata-v2-real-world-evaluation.md) - a term
@@ -16,6 +20,7 @@
 * [Cube Transfer](benchmarks/cube-transfer.md) - a term
 * [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
 * [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
+* [Diffusion Policy main paper benchmark](benchmarks/diffusion-policy-main-paper-benchmark.md) - a term
 * [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
 * [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
@@ -35,7 +40,10 @@
 * [Reasoning](benchmarks/reasoning.md) - a term
 * [RT-1 Generalization Evaluation](benchmarks/rt-1-generalization-evaluation.md) - a term
 * [RT-1 training evaluation](benchmarks/rt-1-training-evaluation.md) - a term
+* [Sauce Pouring real-world evaluation](benchmarks/sauce-pouring-real-world-evaluation.md) - a term
+* [Sauce Spreading real-world evaluation](benchmarks/sauce-spreading-real-world-evaluation.md) - a term
 * [SayCan long-horizon tasks](benchmarks/saycan-long-horizon-tasks.md) - a term
+* [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
@@ -43,7 +51,10 @@
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
+* [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
+* [Multi-human demonstrations](perturbations/multi-human-demonstrations.md) - a term
+* [Proficient-human demonstrations](perturbations/proficient-human-demonstrations.md) - a term
 * [Robot arm texture](perturbations/robot-arm-texture.md) - a term
 * [Seen objects, unseen environment](perturbations/seen-objects-unseen-environment.md) - a term
 * [Table texture](perturbations/table-texture.md) - a term

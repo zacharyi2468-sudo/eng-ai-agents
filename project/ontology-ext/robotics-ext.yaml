@@ -15,6 +15,7 @@ papers:
   2212x06817: '2212.06817'
   2307x15818: '2307.15818'
   2304x13705: '2304.13705'
+  2303x04137: '2303.04137'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -773,3 +774,143 @@ terms:
       text: we lower the frequency from 50Hz to 5Hz
   broader:
   - robotics/perturbations/perturbation
+- slug: simulation-benchmark
+  kind: benchmarks
+  pref_label: Simulation Benchmark
+  alt_labels: []
+  scope:
+  - text: The simulation benchmark includes tasks Lift, Can, Square, Transport, ToolHang,
+      Push-T, BlockPush, and Kitchen, evaluated with proficient-human and multi-human
+      demonstrations.
+    quote:
+      paper: 2303x04137
+      page: 7
+      text: We present success rates with different checkpoint selection methods in
+        the format of (max performance) / (average of last 10 checkpoints), with each
+        averaged across 3 training seeds and 50 different environment initial conditions
+        (150 in total).
+- slug: ur5
+  kind: embodiments
+  pref_label: UR5
+  alt_labels: []
+  scope:
+  - text: A Universal Robots UR5 arm used for real-world experiments.
+    quote:
+      paper: 2303x04137
+      page: 9
+      text: Our UR5-based experiment setup is shown in Fig 6.
+- slug: proficient-human-demonstrations
+  kind: perturbations
+  pref_label: Proficient-human demonstrations
+  alt_labels: []
+  scope:
+  - text: Demonstrations collected from a single proficient human operator.
+    quote:
+      paper: 2303x04137
+      page: 7
+      text: 'PH: proficient-human demonstration, MH: multi-human demonstration'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: multi-human-demonstrations
+  kind: perturbations
+  pref_label: Multi-human demonstrations
+  alt_labels: []
+  scope:
+  - text: Demonstrations collected from multiple human operators with varying skill
+      levels.
+    quote:
+      paper: 2303x04137
+      page: 7
+      text: 'PH: proficient-human demonstration, MH: multi-human demonstration'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: 6dof-mug-flipping-real-world-evaluation
+  kind: benchmarks
+  pref_label: 6DoF Mug Flipping real-world evaluation
+  alt_labels:
+  - Mug Flipping
+  scope:
+  - text: A real-world evaluation benchmark for 6DoF mug manipulation where the robot
+      flips a mug to a target orientation.
+    quote:
+      paper: 2303x04137
+      page: 10
+      text: Figure 9. 6DoF Mug Flipping Task.
+- slug: sauce-pouring-real-world-evaluation
+  kind: benchmarks
+  pref_label: Sauce Pouring real-world evaluation
+  alt_labels:
+  - 6DoF Sauce Pouring
+  scope:
+  - text: A real-world evaluation benchmark for 6DoF pouring of viscous sauce onto
+      a target location.
+    quote:
+      paper: 2303x04137
+      page: 10
+      text: The sauce pouring and spreading tasks are designed to test Diffusion Policy's
+        ability to work with non-rigid objects, 6 Dof action spaces, and periodic
+        actions in real-world setups.
+- slug: sauce-spreading-real-world-evaluation
+  kind: benchmarks
+  pref_label: Sauce Spreading real-world evaluation
+  alt_labels:
+  - Periodic Sauce Spreading
+  scope:
+  - text: A real-world evaluation benchmark for periodic spreading of sauce in a spiral
+      pattern to maximize coverage.
+    quote:
+      paper: 2303x04137
+      page: 10
+      text: The sauce pouring and spreading tasks are designed to test Diffusion Policy's
+        ability to work with non-rigid objects, 6 Dof action spaces, and periodic
+        actions in real-world setups.
+- slug: bimanual-egg-beater-real-world-evaluation
+  kind: benchmarks
+  pref_label: Bimanual Egg Beater real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation benchmark for coordinated bimanual tool use with
+      an egg beater.
+    quote:
+      paper: 2303x04137
+      page: 11
+      text: Result Analysis. Diffusion policy is able to complete this task with 55%
+        success rate over 20 trials, trained using 210 demonstrations.
+- slug: bimanual-mat-unrolling-real-world-evaluation
+  kind: benchmarks
+  pref_label: Bimanual Mat Unrolling real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation benchmark for bimanual deformable object unrolling.
+    quote:
+      paper: 2303x04137
+      page: 12
+      text: Result Analysis. Diffusion policy is able to complete this task with 75%
+        success rate over 20 trials, trained using 162 demonstrations.
+- slug: bimanual-shirt-folding-real-world-evaluation
+  kind: benchmarks
+  pref_label: Bimanual Shirt Folding real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world evaluation benchmark for long-horizon bimanual shirt folding
+      with up to nine discrete steps.
+    quote:
+      paper: 2303x04137
+      page: 12
+      text: Result Analysis. Diffusion policy is able to complete this task with 75%
+        success rate over 20 trials, trained using 284 demonstrations.
+- slug: diffusion-policy-main-paper-benchmark
+  kind: benchmarks
+  pref_label: Diffusion Policy main paper benchmark
+  alt_labels:
+  - Main paper evaluation suite
+  scope:
+  - text: The set of simulation and real-world tasks reported in Tables 1, 2, and
+      4 of the main paper, used to compute average performance improvement of Diffusion
+      Policy over baselines.
+    quote:
+      paper: 2303x04137
+      page: 17
+      text: For each task i (column) reported in Tab. 1, Tab. 2 and Tab. 4 (mh results
+        ignored), we find the maximum performance for baseline methods max baseline
+        i
