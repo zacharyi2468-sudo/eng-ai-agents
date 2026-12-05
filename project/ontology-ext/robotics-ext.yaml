@@ -14,6 +14,7 @@ papers:
   2403x12945: '2403.12945'
   2212x06817: '2212.06817'
   2307x15818: '2307.15818'
+  2304x13705: '2304.13705'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -610,3 +611,165 @@ terms:
       text: Table 5 | Performance of RT-2 and baselines on quantitative emergent evaluations.
   broader:
   - emergent-skills-evaluation
+- slug: aloha-real-world-evaluation
+  kind: benchmarks
+  pref_label: ALOHA real-world evaluation
+  alt_labels: []
+  scope:
+  - text: Real-world evaluation of fine manipulation tasks on the ALOHA hardware system.
+    quote:
+      paper: 2304x13705
+      page: 1
+      text: ACT allows the robot to learn 6 difficult tasks in the real world, such
+        as opening a translucent condiment cup and slotting a battery with 80-90%
+        success, with only 10 minutes worth of demonstrations.
+- slug: aloha-simulated-evaluation
+  kind: benchmarks
+  pref_label: ALOHA simulated evaluation
+  alt_labels: []
+  scope:
+  - text: Simulated evaluation of bimanual manipulation tasks (Cube Transfer and Bimanual
+      Insertion) using the ALOHA system with scripted and human demonstration training.
+    quote:
+      paper: 2304x13705
+      page: 8
+      text: 'TABLE I: Success rate (%) for 2 simulated and 2 real-world tasks, comparing
+        our method with 4 baselines. For the two simulated tasks, we report [training
+        with scripted data | training with human data], with 3 seeds and 50 policy
+        evaluations each.'
+- slug: cube-transfer
+  kind: benchmarks
+  pref_label: Cube Transfer
+  alt_labels: []
+  scope:
+  - text: Simulated task where the right arm transfers a red cube to the left arm.
+    quote:
+      paper: 2304x13705
+      page: 8
+      text: 'Left: Cube Transfer. Transfer the red cube to the other arm. The right
+        arm touches (#1) and grasps (#2) the red cube, then hands it to the left arm.'
+  broader:
+  - aloha-simulated-evaluation
+- slug: bimanual-insertion
+  kind: benchmarks
+  pref_label: Bimanual Insertion
+  alt_labels: []
+  scope:
+  - text: Simulated task where both arms coordinate to insert a red peg into a blue
+      socket.
+    quote:
+      paper: 2304x13705
+      page: 8
+      text: 'Right: Bimanual Insertion. Insert the red peg into the blue socket. Both
+        arms grasp (#1), let socket and peg make contact (#2) and insertion.'
+  broader:
+  - aloha-simulated-evaluation
+- slug: slide-ziploc
+  kind: benchmarks
+  pref_label: Slide Ziploc
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot opens a ziploc bag by grasping the bag body
+      and pinching the slider.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Slide Ziploc: Open the ziploc bag that is standing upright on the table.
+        The bag is randomized along the 15cm white line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: slot-battery
+  kind: benchmarks
+  pref_label: Slot Battery
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot inserts a battery into a remote controller
+      slot.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Slot Battery: Insert the battery into the remote controller. The controller
+        is randomized along the 15cm white line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: open-cup
+  kind: benchmarks
+  pref_label: Open Cup
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot picks up a cup and pries open its lid.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Open Cup: Pick up and open the lid of a translucent condiment cup. The
+        cup is randomized along the 15cm white line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: thread-velcro
+  kind: benchmarks
+  pref_label: Thread Velcro
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot threads a velcro cable tie through its own
+      loop.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Thread Velcro: Pick up the velcro cable tie and insert one end into the
+        small loop on the other end. The velcro tie is randomized along the 15cm white
+        line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: prep-tape
+  kind: benchmarks
+  pref_label: Prep Tape
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot cuts tape and hangs it on a box edge.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Prep Tape: Hang a short segment of tape on the edge of the box. The tape
+        dispenser is randomized along the 15cm white line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: put-on-shoe
+  kind: benchmarks
+  pref_label: Put On Shoe
+  alt_labels: []
+  scope:
+  - text: Real-world task where the robot puts a shoe on a mannequin foot and secures
+      the velcro strap.
+    quote:
+      paper: 2304x13705
+      page: 7
+      text: 'Put On Shoe: Put a velcro-strap shoe on a fixed manniquin foot. The shoe
+        pose is randomized along the 15cm white line.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: aloha-user-study
+  kind: benchmarks
+  pref_label: ALOHA user study
+  alt_labels: []
+  scope:
+  - text: Human teleoperation study comparing 5 Hz vs 50 Hz control frequency on threading
+      a zip tie and unstacking cups, measuring completion time.
+    quote:
+      paper: 2304x13705
+      page: 10
+      text: Lastly, we conduct a user study to illustrate the necessity of high-frequency
+        teleoperation for fine manipulation.
+- slug: teleoperation-frequency
+  kind: perturbations
+  pref_label: Teleoperation frequency
+  alt_labels:
+  - Control frequency
+  scope:
+  - text: The control frequency of the teleoperation system (5 Hz vs 50 Hz), which
+      affects human demonstration speed and quality.
+    quote:
+      paper: 2304x13705
+      page: 10
+      text: we lower the frequency from 50Hz to 5Hz
+  broader:
+  - robotics/perturbations/perturbation
