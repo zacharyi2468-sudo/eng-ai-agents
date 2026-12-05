@@ -9,6 +9,7 @@ papers:
   2306x03310: '2306.03310'
   2112x03227: '2112.03227'
   2405x05941: '2405.05941'
+  2308x12952: '2308.12952'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -191,3 +192,44 @@ terms:
       page: 19
       text: Real-world and SAPIEN evaluation results across different policies on
         Google Robot tasks.
+- slug: bridgedata-v2-real-world-evaluation
+  kind: benchmarks
+  pref_label: BridgeData V2 real-world evaluation
+  alt_labels:
+  - BridgeData V2 real world
+  scope:
+  - text: Real-robot evaluation on the WidowX 250 across 24 diverse environments with
+      10 trials per task, randomizing object positions and distractors between trials.
+    quote:
+      paper: 2308x12952
+      page: 6
+      text: To obtain success rates for each method, we collected 10 trials for each
+        task, varying the positions of objects and distractors between trials.
+  broader:
+  - real-world-evaluation
+- slug: unseen-objects-unseen-environment
+  kind: perturbations
+  pref_label: Unseen objects, unseen environment
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where both objects and environment are unseen during
+      training.
+    quote:
+      paper: 2308x12952
+      page: 15
+      text: † Unseen objects, unseen environment
+  broader:
+  - robotics/perturbations/perturbation
+- slug: seen-objects-unseen-environment
+  kind: perturbations
+  pref_label: Seen objects, unseen environment
+  alt_labels: []
+  scope:
+  - text: Evaluation condition where objects are seen but environment is unseen during
+      training.
+    quote:
+      paper: 2308x12952
+      page: 15
+      text: ‡ Seen objects, unseen environment
+  broader:
+  - robotics/perturbations/perturbation
