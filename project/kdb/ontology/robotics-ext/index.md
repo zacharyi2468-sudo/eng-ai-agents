@@ -28,6 +28,9 @@
 * [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
 * [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
+* [Franka-DROID real-world evaluation](benchmarks/franka-droid-real-world-evaluation.md) - a term
+* [Franka-Tabletop real-world evaluation](benchmarks/franka-tabletop-real-world-evaluation.md) - a term
+* [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
 * [in-distribution](benchmarks/in-distribution.md) - a term
@@ -38,6 +41,7 @@
 * [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
 * [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
+* [OpenVLA 29-task evaluation on WidowX and Google Robot](benchmarks/openvla-29-task-evaluation-on-widowx-and-google-robot.md) - a term
 * [out-of-distribution](benchmarks/out-of-distribution.md) - a term
 * [Person Recognition](benchmarks/person-recognition.md) - a term
 * [Prep Tape](benchmarks/prep-tape.md) - a term
@@ -58,18 +62,28 @@
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
+* [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
+* [Language grounding](perturbations/language-grounding.md) - a term
+* [Motion generalization (unseen positions/orientations)](perturbations/motion-generalization-unseen-positions-orientations.md) - a term
+* [Motion generalization](perturbations/motion-generalization.md) - a term
 * [Multi-human demonstrations](perturbations/multi-human-demonstrations.md) - a term
 * [New action space (joint position control)](perturbations/new-action-space-joint-position-control.md) - a term
 * [New observation input (force-torque proprioception)](perturbations/new-observation-input-force-torque-proprioception.md) - a term
 * [New robot embodiment](perturbations/new-robot-embodiment.md) - a term
 * [Novel environment](perturbations/novel-environment.md) - a term
+* [Novel objects, unseen environment](perturbations/novel-objects-unseen-environment.md) - a term
 * [Novel objects](perturbations/novel-objects.md) - a term
 * [Novel skill](perturbations/novel-skill.md) - a term
+* [Physical generalization (novel object geometry)](perturbations/physical-generalization-novel-object-geometry.md) - a term
+* [Physical generalization](perturbations/physical-generalization.md) - a term
 * [Proficient-human demonstrations](perturbations/proficient-human-demonstrations.md) - a term
+* [Quantization](perturbations/quantization.md) - a term
 * [Robot arm texture](perturbations/robot-arm-texture.md) - a term
 * [Seen objects, unseen environment](perturbations/seen-objects-unseen-environment.md) - a term
+* [Semantic generalization (unseen object categories)](perturbations/semantic-generalization-unseen-object-categories.md) - a term
+* [semantic generalization](perturbations/semantic-generalization.md) - a term
 * [Table texture](perturbations/table-texture.md) - a term
 * [Teleoperation frequency](perturbations/teleoperation-frequency.md) - a term
 * [Unseen backgrounds (Easy)](perturbations/unseen-backgrounds-easy.md) - a term

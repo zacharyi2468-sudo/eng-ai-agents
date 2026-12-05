@@ -17,6 +17,7 @@ papers:
   2304x13705: '2304.13705'
   2303x04137: '2303.04137'
   2405x12213: '2405.12213'
+  2406x09246: '2406.09246'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1085,3 +1086,198 @@ terms:
       text: Novel skill
   broader:
   - robotics/perturbations/perturbation
+- slug: openvla-29-task-evaluation-on-widowx-and-google-robot
+  kind: benchmarks
+  pref_label: OpenVLA 29-task evaluation on WidowX and Google Robot
+  alt_labels:
+  - OpenVLA 29-task evaluation
+  - OpenVLA evaluation on WidowX and Google Robot
+  scope:
+  - text: An evaluation benchmark comprising 29 manipulation tasks tested on WidowX
+      250 and Google Robot embodiments, used to compare OpenVLA against RT-2-X and
+      other baselines.
+    quote:
+      paper: 2406x09246
+      page: 2
+      text: rate across 29 evaluation tasks on the WidowX and Google Robot embodiments.
+        We additionally
+  broader:
+  - real-world-evaluation
+- slug: semantic-generalization
+  kind: perturbations
+  pref_label: semantic generalization
+  alt_labels: []
+  scope:
+  - text: Generalization to unseen target objects, instructions, and concepts from
+      the Internet.
+    quote:
+      paper: 2406x09246
+      page: 7
+      text: except for semantic generalization.
+  broader:
+  - robotics/perturbations/perturbation
+- slug: franka-tabletop-real-world-evaluation
+  kind: benchmarks
+  pref_label: Franka-Tabletop real-world evaluation
+  alt_labels:
+  - Franka-Tabletop evaluation
+  scope:
+  - text: A real-world evaluation benchmark using a stationary table-mounted Franka
+      Emika Panda arm at 5Hz control frequency for fine-tuning assessment.
+    quote:
+      paper: 2406x09246
+      page: 8
+      text: Franka-Tabletop, a stationary, table-mounted Franka Emika Panda 7-DoF
+        robot arm;
+- slug: franka-droid-real-world-evaluation
+  kind: benchmarks
+  pref_label: Franka-DROID real-world evaluation
+  alt_labels:
+  - Franka-DROID evaluation
+  scope:
+  - text: A real-world evaluation benchmark using a Franka Emika Panda arm on a movable
+      standing desk at 15Hz control frequency from the DROID dataset, for fine-tuning
+      assessment.
+    quote:
+      paper: 2406x09246
+      page: 8
+      text: and Franka-DROID, the Franka robot arm setup from the recently released
+        DROID dataset [11],
+- slug: franka-tabletop-tasks
+  kind: benchmarks
+  pref_label: Franka-Tabletop tasks
+  alt_labels: []
+  scope:
+  - text: A set of tabletop manipulation tasks performed on a Franka Emika Panda robot,
+      used for evaluating fine-tuning strategies with 33 rollouts per approach.
+    quote:
+      paper: 2406x09246
+      page: 10
+      text: Mean success ± StdErr computed across 33 rollouts per approach on select
+        Franka-Tabletop tasks (see Table 8 for details).
+- slug: motion-generalization
+  kind: perturbations
+  pref_label: Motion generalization
+  alt_labels:
+  - Motion generalization tasks
+  scope:
+  - text: Tasks that test generalization to new motion patterns or trajectories not
+      seen during training.
+    quote:
+      paper: 2406x09246
+      page: 21
+      text: motion generalization tasks
+  broader:
+  - robotics/perturbations/perturbation
+- slug: physical-generalization
+  kind: perturbations
+  pref_label: Physical generalization
+  alt_labels:
+  - Physical generalization tasks
+  scope:
+  - text: Tasks that test generalization to new physical properties like object weight,
+      friction, or compliance.
+    quote:
+      paper: 2406x09246
+      page: 21
+      text: physical generalization tasks
+  broader:
+  - robotics/perturbations/perturbation
+- slug: language-grounding
+  kind: perturbations
+  pref_label: Language grounding
+  alt_labels:
+  - Language grounding tasks
+  scope:
+  - text: Tasks that test the ability to ground natural language instructions to actions
+      in novel contexts.
+    quote:
+      paper: 2406x09246
+      page: 21
+      text: language grounding tasks
+  broader:
+  - robotics/perturbations/perturbation
+- slug: motion-generalization-unseen-positions-orientations
+  kind: perturbations
+  pref_label: Motion generalization (unseen positions/orientations)
+  alt_labels: []
+  scope:
+  - text: A perturbation where target objects appear in unseen positions and orientations
+      requiring long-range reaching beyond training distribution.
+    quote:
+      paper: 2406x09246
+      page: 23
+      text: This is a motion generalization task because the eggplant is initialized
+        in unseen positions and/or orientations, and the robot is forced to move beyond
+        its training distribution of positions and/or orientations
+  broader:
+  - novel-objects
+- slug: physical-generalization-novel-object-geometry
+  kind: perturbations
+  pref_label: Physical generalization (novel object geometry)
+  alt_labels: []
+  scope:
+  - text: A perturbation where test objects have different physical properties (size,
+      shape) than training objects, requiring adjusted manipulation trajectories.
+    quote:
+      paper: 2406x09246
+      page: 23
+      text: We consider this a physical generalization task because the carrot has
+        a different size and shape than the one used in the original BridgeData V2
+        dataset, which is shorter and narrower
+  broader:
+  - novel-objects
+- slug: semantic-generalization-unseen-object-categories
+  kind: perturbations
+  pref_label: Semantic generalization (unseen object categories)
+  alt_labels: []
+  scope:
+  - text: A perturbation where the task involves object categories never seen during
+      training, testing semantic understanding.
+    quote:
+      paper: 2406x09246
+      page: 24
+      text: This is a semantic generalization task since the skull is an unseen target
+        object (does not appear in the BridgeData V2 training demonstrations)
+  broader:
+  - novel-objects
+- slug: quantization
+  kind: perturbations
+  pref_label: Quantization
+  alt_labels:
+  - bfloat16
+  - int8
+  - int4
+  scope:
+  - text: Model quantization to reduced precision (bfloat16, int8, int4) for inference.
+    quote:
+      paper: 2406x09246
+      page: 26
+      text: quantized inference experiments
+  broader:
+  - robotics/perturbations/perturbation
+- slug: novel-objects-unseen-environment
+  kind: perturbations
+  pref_label: Novel objects, unseen environment
+  alt_labels: []
+  scope:
+  - text: Multiple unseen objects placed at unseen positions on the table, combining
+      novel objects with novel configurations.
+    quote:
+      paper: 2406x09246
+      page: 31
+      text: '4. Move <object> onto Plate (OOD): A set of three unseen objects are
+        placed on the table.'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: libero-simulated-robot
+  kind: embodiments
+  pref_label: LIBERO simulated robot
+  alt_labels: []
+  scope:
+  - text: The simulated robot embodiment used in LIBERO simulation environments for
+      policy evaluation.
+    quote:
+      paper: 2406x09246
+      page: 37
+      text: tasks in the LIBERO simulation environments
