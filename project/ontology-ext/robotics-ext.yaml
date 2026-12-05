@@ -7,6 +7,7 @@ extends:
 - robotics
 papers:
   2306x03310: '2306.03310'
+  2112x03227: '2112.03227'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -51,3 +52,59 @@ terms:
       text: the four task suites we generate for benchmarking (Section 4.2)
   broader:
   - robotics/benchmarks/libero
+- slug: calvin-single-environment
+  kind: benchmarks
+  pref_label: CALVIN Single Environment
+  alt_labels:
+  - Single Environment
+  scope:
+  - text: An evaluation protocol where the agent is trained and tested in the same
+      simulated environment.
+    quote:
+      paper: 2112x03227
+      page: 4
+      text: 'Single Environment: Training in a single environment and evaluating the
+        policy in the same environment.'
+  broader:
+  - robotics/benchmarks/calvin
+- slug: calvin-simulated-robot
+  kind: embodiments
+  pref_label: CALVIN simulated robot
+  alt_labels:
+  - CALVIN robot
+  scope:
+  - text: A simulated robot arm used in the CALVIN benchmark environment, with a gripper
+      that cannot control fingers independently.
+    quote:
+      paper: 2112x03227
+      page: 6
+      text: the gripper fingers of the robot in the CALVIN environment cannot be controlled
+        independently
+- slug: calvin-mtlc
+  kind: benchmarks
+  pref_label: CALVIN MTLC
+  alt_labels:
+  - Multi-Task Language-Conditioned
+  scope:
+  - text: Multi-Task Language-Conditioned evaluation on 34 tasks in CALVIN benchmark.
+    quote:
+      paper: 2112x03227
+      page: 7
+      text: MTLC
+  broader:
+  - robotics/benchmarks/calvin
+- slug: calvin-lh-mtlc
+  kind: benchmarks
+  pref_label: CALVIN LH-MTLC
+  alt_labels:
+  - Long-Horizon Multi-Task Language-Conditioned
+  scope:
+  - text: Long-Horizon Multi-Task Language-Conditioned evaluation on chains of up
+      to 5 language instructions in a row.
+    quote:
+      paper: 2112x03227
+      page: 7
+      text: For the Long-Horizon MTLC evaluation we observe that the agents perform
+        poorly on CALVIN's long-horizon tasks
+  broader:
+  - robotics/benchmarks/calvin
