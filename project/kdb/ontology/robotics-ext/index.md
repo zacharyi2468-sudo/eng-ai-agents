@@ -59,12 +59,16 @@
 * [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
 * [Thread Velcro](benchmarks/thread-velcro.md) - a term
+* [Unseen Cups evaluation](benchmarks/unseen-cups-evaluation.md) - a term
+* [Unseen Rooms evaluation](benchmarks/unseen-rooms-evaluation.md) - a term
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
+* [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
+* [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
 * [Language grounding](perturbations/language-grounding.md) - a term
 * [Motion generalization (unseen positions/orientations)](perturbations/motion-generalization-unseen-positions-orientations.md) - a term
 * [Motion generalization](perturbations/motion-generalization.md) - a term

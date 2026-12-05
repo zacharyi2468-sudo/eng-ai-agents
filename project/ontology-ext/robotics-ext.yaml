@@ -18,6 +18,7 @@ papers:
   2303x04137: '2303.04137'
   2405x12213: '2405.12213'
   2406x09246: '2406.09246'
+  2410x07864: '2410.07864'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1281,3 +1282,56 @@ terms:
       paper: 2406x09246
       page: 37
       text: tasks in the LIBERO simulation environments
+- slug: unseen-cups-evaluation
+  kind: benchmarks
+  pref_label: Unseen Cups evaluation
+  alt_labels:
+  - Zero-shot generalization to unseen cups
+  scope:
+  - text: A zero-shot generalization evaluation on the ALOHA robot where the model
+      must manipulate cups not seen during training.
+    quote:
+      paper: 2410x07864
+      page: 2
+      text: Unseen Cups
+  broader:
+  - aloha-real-world-evaluation
+- slug: unseen-rooms-evaluation
+  kind: benchmarks
+  pref_label: Unseen Rooms evaluation
+  alt_labels:
+  - Zero-shot generalization to unseen rooms
+  scope:
+  - text: A zero-shot generalization evaluation on the ALOHA robot where the model
+      must operate in room environments not seen during training.
+    quote:
+      paper: 2410x07864
+      page: 2
+      text: Unseen Rooms
+  broader:
+  - aloha-real-world-evaluation
+- slug: instruction-following-q2
+  kind: perturbations
+  pref_label: Instruction Following (Q2)
+  alt_labels: []
+  scope:
+  - text: Perturbation testing the robot's ability to follow novel language instructions
+      (e.g., 'one-third', 'two-thirds') not encountered in training.
+    quote:
+      paper: 2410x07864
+      page: 9
+      text: Pour Water-L-1/3 Instruction Following (Q2)
+  broader:
+  - robotics/perturbations/perturbation
+- slug: water-level-instruction-following-evaluation
+  kind: benchmarks
+  pref_label: Water-level instruction-following evaluation
+  alt_labels:
+  - water-level task
+  scope:
+  - text: A bimanual manipulation task evaluating instruction following, tested over
+      8 real-world trials on ALOHA.
+    quote:
+      paper: 2410x07864
+      page: 27
+      text: water-level across 8 trails in instruction-following evaluation
