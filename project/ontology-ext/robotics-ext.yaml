@@ -19,6 +19,7 @@ papers:
   2405x12213: '2405.12213'
   2406x09246: '2406.09246'
   2410x07864: '2410.07864'
+  2411x19650: '2411.19650'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1335,3 +1336,258 @@ terms:
       paper: 2410x07864
       page: 27
       text: water-level across 8 trails in instruction-following evaluation
+- slug: simpler-variant-aggregation
+  kind: benchmarks
+  pref_label: SIMPLER (Variant Aggregation)
+  alt_labels: []
+  scope:
+  - text: A variant of the SIMPLER simulation benchmark using variant aggregation
+      for evaluation.
+    quote:
+      paper: 2411x19650
+      page: 1
+      text: SIMPLER (Variant Aggregation)
+  broader:
+  - robotics/benchmarks/simpler
+- slug: simpler-visual-matching
+  kind: benchmarks
+  pref_label: SIMPLER (Visual Matching)
+  alt_labels: []
+  scope:
+  - text: A variant of the SIMPLER simulation benchmark using visual matching for
+      evaluation.
+    quote:
+      paper: 2411x19650
+      page: 1
+      text: SIMPLER (Visual Matching)
+  broader:
+  - robotics/benchmarks/simpler
+- slug: real-world-seen-evaluation
+  kind: benchmarks
+  pref_label: Real-World Seen evaluation
+  alt_labels:
+  - Real-World Seen
+  scope:
+  - text: Real-robot evaluation on seen objects and environments using Google Robot,
+      WidowX 250, Realman Robot, and Franka Emika Panda.
+    quote:
+      paper: 2411x19650
+      page: 1
+      text: Real-World Seen
+  broader:
+  - real-world-evaluation
+- slug: real-world-unseen-evaluation
+  kind: benchmarks
+  pref_label: Real-World Unseen evaluation
+  alt_labels:
+  - Real-World Unseen
+  scope:
+  - text: Real-robot evaluation on unseen objects and backgrounds using Google Robot,
+      WidowX 250, Realman Robot, and Franka Emika Panda.
+    quote:
+      paper: 2411x19650
+      page: 1
+      text: Real-World Unseen
+  broader:
+  - real-world-evaluation
+- slug: realman-robot
+  kind: embodiments
+  pref_label: Realman Robot
+  alt_labels:
+  - Realman
+  scope:
+  - text: A robot embodiment used in real-world evaluations, distinct from Google
+      Robot, WidowX 250, and Franka Emika Panda.
+    quote:
+      paper: 2411x19650
+      page: 1
+      text: Realman Robot
+- slug: visual-matching
+  kind: benchmarks
+  pref_label: Visual Matching
+  alt_labels: []
+  scope:
+  - text: A SIMPLER evaluation setting that closely replicates real-world tasks by
+      minimizing discrepancies between simulated and real environments.
+    quote:
+      paper: 2411x19650
+      page: 5
+      text: Visual Matching, which closely replicates real-world tasks by minimizing
+        discrepancies between the simulated
+  broader:
+  - robotics/benchmarks/simpler
+- slug: variant-aggregation
+  kind: benchmarks
+  pref_label: Variant Aggregation
+  alt_labels: []
+  scope:
+  - text: A SIMPLER evaluation setting that introduces variations to Visual Matching
+      by modifying background, lighting, distractors, and table texture.
+    quote:
+      paper: 2411x19650
+      page: 5
+      text: Variant Aggregations, which introduces variations to Visual Matching by
+        modifying elements such as background, lighting, distractors, and table texture.
+  broader:
+  - robotics/benchmarks/simpler
+- slug: realman-real-world-evaluation
+  kind: benchmarks
+  pref_label: Realman real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world benchmark evaluating pick, stack, and place tasks on the Realman
+      robot platform.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Table 3. Real-world evaluation with the Realman Robot across three tasks.
+- slug: franka-real-world-evaluation
+  kind: benchmarks
+  pref_label: Franka real-world evaluation
+  alt_labels: []
+  scope:
+  - text: A real-world benchmark evaluating oven door opening/closing and object picking
+      tasks on the Franka Emika Panda robot.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Table 6. Real-world evaluation with the Franka Robot across four tasks.
+- slug: task-all
+  kind: benchmarks
+  pref_label: Task (All)
+  alt_labels: []
+  scope:
+  - text: An overall aggregate suite across all three tasks in the Realman real-world
+      evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Table 3. Real-world evaluation with the Realman Robot across three tasks.
+  broader:
+  - realman-real-world-evaluation
+- slug: close-oven
+  kind: benchmarks
+  pref_label: Close Oven
+  alt_labels: []
+  scope:
+  - text: A task to close the oven door in the Franka real-world evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Close the oven door; 2) Open the oven door; 3) Pick up the
+  broader:
+  - franka-real-world-evaluation
+- slug: open-oven
+  kind: benchmarks
+  pref_label: Open Oven
+  alt_labels: []
+  scope:
+  - text: A task to open the oven door in the Franka real-world evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Close the oven door; 2) Open the oven door; 3) Pick up the
+  broader:
+  - franka-real-world-evaluation
+- slug: pick-bowl
+  kind: benchmarks
+  pref_label: Pick Bowl
+  alt_labels: []
+  scope:
+  - text: A task to pick up a bowl containing food in the Franka real-world evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: green brush; 4) Pick up a bowl containing food.
+  broader:
+  - franka-real-world-evaluation
+- slug: pick-brush
+  kind: benchmarks
+  pref_label: Pick Brush
+  alt_labels: []
+  scope:
+  - text: A task to pick up a green brush in the Franka real-world evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: green brush; 4) Pick up a bowl containing food.
+  broader:
+  - franka-real-world-evaluation
+- slug: avg
+  kind: benchmarks
+  pref_label: Avg
+  alt_labels: []
+  scope:
+  - text: Average success rate across all four Franka real-world evaluation tasks.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: Avg.
+  broader:
+  - franka-real-world-evaluation
+- slug: unseen-colors
+  kind: benchmarks
+  pref_label: Unseen Colors
+  alt_labels: []
+  scope:
+  - text: A generalization suite testing unseen object colors in the Realman real-world
+      evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: • Unseen Colors, Shapes, and Categories. We assess per-
+  broader:
+  - realman-real-world-evaluation
+- slug: unseen-shapes
+  kind: benchmarks
+  pref_label: Unseen Shapes
+  alt_labels: []
+  scope:
+  - text: A generalization suite testing unseen object shapes in the Realman real-world
+      evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: • Unseen Colors, Shapes, and Categories. We assess per-
+  broader:
+  - realman-real-world-evaluation
+- slug: unseen-categories
+  kind: benchmarks
+  pref_label: Unseen Categories
+  alt_labels: []
+  scope:
+  - text: A generalization suite testing unseen object categories in the Realman real-world
+      evaluation.
+    quote:
+      paper: 2411x19650
+      page: 7
+      text: • Unseen Colors, Shapes, and Categories. We assess per-
+  broader:
+  - realman-real-world-evaluation
+- slug: visual-aggregation
+  kind: benchmarks
+  pref_label: Visual Aggregation
+  alt_labels:
+  - VA
+  scope:
+  - text: The SIMPLER Visual Aggregation evaluation setting on Google Robot and WidowX
+      250.
+    quote:
+      paper: 2411x19650
+      page: 8
+      text: VA for the SIMPLER Visual Aggregation setting
+  broader:
+  - robotics/benchmarks/simpler
+- slug: franka-real-world-evaluation-tasks
+  kind: benchmarks
+  pref_label: Franka real-world evaluation tasks
+  alt_labels: []
+  scope:
+  - text: A set of real-world robotic manipulation tasks evaluated on a Franka Emika
+      Panda robot, including opening/closing oven doors and picking up objects like
+      a green brush or a bowl containing food.
+    quote:
+      paper: 2411x19650
+      page: 20
+      text: Figure IX. Visual examples of real-world tasks on the Franka robot using
+        our model.

@@ -5,6 +5,7 @@
 * [ALOHA real-world evaluation](benchmarks/aloha-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
+* [Avg](benchmarks/avg.md) - a term
 * [Berkeley Bimanual](benchmarks/berkeley-bimanual.md) - a term
 * [Berkeley Coke](benchmarks/berkeley-coke.md) - a term
 * [Berkeley Insertion](benchmarks/berkeley-insertion.md) - a term
@@ -21,6 +22,7 @@
 * [CALVIN Single Environment](benchmarks/calvin-single-environment.md) - a term
 * [Classroom eval](benchmarks/classroom-eval.md) - a term
 * [Classroom evaluation](benchmarks/classroom-evaluation.md) - a term
+* [Close Oven](benchmarks/close-oven.md) - a term
 * [Cube Transfer](benchmarks/cube-transfer.md) - a term
 * [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
 * [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
@@ -29,6 +31,8 @@
 * [Emergent Skills Evaluation](benchmarks/emergent-skills-evaluation.md) - a term
 * [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
 * [Franka-DROID real-world evaluation](benchmarks/franka-droid-real-world-evaluation.md) - a term
+* [Franka real-world evaluation tasks](benchmarks/franka-real-world-evaluation-tasks.md) - a term
+* [Franka real-world evaluation](benchmarks/franka-real-world-evaluation.md) - a term
 * [Franka-Tabletop real-world evaluation](benchmarks/franka-tabletop-real-world-evaluation.md) - a term
 * [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
@@ -41,31 +45,47 @@
 * [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
 * [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
+* [Open Oven](benchmarks/open-oven.md) - a term
 * [OpenVLA 29-task evaluation on WidowX and Google Robot](benchmarks/openvla-29-task-evaluation-on-widowx-and-google-robot.md) - a term
 * [out-of-distribution](benchmarks/out-of-distribution.md) - a term
 * [Person Recognition](benchmarks/person-recognition.md) - a term
+* [Pick Bowl](benchmarks/pick-bowl.md) - a term
+* [Pick Brush](benchmarks/pick-brush.md) - a term
 * [Prep Tape](benchmarks/prep-tape.md) - a term
 * [Put On Shoe](benchmarks/put-on-shoe.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
+* [Real-World Seen evaluation](benchmarks/real-world-seen-evaluation.md) - a term
+* [Real-World Unseen evaluation](benchmarks/real-world-unseen-evaluation.md) - a term
+* [Realman real-world evaluation](benchmarks/realman-real-world-evaluation.md) - a term
 * [Reasoning](benchmarks/reasoning.md) - a term
 * [RT-1 Generalization Evaluation](benchmarks/rt-1-generalization-evaluation.md) - a term
 * [RT-1 training evaluation](benchmarks/rt-1-training-evaluation.md) - a term
 * [Sauce Pouring real-world evaluation](benchmarks/sauce-pouring-real-world-evaluation.md) - a term
 * [Sauce Spreading real-world evaluation](benchmarks/sauce-spreading-real-world-evaluation.md) - a term
 * [SayCan long-horizon tasks](benchmarks/saycan-long-horizon-tasks.md) - a term
+* [SIMPLER (Variant Aggregation)](benchmarks/simpler-variant-aggregation.md) - a term
+* [SIMPLER (Visual Matching)](benchmarks/simpler-visual-matching.md) - a term
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
 * [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
+* [Task (All)](benchmarks/task-all.md) - a term
 * [Thread Velcro](benchmarks/thread-velcro.md) - a term
+* [Unseen Categories](benchmarks/unseen-categories.md) - a term
+* [Unseen Colors](benchmarks/unseen-colors.md) - a term
 * [Unseen Cups evaluation](benchmarks/unseen-cups-evaluation.md) - a term
 * [Unseen Rooms evaluation](benchmarks/unseen-rooms-evaluation.md) - a term
+* [Unseen Shapes](benchmarks/unseen-shapes.md) - a term
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
+* [Variant Aggregation](benchmarks/variant-aggregation.md) - a term
+* [Visual Aggregation](benchmarks/visual-aggregation.md) - a term
+* [Visual Matching](benchmarks/visual-matching.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
+* [Realman Robot](embodiments/realman-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
