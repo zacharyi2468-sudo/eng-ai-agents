@@ -32,6 +32,7 @@ papers:
   2504x19854: '2504.19854'
   2505x06111: '2505.06111'
   2505x19789: '2505.19789'
+  2506x01844: '2506.01844'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3320,3 +3321,57 @@ terms:
         and Execution (Action)'
   broader:
   - maniskill-widowx-250s-pick-and-place-benchmark
+- slug: so100-real-world-evaluation
+  kind: benchmarks
+  pref_label: SO100 real-world evaluation
+  alt_labels:
+  - SO100 benchmark
+  scope:
+  - text: A real-world benchmark on the SO100 low-cost robot arm evaluating pick-place,
+      stacking, and sorting tasks.
+    quote:
+      paper: 2506x01844
+      page: 11
+      text: Table 3 ∣ Real-world benchmarks (SO100). Success rate (%) using policies
+        trained in single-task setting.
+  broader:
+  - real-world-evaluation
+- slug: so101-real-world-evaluation
+  kind: benchmarks
+  pref_label: SO101 real-world evaluation
+  alt_labels:
+  - SO101 benchmark
+  scope:
+  - text: A real-world benchmark on the SO101 robot arm evaluating a pick-place-lego
+      task with in-distribution and out-of-distribution settings.
+    quote:
+      paper: 2506x01844
+      page: 11
+      text: For the SO101 benchmark, the model is trained on a combination of three
+        datasets, and success rates are reported per task as well as on average.
+  broader:
+  - real-world-evaluation
+- slug: so100-robot
+  kind: embodiments
+  pref_label: SO100 robot
+  alt_labels: []
+  scope:
+  - text: A low-cost robot arm (SO100) used for real-world data collection and evaluation
+      in the SmolVLA paper.
+    quote:
+      paper: 2506x01844
+      page: 11
+      text: Table 3 ∣ Real-world benchmarks (SO100). Success rate (%) using policies
+        trained in single-task setting.
+- slug: so101-robot
+  kind: embodiments
+  pref_label: SO101 robot
+  alt_labels: []
+  scope:
+  - text: A low-cost robot arm (SO101) used for real-world data collection and evaluation
+      in the SmolVLA paper.
+    quote:
+      paper: 2506x01844
+      page: 11
+      text: For the SO101 benchmark, the model is trained on a combination of three
+        datasets, and success rates are reported per task as well as on average.

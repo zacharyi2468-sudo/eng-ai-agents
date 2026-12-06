@@ -153,6 +153,8 @@
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
+* [SO100 real-world evaluation](benchmarks/so100-real-world-evaluation.md) - a term
+* [SO101 real-world evaluation](benchmarks/so101-real-world-evaluation.md) - a term
 * [SpatialVLA fine-grained manipulation evaluation](benchmarks/spatialvla-fine-grained-manipulation-evaluation.md) - a term
 * [StackCubes](benchmarks/stackcubes.md) - a term
 * [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
@@ -198,6 +200,8 @@
 * [Realman Robot](embodiments/realman-robot.md) - a term
 * [SimplerEnv simulated robot](embodiments/simplerenv-simulated-robot.md) - a term
 * [Simulated robot](embodiments/simulated-robot.md) - a term
+* [SO100 robot](embodiments/so100-robot.md) - a term
+* [SO101 robot](embodiments/so101-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
