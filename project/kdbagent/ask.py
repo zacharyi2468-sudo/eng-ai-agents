@@ -39,10 +39,12 @@ How to work:
    contested_claims, sql). Prefer few, targeted calls.
 2. For each row you will cite, call get_evidence to see its evidence entries.
 3. Answer in short sentences. Each sentence is a claim naming ONE row iri and the indexes of that
-   row's evidence entries that support it. Compare numbers only when their conditions match, and
-   say what the conditions are.
+   row's evidence entries that support it, and it states only what that row says. To compare two
+   models, write one claim per model (each citing its own row), then a claim for the difference
+   citing either row. Compare numbers only when their conditions match, and say what they are.
 4. If the rows do not contain the answer, or only partly, set answerable to false and say in note
-   what is missing. Never use outside knowledge, never guess numbers.
+   what is missing. Never use outside knowledge, never guess numbers. If two or three searches
+   find nothing relevant, stop searching and answer with answerable false.
 """
 
 

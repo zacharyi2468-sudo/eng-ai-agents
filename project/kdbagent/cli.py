@@ -132,7 +132,12 @@ def _ask(toml: Path, root: Path, args) -> int:
     project = toml.absolute().parent
     try:
         agent = ask.make_agent(llm.model_from(server), server.settings(), server=server)
-        out, result = ask.answer(agent, ctx, args.question, limits)
+        try:
+            out, result = ask.answer(agent, ctx, args.question, limits)
+        except UsageLimitExceeded as e:
+            # the agent searched until its budget ran out without finding an answer: a refusal
+            out, result = ask.Answer(answerable=False, note=f"The searches found no answer within the "
+                                     f"question's budget ({e})."), None
         cites = ask.citations(ctx, out) if out.answerable else []
         print(ask.render(out, cites))
         saved = None
@@ -150,9 +155,10 @@ def _ask(toml: Path, root: Path, args) -> int:
             for n, path in enumerate(made, 1):
                 print(f"  [{n}] {path}")
             print(f"  annotated PDFs: {root / 'annotated'}")
-        usage = result.usage() if callable(result.usage) else result.usage
+        usage = None if result is None else (result.usage() if callable(result.usage) else result.usage)
         entry = history.record(project, ctx, args.question, out, cites, server.cfg.model, usage, saved)
-        print(f"\n(history #{entry}; tokens in {usage.input_tokens}, out {usage.output_tokens})")
+        tokens = f"; tokens in {usage.input_tokens}, out {usage.output_tokens}" if usage else ""
+        print(f"\n(history #{entry}{tokens})")
     finally:
         ctx.lake.close()
     return 0

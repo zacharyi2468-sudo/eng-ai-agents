@@ -420,3 +420,16 @@ def test_ask_survives_parallel_tool_calls(project, monkeypatch, capsys):
     assert kdb(project, "ask", "Compare OpenVLA and Octo.") == 0
     out = capsys.readouterr()
     assert "busy" not in out.err and "open VLA" in out.out, out
+
+
+def test_running_out_of_budget_is_a_refusal(project, monkeypatch, capsys):
+    from pydantic_ai.exceptions import UsageLimitExceeded
+
+    def spent(*args, **kwargs):
+        raise UsageLimitExceeded("The next request would exceed the request_limit of 12.")
+
+    monkeypatch.setattr(ask, "answer", spent)
+    assert kdb(project, "ask", "What success rate does GPT-4 reach on CALVIN?") == 0
+    assert "does not contain the answer" in capsys.readouterr().out
+    assert kdb(project, "history") == 0
+    assert "refused" in capsys.readouterr().out
