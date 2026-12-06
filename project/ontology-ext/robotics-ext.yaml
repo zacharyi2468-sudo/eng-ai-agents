@@ -25,6 +25,7 @@ papers:
   2412x14058: '2412.14058'
   2501x09747: '2501.09747'
   2501x15830: '2501.15830'
+  2502x19645: '2502.19645'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -2532,3 +2533,85 @@ terms:
         actions to 3D space (Fig. 2), delivering notable strengths in efficient action
         representation (Fig. 3), fast token decoding (Fig. 1), and flexible post-training
         transfer (Sec. III-B).
+- slug: a100-gpu
+  kind: embodiments
+  pref_label: A100 GPU
+  alt_labels:
+  - NVIDIA A100
+  scope:
+  - text: The GPU used for measuring model inference throughput and latency in the
+      paper.
+    quote:
+      paper: 2502x19645
+      page: 5
+      text: NVIDIA A100 GPU.
+- slug: aloha-fold-shorts-real-world-evaluation
+  kind: benchmarks
+  pref_label: ALOHA fold shorts real-world evaluation
+  alt_labels:
+  - fold shorts ALOHA task
+  scope:
+  - text: A bimanual manipulation benchmark on ALOHA where the robot must fold a pair
+      of shorts, evaluated with a 5-stage cumulative scoring system (grasping bottom
+      edge, folding in half, grasping waistband, folding in half again, moving shorts
+      forward).
+    quote:
+      paper: 2502x19645
+      page: 23
+      text: 'TABLE X: Detailed results for the “fold shorts” ALOHA task. Success is
+        assessed using a staged scoring system, with 20 points allocated to each of
+        five task stages.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: aloha-fold-shirt-real-world-evaluation
+  kind: benchmarks
+  pref_label: ALOHA fold shirt real-world evaluation
+  alt_labels:
+  - fold shirt ALOHA task
+  scope:
+  - text: A bimanual manipulation benchmark on ALOHA where the robot must fold a shirt,
+      evaluated with a 10-stage cumulative scoring system including a penalty for
+      a large portion of the shirt sticking out after the final fold.
+    quote:
+      paper: 2502x19645
+      page: 23
+      text: 'TABLE XI: Detailed results for the “fold shirt” ALOHA task. Success is
+        assessed using a staged scoring system, with 10 points allocated to each of
+        ten task stages.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: aloha-scoop-x-into-bowl-real-world-evaluation
+  kind: benchmarks
+  pref_label: ALOHA scoop X into bowl real-world evaluation
+  alt_labels:
+  - scoop X into bowl ALOHA task
+  scope:
+  - text: A bimanual manipulation benchmark on ALOHA where the robot must scoop a
+      food item into a bowl, evaluated with a staged scoring system including penalties
+      for spilling food or not emptying the spoon.
+    quote:
+      paper: 2502x19645
+      page: 23
+      text: 'TABLE XII: Detailed results for the “scoop X into bowl” ALOHA task. Success
+        is assessed using a staged scoring system. Points are awarded cumulatively,
+        requiring successful completion of prior stages to receive a nonzero score
+        in subsequent stages.'
+  broader:
+  - aloha-real-world-evaluation
+- slug: aloha-put-x-into-pot-real-world-evaluation
+  kind: benchmarks
+  pref_label: ALOHA put X into pot real-world evaluation
+  alt_labels:
+  - put X into pot ALOHA task
+  scope:
+  - text: A bimanual manipulation benchmark on ALOHA where the robot must put a target
+      food object into a pot, evaluated with a staged scoring system; includes both
+      in-distribution and out-of-distribution versions with unseen distractor bowls
+      and varied object positions.
+    quote:
+      paper: 2502x19645
+      page: 23
+      text: 'TABLE XIII: Detailed results for the “put X into pot” ALOHA task (combined
+        results for in-distribution and out-of-distribution evaluations).'
+  broader:
+  - aloha-real-world-evaluation

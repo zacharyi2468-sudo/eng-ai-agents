@@ -4,7 +4,11 @@
 * [6DoF Mug Flipping real-world evaluation](benchmarks/6dof-mug-flipping-real-world-evaluation.md) - a term
 * [Action grid resolution ablation](benchmarks/action-grid-resolution-ablation.md) - a term
 * [Adaptive Action Grids evaluation](benchmarks/adaptive-action-grids-evaluation.md) - a term
+* [ALOHA fold shirt real-world evaluation](benchmarks/aloha-fold-shirt-real-world-evaluation.md) - a term
+* [ALOHA fold shorts real-world evaluation](benchmarks/aloha-fold-shorts-real-world-evaluation.md) - a term
+* [ALOHA put X into pot real-world evaluation](benchmarks/aloha-put-x-into-pot-real-world-evaluation.md) - a term
 * [ALOHA real-world evaluation](benchmarks/aloha-real-world-evaluation.md) - a term
+* [ALOHA scoop X into bowl real-world evaluation](benchmarks/aloha-scoop-x-into-bowl-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
 * [Avg](benchmarks/avg.md) - a term
@@ -147,6 +151,7 @@
 * [Visual Matching](benchmarks/visual-matching.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [WIDOWX-250 real robot evaluation](benchmarks/widowx-250-real-robot-evaluation.md) - a term
+* [A100 GPU](embodiments/a100-gpu.md) - a term
 * [A6000 GPU](embodiments/a6000-gpu.md) - a term
 * [ARX robot (bi-manual)](embodiments/arx-robot-bi-manual.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
