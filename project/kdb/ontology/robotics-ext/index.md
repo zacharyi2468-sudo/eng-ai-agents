@@ -110,6 +110,7 @@
 * [Pick Coke Can Laying](benchmarks/pick-coke-can-laying.md) - a term
 * [Pick Coke Can Standing Horizontal](benchmarks/pick-coke-can-standing-horizontal.md) - a term
 * [Pick Coke Can Standing Vertical](benchmarks/pick-coke-can-standing-vertical.md) - a term
+* [Piper arm real-world evaluation](benchmarks/piper-arm-real-world-evaluation.md) - a term
 * [Place Plush Toy Closest to Robot on Car](benchmarks/place-plush-toy-closest-to-robot-on-car.md) - a term
 * [Place the White Pot on the Cutting Board](benchmarks/place-the-white-pot-on-the-cutting-board.md) - a term
 * [PlaceTennis](benchmarks/placetennis.md) - a term
@@ -126,6 +127,7 @@
 * [Put Red Cube on Green Car](benchmarks/put-red-cube-on-green-car.md) - a term
 * [Put the Banana in the Basket](benchmarks/put-the-banana-in-the-basket.md) - a term
 * [Put the carrot in the plate](benchmarks/put-the-carrot-in-the-plate.md) - a term
+* [R2R](benchmarks/r2r.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
 * [Real-World Seen evaluation](benchmarks/real-world-seen-evaluation.md) - a term
 * [Real-World Unseen evaluation](benchmarks/real-world-unseen-evaluation.md) - a term
@@ -177,6 +179,7 @@
 * [Visual Matching Standing Horizontal](benchmarks/visual-matching-standing-horizontal.md) - a term
 * [Visual Matching Standing Vertical](benchmarks/visual-matching-standing-vertical.md) - a term
 * [Visual Matching](benchmarks/visual-matching.md) - a term
+* [VLN-CE Room2Room (R2R)](benchmarks/vln-ce-room2room-r2r.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [WIDOWX-250 real robot evaluation](benchmarks/widowx-250-real-robot-evaluation.md) - a term
 * [A100 GPU](embodiments/a100-gpu.md) - a term
@@ -187,6 +190,7 @@
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
 * [MetaWorld simulated robot](embodiments/metaworld-simulated-robot.md) - a term
+* [Piper arm (AgileX Robotics)](embodiments/piper-arm-agilex-robotics.md) - a term
 * [Realman Robot](embodiments/realman-robot.md) - a term
 * [SimplerEnv simulated robot](embodiments/simplerenv-simulated-robot.md) - a term
 * [Simulated robot](embodiments/simulated-robot.md) - a term
@@ -195,6 +199,7 @@
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
 * [Language grounding](perturbations/language-grounding.md) - a term
 * [Language instruction (disjunctive)](perturbations/language-instruction-disjunctive.md) - a term
+* [Lightning Variation](perturbations/lightning-variation.md) - a term
 * [match](perturbations/match.md) - a term
 * [Motion generalization (height variations)](perturbations/motion-generalization-height-variations.md) - a term
 * [Motion generalization (unseen positions/orientations)](perturbations/motion-generalization-unseen-positions-orientations.md) - a term
@@ -225,6 +230,7 @@
 * [Unseen objects (Easy)](perturbations/unseen-objects-easy.md) - a term
 * [Unseen objects, unseen environment](perturbations/unseen-objects-unseen-environment.md) - a term
 * [variant](perturbations/variant.md) - a term
+* [Visual Distractor](perturbations/visual-distractor.md) - a term
 * [Visual generalization (cluttered environments)](perturbations/visual-generalization-cluttered-environments.md) - a term
 * [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
 * [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term

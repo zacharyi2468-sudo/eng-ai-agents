@@ -30,6 +30,7 @@ papers:
   2503x19757: '2503.19757'
   2503x22020: '2503.22020'
   2504x19854: '2504.19854'
+  2505x06111: '2505.06111'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3142,3 +3143,90 @@ terms:
       page: 9
       text: To economically evaluate the adaptability of NORA to new robot embodiments,
         we employ LIBERO Simulation Benchmark (Liu et al., 2023).
+- slug: piper-arm-agilex-robotics
+  kind: embodiments
+  pref_label: Piper arm (AgileX Robotics)
+  alt_labels:
+  - AgileX Piper arm
+  - Piper arm
+  scope:
+  - text: A 7-DoF robot arm from AgileX Robotics used for real-world experiments with
+      a third-view Orbecc DABAI RGB-D camera.
+    quote:
+      paper: 2505x06111
+      page: 8
+      text: with a Piper arm from AgileX Robotics featuring a 7-DoF
+- slug: vln-ce-room2room-r2r
+  kind: benchmarks
+  pref_label: VLN-CE Room2Room (R2R)
+  alt_labels:
+  - R2R in VLN-CE
+  - Room2Room VLN-CE
+  scope:
+  - text: The Room2Room task in the VLN-CE benchmark, evaluating vision-and-language
+      navigation in photorealistic indoor environments.
+    quote:
+      paper: 2505x06111
+      page: 7
+      text: Specifically, we focus on the Room2Room (R2R) [4] task in VLN-CE, one
+        of the most widely recognized benchmarks in vision-and-language navigation
+        (VLN).
+- slug: piper-arm-real-world-evaluation
+  kind: benchmarks
+  pref_label: Piper arm real-world evaluation
+  alt_labels:
+  - Piper real-world evaluation
+  - AgileX Piper real-world evaluation
+  scope:
+  - text: 'A real-world robot evaluation suite using a Piper arm (AgileX Robotics)
+      with a third-view RGB-D camera, comprising four tasks: Store the screwdriver,
+      Clean the cutting board, Fold towel twice, Stack tower of hanoi.'
+    quote:
+      paper: 2505x06111
+      page: 8
+      text: 'To evaluate policies, we design a comprehensive set of tasks that span
+        various dimensions of policy capabilities, including:'
+  broader:
+  - real-world-evaluation
+- slug: lightning-variation
+  kind: perturbations
+  pref_label: Lightning Variation
+  alt_labels:
+  - Lighting Variation
+  - Light Condition Change
+  scope:
+  - text: A perturbation where ambient light is dimmed and strong directional lighting
+      is applied to test visual robustness.
+    quote:
+      paper: 2505x06111
+      page: 8
+      text: '(a) Lightning Variation: We dimmed the ambient light and applied strong
+        lighting in a specified direction.'
+  broader:
+  - robotics/perturbations/light-conditions
+- slug: visual-distractor
+  kind: perturbations
+  pref_label: Visual Distractor
+  alt_labels:
+  - Clutter Distractors
+  scope:
+  - text: A perturbation where extra objects (bowl, notebook, tape) are added to the
+      tabletop as visual distractors.
+    quote:
+      paper: 2505x06111
+      page: 8
+      text: '(b) Visual Distractor: We added a bowl, notebook, and tape on the tabletop.'
+  broader:
+  - distractors
+- slug: r2r
+  kind: benchmarks
+  pref_label: R2R
+  alt_labels:
+  - Room-to-Room
+  scope:
+  - text: A vision-and-language navigation benchmark used to evaluate long-horizon
+      navigation policies.
+    quote:
+      paper: 2505x06111
+      page: 10
+      text: larly in long-horizon tasks, such as LIBERO-Long and R2R.
