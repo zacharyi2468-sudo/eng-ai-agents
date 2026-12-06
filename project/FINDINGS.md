@@ -42,19 +42,30 @@ instruction, light conditions, background texture, sensor noise and object layou
 unperturbed baselines. Three new extension terms were needed for the paper's ablations:
 "All-black ablation", "Third-person view masked ablation" and "Compositional perturbation pair".
 
-## 2. Contradictions
+## 2. Contradictions, superseded claims and `contested` rows
 
-**LIBERO-Plus produced no new `contested` rows, and this is the correct outcome.** Its unperturbed
-baselines agree with the original papers' numbers. OpenVLA's 76.5% average success on standard
-LIBERO matches the 76.5% reported by OpenVLA-OFT (2502.19645 p.6), and π₀'s 94.2% matches the same
-table. Everything else LIBERO-Plus reports is under a perturbation, a condition no earlier paper
-measured, so the kDB treats it as new information, not as a dispute. Nothing in the earlier results
-was disproved; LIBERO-Plus shows that those results do not hold once the conditions change.
+**Contested rows written by this ingest: none.** The ingest writes a `contested` row only when two
+papers report different numbers for the same model under the same conditions (task, benchmark,
+suite, embodiment, perturbation, metric). LIBERO-Plus's unperturbed baselines agree with the
+original papers: OpenVLA 76.5% and π₀ 94.2% on standard LIBERO, the same as OpenVLA-OFT's table
+(2502.19645 p.6). So no number is contradicted under identical conditions.
 
-The kDB has 20 `contested` rows, all from Submission 1. Examples include RT-1 on the Google Robot
-evaluation (92% in Open X-Embodiment vs 97% in RT-1) and OpenVLA-OFT on LIBERO-Spatial (97.6% in
-its own paper vs 91.6% in SimpleVLA-RL). In each case the older claim is kept and the disputing
-evidence is linked to it, so neither number is lost.
+**Claims the new paper supersedes.** LIBERO-Plus does not dispute the earlier numbers. It shows
+that the conclusion people draw from them, that these models have mastered LIBERO, does not hold
+once the scene changes. Each pair below is stored as two result rows, linked through the same
+model and suite:
+
+| earlier claim (source) | LIBERO-Plus finding (source) |
+|---|---|
+| OpenVLA 76.5% on LIBERO (2502.19645 p.6) | 15.6% under all perturbations, 0.8% under camera viewpoint (2510.13626 p.9) |
+| π₀ 94.2% on LIBERO (2502.19645 p.6) | 53.6% under all perturbations, 13.8% under camera viewpoint (2510.13626 p.9) |
+| UniVLA 95.0% on LIBERO-Spatial (2505.06111 p.10) | 1.1% on LIBERO-Spatial under camera viewpoint (2510.13626 p.31) |
+| OpenVLA-OFT 97.6% on LIBERO-Spatial (2502.19645 p.23) | 69.6% on LIBERO-Plus overall (2510.13626 p.9) |
+
+The 20 `contested` rows in the kDB all predate this ingest (Submission 1). Examples are RT-1 on the
+Google Robot evaluation (92% in 2310.08864 vs 97% in 2212.06817) and OpenVLA-OFT on LIBERO-Spatial
+(97.6% in 2502.19645 vs 91.6% in 2509.09674). Each keeps the older claim and links the disputing
+evidence.
 
 ## 3. What the new paper tells us
 
@@ -88,11 +99,4 @@ dataset) recovers most of the camera robustness, but not the robustness to the r
   twice at different granularity. Each row cites its own table cell, so this is redundancy, not an
   error.
 
-## 5. How the update was kept incremental
-
-Rows are keyed by deterministic IRIs (results by paper, page and cell position). Names resolve
-against the lake's registry before anything is written. Every write goes through `UpsertObjects`
-after a dry run, and contradictions are detected in code by comparing a new result's full condition
-tuple (model, task, benchmark, suite, embodiment, perturbation, metric) with every stored result.
-As a result, the update could only add rows or append evidence; it could not silently replace an
-earlier paper's claim.
+The complete list of changed rows and pages is in [FINDINGS-appendix-rows.md](FINDINGS-appendix-rows.md).
