@@ -13,6 +13,7 @@ from __future__ import annotations
 import functools
 import json
 import re
+import threading
 from dataclasses import dataclass
 
 from kdb_tools.actions import Context
@@ -71,13 +72,19 @@ class AskDeps:
 MAX_ROWS = 40
 
 
+# Pydantic AI runs sync tools in worker threads, several at once when the model calls tools in
+# parallel; the lake's DuckDB connection takes one call at a time, so tools take turns.
+LAKE_LOCK = threading.RLock()
+
+
 def _retry(fn):
     @functools.wraps(fn)
     def wrapped(*args, **kwargs):
-        try:
-            return fn(*args, **kwargs)
-        except ToolInputError as e:
-            raise ModelRetry(str(e)) from e
+        with LAKE_LOCK:
+            try:
+                return fn(*args, **kwargs)
+            except ToolInputError as e:
+                raise ModelRetry(str(e)) from e
     return wrapped
 
 
@@ -276,6 +283,10 @@ def make_agent(model, settings: dict | None = None, retries: int = 2, server: ll
 
     @agent.output_validator
     def claims_cite_real_evidence(ctx: RunContext[AskDeps], answer: Answer) -> Answer:
+        with LAKE_LOCK:
+            return _check_claims(ctx, answer)
+
+    def _check_claims(ctx: RunContext[AskDeps], answer: Answer) -> Answer:
         if answer.answerable and not answer.claims:
             raise ModelRetry("answerable is true but there are no claims; cite rows, or set answerable to false")
         for c in answer.claims:

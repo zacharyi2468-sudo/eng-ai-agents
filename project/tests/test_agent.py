@@ -393,3 +393,30 @@ def test_fix_name_evidence_moves_a_name_ground_cannot_find(project, monkeypatch)
         assert V.validate(project / "kdb", lake=ctx.lake).findings == []
     finally:
         ctx.lake.close()
+
+
+def test_ask_survives_parallel_tool_calls(project, monkeypatch, capsys):
+    pdf = project / "kdb" / "papers" / "2406.09246.pdf"
+    model, _ = scripted(first_paper_output(pdf))
+    monkeypatch.setattr("kdbagent.llm.model_from", lambda server: model)
+    monkeypatch.setattr("kdbagent.llm.check_usage", lambda result, est: None)
+    assert kdb(project, "ingest", str(pdf)) == 0
+    capsys.readouterr()
+
+    def many(messages, info):  # real models often call several tools in one turn
+        return ModelResponse(parts=[
+            ToolCallPart("search_results", {"model": "OpenVLA"}, tool_call_id="a"),
+            ToolCallPart("search_results", {"model": "Octo"}, tool_call_id="b"),
+            ToolCallPart("find_entities", {"name": "Open X"}, tool_call_id="c"),
+            ToolCallPart("search_trained_on", {"model": "OpenVLA"}, tool_call_id="d"),
+            ToolCallPart("sql", {"query": "SELECT title FROM models"}, tool_call_id="e"),
+            ToolCallPart("get_evidence", {"iri": "https://data.aegean.ai/vla/team-7/models/openvla"}, tool_call_id="f")])
+
+    answer = {"answerable": True, "claims": [{"text": "OpenVLA is an open VLA model.",
+                                              "object": "https://data.aegean.ai/vla/team-7/models/openvla",
+                                              "evidence": [0]}]}
+    model2, _ = scripted(many, many, answer)
+    monkeypatch.setattr("kdbagent.llm.model_from", lambda server: model2)
+    assert kdb(project, "ask", "Compare OpenVLA and Octo.") == 0
+    out = capsys.readouterr()
+    assert "busy" not in out.err and "open VLA" in out.out, out
