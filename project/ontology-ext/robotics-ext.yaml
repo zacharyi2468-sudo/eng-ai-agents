@@ -34,6 +34,7 @@ papers:
   2505x19789: '2505.19789'
   2506x01844: '2506.01844'
   2509x09674: '2509.09674'
+  2510x13626: '2510.13626'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3539,3 +3540,48 @@ terms:
       text: Pick Dual Bottles
   broader:
   - robotics/tasks/manipulation
+- slug: all-black-ablation
+  kind: perturbations
+  pref_label: All-black ablation
+  alt_labels:
+  - All cameras masked
+  scope:
+  - text: An extreme ablation where all camera inputs are replaced with black frames,
+      removing all visual information.
+    quote:
+      paper: 2510x13626
+      page: 4
+      text: all-black, where all camera inputs are replaced with black frames
+  broader:
+  - robotics/perturbations/perturbation
+- slug: third-person-view-masked-ablation
+  kind: perturbations
+  pref_label: Third-person view masked ablation
+  alt_labels:
+  - 3rd-black
+  - Third-person camera masked
+  scope:
+  - text: An ablation where only the third-person camera input is masked, preserving
+      the wrist camera, to test reliance on close-range visual cues.
+    quote:
+      paper: 2510x13626
+      page: 4
+      text: where only the third-view image is masked
+  broader:
+  - robotics/perturbations/perturbation
+- slug: compositional-perturbation-pair
+  kind: perturbations
+  pref_label: Compositional perturbation pair
+  alt_labels: []
+  scope:
+  - text: A joint perturbation of two dimensions (e.g., layout and environment) used
+      in LIBERO-Plus to evaluate compositional generalization of vision-language-action
+      models.
+    quote:
+      paper: 2510x13626
+      page: 23
+      text: Each diagonal entry corresponds to the performance under a single perturbation
+        dimension, while the off-diagonal entries represent joint perturbations of
+        two dimensions.
+  broader:
+  - robotics/perturbations/perturbation

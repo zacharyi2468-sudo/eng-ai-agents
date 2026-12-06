@@ -207,6 +207,8 @@
 * [SO100 robot](embodiments/so100-robot.md) - a term
 * [SO101 robot](embodiments/so101-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
+* [All-black ablation](perturbations/all-black-ablation.md) - a term
+* [Compositional perturbation pair](perturbations/compositional-perturbation-pair.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Domain randomization (clutter, lighting, background, tabletop height, language instructions)](perturbations/domain-randomization-clutter-lighting-background-tabletop-height-language-instructions.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
@@ -236,6 +238,7 @@
 * [semantic generalization](perturbations/semantic-generalization.md) - a term
 * [Table texture](perturbations/table-texture.md) - a term
 * [Teleoperation frequency](perturbations/teleoperation-frequency.md) - a term
+* [Third-person view masked ablation](perturbations/third-person-view-masked-ablation.md) - a term
 * [Unseen backgrounds (Easy)](perturbations/unseen-backgrounds-easy.md) - a term
 * [Unseen backgrounds (Hard)](perturbations/unseen-backgrounds-hard.md) - a term
 * [Unseen environments (Easy)](perturbations/unseen-environments-easy.md) - a term
