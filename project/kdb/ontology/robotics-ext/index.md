@@ -76,6 +76,7 @@
 * [Industrial Average](benchmarks/industrial-average.md) - a term
 * [Language-Table simulation](benchmarks/language-table-simulation.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
+* [LIBERO Simulation Benchmark](benchmarks/libero-simulation-benchmark.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
 * [Lift the red chili pepper](benchmarks/lift-the-red-chili-pepper.md) - a term

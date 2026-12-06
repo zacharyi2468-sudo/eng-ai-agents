@@ -29,6 +29,7 @@ papers:
   2503x14734: '2503.14734'
   2503x19757: '2503.19757'
   2503x22020: '2503.22020'
+  2504x19854: '2504.19854'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3128,3 +3129,16 @@ terms:
         out of pot”; Language: “put eggplant or red bottle into pot”.'
   broader:
   - robotics/perturbations/perturbation
+- slug: libero-simulation-benchmark
+  kind: benchmarks
+  pref_label: LIBERO Simulation Benchmark
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark with four task suites (LIBERO-Spatial, LIBERO-Object,
+      LIBERO-Goal, LIBERO-Long) used to evaluate policy generalization across short-
+      and long-horizon tasks.
+    quote:
+      paper: 2504x19854
+      page: 9
+      text: To economically evaluate the adaptability of NORA to new robot embodiments,
+        we employ LIBERO Simulation Benchmark (Liu et al., 2023).
