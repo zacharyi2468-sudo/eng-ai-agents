@@ -28,6 +28,7 @@ papers:
   2502x19645: '2502.19645'
   2503x14734: '2503.14734'
   2503x19757: '2503.19757'
+  2503x22020: '2503.22020'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3079,3 +3080,51 @@ terms:
       text: Table 12. The impact of the number of denoising steps (# Steps) of DDIM
         on Google Robot Simulation during inference, trained with 1000 DDPM denoising
         steps.
+- slug: visual-generalization-cluttered-environments
+  kind: perturbations
+  pref_label: Visual generalization (cluttered environments)
+  alt_labels:
+  - Visual category
+  scope:
+  - text: 'Generalization category testing visual reasoning with cluttered environments,
+      task: put eggplant into pot.'
+    quote:
+      paper: 2503x22020
+      page: 7
+      text: 'Visual: “put eggplant into pot” with cluttered environments; Motion:
+        “put carrot on plate” with height variations; Semantic: “take purple grapes
+        out of pot”; Language: “put eggplant or red bottle into pot”.'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: motion-generalization-height-variations
+  kind: perturbations
+  pref_label: Motion generalization (height variations)
+  alt_labels:
+  - Motion category
+  scope:
+  - text: 'Generalization category testing motion adaptation with height variations,
+      task: put carrot on plate.'
+    quote:
+      paper: 2503x22020
+      page: 7
+      text: 'Visual: “put eggplant into pot” with cluttered environments; Motion:
+        “put carrot on plate” with height variations; Semantic: “take purple grapes
+        out of pot”; Language: “put eggplant or red bottle into pot”.'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: language-instruction-disjunctive
+  kind: perturbations
+  pref_label: Language instruction (disjunctive)
+  alt_labels:
+  - Language category
+  scope:
+  - text: 'Generalization category testing language understanding with disjunctive
+      instructions, task: put eggplant or red bottle into pot.'
+    quote:
+      paper: 2503x22020
+      page: 7
+      text: 'Visual: “put eggplant into pot” with cluttered environments; Motion:
+        “put carrot on plate” with height variations; Semantic: “take purple grapes
+        out of pot”; Language: “put eggplant or red bottle into pot”.'
+  broader:
+  - robotics/perturbations/perturbation

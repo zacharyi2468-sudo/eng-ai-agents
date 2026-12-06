@@ -193,7 +193,9 @@
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
 * [Language grounding](perturbations/language-grounding.md) - a term
+* [Language instruction (disjunctive)](perturbations/language-instruction-disjunctive.md) - a term
 * [match](perturbations/match.md) - a term
+* [Motion generalization (height variations)](perturbations/motion-generalization-height-variations.md) - a term
 * [Motion generalization (unseen positions/orientations)](perturbations/motion-generalization-unseen-positions-orientations.md) - a term
 * [Motion generalization](perturbations/motion-generalization.md) - a term
 * [Multi-human demonstrations](perturbations/multi-human-demonstrations.md) - a term
@@ -222,6 +224,7 @@
 * [Unseen objects (Easy)](perturbations/unseen-objects-easy.md) - a term
 * [Unseen objects, unseen environment](perturbations/unseen-objects-unseen-environment.md) - a term
 * [variant](perturbations/variant.md) - a term
+* [Visual generalization (cluttered environments)](perturbations/visual-generalization-cluttered-environments.md) - a term
 * [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
 * [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term
 * [Open close drawer](tasks/open-close-drawer.md) - a term
