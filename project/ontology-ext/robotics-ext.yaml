@@ -23,6 +23,7 @@ papers:
   2409x12514: '2409.12514'
   2412x10345: '2412.10345'
   2412x14058: '2412.14058'
+  2501x09747: '2501.09747'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -2031,3 +2032,16 @@ terms:
       text: ABC
   broader:
   - robotics/benchmarks/calvin
+- slug: arx-robot-bi-manual
+  kind: embodiments
+  pref_label: ARX robot (bi-manual)
+  alt_labels:
+  - ARX robot
+  - bi-manual ARX
+  scope:
+  - text: A bi-manual robot platform used for shirt folding and laundry folding tasks
+      at 50 Hz.
+    quote:
+      paper: 2501x09747
+      page: 7
+      text: a bi-manual ARX robot setup

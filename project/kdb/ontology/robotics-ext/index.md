@@ -111,6 +111,7 @@
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [WIDOWX-250 real robot evaluation](benchmarks/widowx-250-real-robot-evaluation.md) - a term
 * [A6000 GPU](embodiments/a6000-gpu.md) - a term
+* [ARX robot (bi-manual)](embodiments/arx-robot-bi-manual.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
