@@ -31,6 +31,7 @@ papers:
   2503x22020: '2503.22020'
   2504x19854: '2504.19854'
   2505x06111: '2505.06111'
+  2505x19789: '2505.19789'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3230,3 +3231,92 @@ terms:
       paper: 2505x06111
       page: 10
       text: larly in long-horizon tasks, such as LIBERO-Long and R2R.
+- slug: pick-and-place-task
+  kind: benchmarks
+  pref_label: pick-and-place task
+  alt_labels:
+  - pick-and-place task described in Sec. 5.1
+  scope:
+  - text: A simulated pick-and-place task used as the primary benchmark for evaluating
+      RL fine-tuning algorithms and design choices in the paper.
+    quote:
+      paper: 2505x19789
+      page: 5
+      text: We evaluate the performance on the pick-and-place task described in Sec.
+        5.1.
+- slug: maniskill-widowx-250s-pick-and-place-benchmark
+  kind: benchmarks
+  pref_label: ManiSkill WidowX-250S pick-and-place benchmark
+  alt_labels:
+  - VSE generalization benchmark
+  scope:
+  - text: A simulated pick-and-place benchmark in ManiSkill with an 8-DoF WidowX-250S
+      arm, featuring OOD generalization across Vision, Semantics, and Execution dimensions
+      with assets from Objaverse and Stable Diffusion.
+    quote:
+      paper: 2505x19789
+      page: 7
+      text: Built upon these assets, our tasks run in ManiSkill (Tao et al., 2024)
+        with an 8-DoF WidowX-250S arm.
+- slug: unseen-objects-and-tables
+  kind: perturbations
+  pref_label: unseen objects and tables
+  alt_labels:
+  - unseen objects/tables
+  - OOD object/table split
+  scope:
+  - text: A combined perturbation where both objects and table surfaces are held out
+      of distribution during evaluation.
+    quote:
+      paper: 2505x19789
+      page: 8
+      text: At convergence, it performs comparably to SFT-16k in the training setting
+        and 42.6 % better on unseen objects and tables
+  broader:
+  - robotics/perturbations/perturbation
+- slug: open-articulated-objects
+  kind: tasks
+  pref_label: Open articulated objects
+  alt_labels:
+  - Open articulated objects task
+  - Articulated object opening
+  scope:
+  - text: A manipulation task where the robot must grasp a handle on an articulated
+      object and open the door past 20 degrees.
+    quote:
+      paper: 2505x19789
+      page: 22
+      text: we design an open articulated objects task, and replace the WidowX robot
+        arm with a Franka Panda arm to provide a larger working space
+  broader:
+  - robotics/tasks/articulated-object-manipulation
+- slug: action-chunking-tasks-benchmark
+  kind: benchmarks
+  pref_label: Action Chunking Tasks Benchmark
+  alt_labels:
+  - Action Chunking Tasks
+  scope:
+  - text: A simulated benchmark evaluating action chunking across different manipulation
+      tasks and perturbations.
+    quote:
+      paper: 2505x19789
+      page: 23
+      text: 'Table 3: Detailed results across different tasks with action chunking,
+        with the best results across SFT and RL highlighted in bold.'
+- slug: vision-semantics-execution-generalization-benchmark
+  kind: benchmarks
+  pref_label: Vision-Semantics-Execution generalization benchmark
+  alt_labels: []
+  scope:
+  - text: 'A benchmark probing VLA generalization across three dimensions: Vision
+      (dynamic textures, unseen tables, image noise), Semantics (unseen objects, receptacles,
+      instruction phrasings, multi-object, distractive receptacle, multi-receptacle),
+      and Execution (unseen object/receptacle positions, robot initial pose, mid-episode
+      object reposition).'
+    quote:
+      paper: 2505x19789
+      page: 7
+      text: 'we define three dimensions of generalization: Vision, Semantics (Language),
+        and Execution (Action)'
+  broader:
+  - maniskill-widowx-250s-pick-and-place-benchmark

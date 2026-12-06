@@ -2,6 +2,7 @@
 
 * [About this ontology](ontology.md) - what it covers and what it extends
 * [6DoF Mug Flipping real-world evaluation](benchmarks/6dof-mug-flipping-real-world-evaluation.md) - a term
+* [Action Chunking Tasks Benchmark](benchmarks/action-chunking-tasks-benchmark.md) - a term
 * [Action grid resolution ablation](benchmarks/action-grid-resolution-ablation.md) - a term
 * [Adaptive Action Grids evaluation](benchmarks/adaptive-action-grids-evaluation.md) - a term
 * [ALOHA fold shirt real-world evaluation](benchmarks/aloha-fold-shirt-real-world-evaluation.md) - a term
@@ -80,6 +81,7 @@
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
 * [Lift the red chili pepper](benchmarks/lift-the-red-chili-pepper.md) - a term
+* [ManiSkill WidowX-250S pick-and-place benchmark](benchmarks/maniskill-widowx-250s-pick-and-place-benchmark.md) - a term
 * [ManiSkill2-All](benchmarks/maniskill2-all.md) - a term
 * [ManiSkill2-C-YCB](benchmarks/maniskill2-c-ycb.md) - a term
 * [ManiSkill2-EGAD](benchmarks/maniskill2-egad.md) - a term
@@ -104,6 +106,7 @@
 * [Person Recognition](benchmarks/person-recognition.md) - a term
 * [Pick-and-Place Average](benchmarks/pick-and-place-average.md) - a term
 * [Pick-and-Place Seen Average](benchmarks/pick-and-place-seen-average.md) - a term
+* [pick-and-place task](benchmarks/pick-and-place-task.md) - a term
 * [Pick-and-Place Unseen Average](benchmarks/pick-and-place-unseen-average.md) - a term
 * [Pick Bowl](benchmarks/pick-bowl.md) - a term
 * [Pick Brush](benchmarks/pick-brush.md) - a term
@@ -174,6 +177,7 @@
 * [Unseen Shapes](benchmarks/unseen-shapes.md) - a term
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
 * [Variant Aggregation](benchmarks/variant-aggregation.md) - a term
+* [Vision-Semantics-Execution generalization benchmark](benchmarks/vision-semantics-execution-generalization-benchmark.md) - a term
 * [Visual Aggregation](benchmarks/visual-aggregation.md) - a term
 * [Visual Matching Laying](benchmarks/visual-matching-laying.md) - a term
 * [Visual Matching Standing Horizontal](benchmarks/visual-matching-standing-horizontal.md) - a term
@@ -227,6 +231,7 @@
 * [Unseen backgrounds (Hard)](perturbations/unseen-backgrounds-hard.md) - a term
 * [Unseen environments (Easy)](perturbations/unseen-environments-easy.md) - a term
 * [Unseen environments (Hard)](perturbations/unseen-environments-hard.md) - a term
+* [unseen objects and tables](perturbations/unseen-objects-and-tables.md) - a term
 * [Unseen objects (Easy)](perturbations/unseen-objects-easy.md) - a term
 * [Unseen objects, unseen environment](perturbations/unseen-objects-unseen-environment.md) - a term
 * [variant](perturbations/variant.md) - a term
@@ -234,5 +239,6 @@
 * [Visual generalization (cluttered environments)](perturbations/visual-generalization-cluttered-environments.md) - a term
 * [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
 * [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term
+* [Open articulated objects](tasks/open-articulated-objects.md) - a term
 * [Open close drawer](tasks/open-close-drawer.md) - a term
 * [Turn Sink Spout](tasks/turn-sink-spout.md) - a term
