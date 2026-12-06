@@ -92,6 +92,7 @@
 * [TinyVLA UR5 bimanual real-world evaluation](benchmarks/tinyvla-ur5-bimanual-real-world-evaluation.md) - a term
 * [TinyVLA UR5 single-arm real-world evaluation](benchmarks/tinyvla-ur5-single-arm-real-world-evaluation.md) - a term
 * [TinyVLA View Generalization](benchmarks/tinyvla-view-generalization.md) - a term
+* [TraceVLA real-world WidowX-250 evaluation](benchmarks/tracevla-real-world-widowx-250-evaluation.md) - a term
 * [Unseen Categories](benchmarks/unseen-categories.md) - a term
 * [Unseen Colors](benchmarks/unseen-colors.md) - a term
 * [Unseen Cups evaluation](benchmarks/unseen-cups-evaluation.md) - a term
@@ -102,12 +103,14 @@
 * [Visual Aggregation](benchmarks/visual-aggregation.md) - a term
 * [Visual Matching](benchmarks/visual-matching.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
+* [WIDOWX-250 real robot evaluation](benchmarks/widowx-250-real-robot-evaluation.md) - a term
 * [A6000 GPU](embodiments/a6000-gpu.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
 * [MetaWorld simulated robot](embodiments/metaworld-simulated-robot.md) - a term
 * [Realman Robot](embodiments/realman-robot.md) - a term
+* [SimplerEnv simulated robot](embodiments/simplerenv-simulated-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term

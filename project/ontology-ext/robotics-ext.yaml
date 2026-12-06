@@ -21,6 +21,7 @@ papers:
   2410x07864: '2410.07864'
   2411x19650: '2411.19650'
   2409x12514: '2409.12514'
+  2412x10345: '2412.10345'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1895,3 +1896,44 @@ terms:
       paper: 2409x12514
       page: 7
       text: Experiments are conducted using a single A6000 GPU.
+- slug: tracevla-real-world-widowx-250-evaluation
+  kind: benchmarks
+  pref_label: TraceVLA real-world WidowX-250 evaluation
+  alt_labels: []
+  scope:
+  - text: A real-robot benchmark of 8 diverse manipulation tasks (including folding,
+      pick-and-place, pushing, lifting) on a WidowX-250 robot with a fixed third-person
+      camera, used to evaluate TraceVLA and OpenVLA with 10 trials per task.
+    quote:
+      paper: 2412x10345
+      page: 7
+      text: We evaluate TraceVLA on physical WidowX-250 robot manipulation tasks using
+        a fixed-mounted third-person view camera capturing 256 × 256 RGB images.
+- slug: simplerenv-simulated-robot
+  kind: embodiments
+  pref_label: SimplerEnv simulated robot
+  alt_labels:
+  - SimplerEnv robot
+  scope:
+  - text: A simulated robot embodiment used in the SimplerEnv environment for evaluating
+      policy success rates.
+    quote:
+      paper: 2412x10345
+      page: 18
+      text: The effect of varying the line thickness of visual traces on the SimplerEnv
+        Average Success Rate is shown in Table 2.
+  broader:
+  - libero-simulated-robot
+- slug: widowx-250-real-robot-evaluation
+  kind: benchmarks
+  pref_label: WIDOWX-250 real robot evaluation
+  alt_labels:
+  - WIDOWX-250 real robot experiments
+  scope:
+  - text: Real-robot evaluation benchmark using the WIDOWX-250 robot platform, used
+      alongside SimplerEnv for evaluating TraceVLA.
+    quote:
+      paper: 2412x10345
+      page: 21
+      text: In addition to SimplerEnv and WIDOWX-250 real robot experiments, in this
+        section, we conduct an additional experiment on LIBERO simulation benchmarks.
