@@ -446,7 +446,7 @@ class Writer:
             return None
         text, bbox = found
         with pdfplumber.open(self.paper.pdf) as doc:
-            spans = find_quote(doc.pages[page - 1], text, allow_gaps=True)
+            spans = find_quote(doc.pages[page - 1], text)  # as okf-ground looks it up
         span = next((s for s in spans if _inside(s, bbox)), None)
         if span is None:
             return None

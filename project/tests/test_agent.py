@@ -355,3 +355,41 @@ def test_repair_moves_word_boxes_to_value_boxes(project, monkeypatch):
         assert [f for f in g.findings if f.level == "error"] == [], g.findings
     finally:
         ctx.lake.close()
+
+
+def test_fix_name_evidence_moves_a_name_ground_cannot_find(project, monkeypatch):
+    import importlib.util
+
+    from kdb_tools.actions.objects import UpsertObjects
+    from kdbagent import registry as R
+
+    pdf = project / "kdb" / "papers" / "2406.09246.pdf"
+    out = first_paper_output(pdf)
+    out["models"] = out["models"][:1]  # Octo now comes only from its table row: name-cell evidence
+    model, _ = scripted(out)
+    monkeypatch.setattr("kdbagent.llm.model_from", lambda server: model)
+    monkeypatch.setattr("kdbagent.llm.check_usage", lambda result, est: None)
+    assert kdb(project, "ingest", str(pdf)) == 0
+    ctx = KL.open_context(project / "kdb.toml", project / "kdb")
+    try:
+        octo = next(r for r in R.rows(ctx, "models") if r["title"] == "Octo")
+        ev = octo["evidence"]
+        assert ev[0]["value"] == "Octo"
+        ev[0]["bbox"] = [ev[0]["bbox"][0] + 300, ev[0]["bbox"][1], ev[0]["bbox"][2] + 300, ev[0]["bbox"][3]]
+        params = {"class_iri": R.CLASS["models"], "rows": [{"iri": octo["iri"], "evidence": ev}]}
+        UpsertObjects().submit(ctx, params, UpsertObjects().dry_run(ctx, params))
+        assert any(f.rule == "ground.bbox" for f in G.ground(project / "kdb", lake=ctx.lake, store=ctx.store).findings)
+    finally:
+        ctx.lake.close()
+    spec = importlib.util.spec_from_file_location("fixnames", STARTER / "scripts" / "fix_name_evidence.py")
+    fix = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fix)
+    monkeypatch.setattr(fix, "ROOT", project)
+    assert fix.main() == 0
+    ctx = KL.open_context(project / "kdb.toml", project / "kdb")
+    try:
+        g = G.ground(project / "kdb", lake=ctx.lake, store=ctx.store)
+        assert [f for f in g.findings if f.level == "error"] == [], g.findings
+        assert V.validate(project / "kdb", lake=ctx.lake).findings == []
+    finally:
+        ctx.lake.close()
