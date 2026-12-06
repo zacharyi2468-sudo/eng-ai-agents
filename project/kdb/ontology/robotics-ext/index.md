@@ -17,6 +17,9 @@
 * [Bin-picking eval](benchmarks/bin-picking-eval.md) - a term
 * [Bin-picking evaluation](benchmarks/bin-picking-evaluation.md) - a term
 * [BridgeData V2 real-world evaluation](benchmarks/bridgedata-v2-real-world-evaluation.md) - a term
+* [CALVIN 5x ABCD](benchmarks/calvin-5x-abcd.md) - a term
+* [CALVIN ABC](benchmarks/calvin-abc.md) - a term
+* [CALVIN ABCD](benchmarks/calvin-abcd.md) - a term
 * [CALVIN LH-MTLC](benchmarks/calvin-lh-mtlc.md) - a term
 * [CALVIN MTLC](benchmarks/calvin-mtlc.md) - a term
 * [CALVIN Single Environment](benchmarks/calvin-single-environment.md) - a term
@@ -74,6 +77,9 @@
 * [SayCan long-horizon tasks](benchmarks/saycan-long-horizon-tasks.md) - a term
 * [SIMPLER (Variant Aggregation)](benchmarks/simpler-variant-aggregation.md) - a term
 * [SIMPLER (Visual Matching)](benchmarks/simpler-visual-matching.md) - a term
+* [SimplerEnv-Bridge](benchmarks/simplerenv-bridge.md) - a term
+* [SimplerEnv-Google Robot](benchmarks/simplerenv-google-robot.md) - a term
+* [SimplerEnv-WidowX+Bridge](benchmarks/simplerenv-widowx-bridge.md) - a term
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
@@ -121,6 +127,7 @@
 * [New action space (joint position control)](perturbations/new-action-space-joint-position-control.md) - a term
 * [New observation input (force-torque proprioception)](perturbations/new-observation-input-force-torque-proprioception.md) - a term
 * [New robot embodiment](perturbations/new-robot-embodiment.md) - a term
+* [No VL pre-training](perturbations/no-vl-pre-training.md) - a term
 * [Novel environment](perturbations/novel-environment.md) - a term
 * [Novel objects, unseen environment](perturbations/novel-objects-unseen-environment.md) - a term
 * [Novel objects](perturbations/novel-objects.md) - a term

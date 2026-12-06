@@ -22,6 +22,7 @@ papers:
   2411x19650: '2411.19650'
   2409x12514: '2409.12514'
   2412x10345: '2412.10345'
+  2412x14058: '2412.14058'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -1937,3 +1938,96 @@ terms:
       page: 21
       text: In addition to SimplerEnv and WIDOWX-250 real robot experiments, in this
         section, we conduct an additional experiment on LIBERO simulation benchmarks.
+- slug: simplerenv-google-robot
+  kind: benchmarks
+  pref_label: SimplerEnv-Google Robot
+  alt_labels: []
+  scope:
+  - text: A simulated benchmark using the SimplerEnv environment with a Google Robot
+      embodiment for evaluating VLA policies.
+    quote:
+      paper: 2412x14058
+      page: 12
+      text: showing the evaluation results for SimplerEnv-Google Robot and SimplerEnv-Bridge
+- slug: simplerenv-bridge
+  kind: benchmarks
+  pref_label: SimplerEnv-Bridge
+  alt_labels: []
+  scope:
+  - text: A simulated benchmark using the SimplerEnv environment with a Bridge dataset
+      embodiment for evaluating VLA policies.
+    quote:
+      paper: 2412x14058
+      page: 12
+      text: showing the evaluation results for SimplerEnv-Google Robot and SimplerEnv-Bridge
+- slug: simplerenv-widowx-bridge
+  kind: benchmarks
+  pref_label: SimplerEnv-WidowX+Bridge
+  alt_labels: []
+  scope:
+  - text: A simulated benchmark environment combining WidowX and Bridge robot setups
+      for evaluating vision-language-action models on pick-and-place and stacking
+      tasks.
+    quote:
+      paper: 2412x14058
+      page: 21
+      text: Simulation performance on SimplerEnv-WidowX+Bridge environments
+  broader:
+  - robotics/benchmarks/simpler
+- slug: no-vl-pre-training
+  kind: perturbations
+  pref_label: No VL pre-training
+  alt_labels:
+  - No vision-language pre-training
+  scope:
+  - text: A training condition where the model does not receive vision-language pre-training
+      before fine-tuning on the robotics dataset.
+    quote:
+      paper: 2412x14058
+      page: 29
+      text: '"No VL" suggests models without VL pre-training.'
+  broader:
+  - robotics/perturbations/perturbation
+- slug: calvin-abcd
+  kind: benchmarks
+  pref_label: CALVIN ABCD
+  alt_labels:
+  - CALVIN ABCD split
+  scope:
+  - text: The ABCD training split of the CALVIN benchmark, used for evaluating generalization
+      and data efficiency.
+    quote:
+      paper: 2412x14058
+      page: 29
+      text: 'Supplementary Table 2: Generalization and data efficiency of VLAs with
+        or without vision-language pre-train on different settings of the CALVIN benchmark.'
+  broader:
+  - robotics/benchmarks/calvin
+- slug: calvin-5x-abcd
+  kind: benchmarks
+  pref_label: CALVIN 5x ABCD
+  alt_labels:
+  - CALVIN 5x
+  scope:
+  - text: The CALVIN benchmark with 5x re-generated training data, used for data quantity
+      ablation.
+    quote:
+      paper: 2412x14058
+      page: 29
+      text: The results for 5x data are the model performance at 1 epoch, and the
+        best-behaved model checkpoints within 5 epochs for the others.
+  broader:
+  - robotics/benchmarks/calvin
+- slug: calvin-abc
+  kind: benchmarks
+  pref_label: CALVIN ABC
+  alt_labels:
+  - CALVIN ABC split
+  scope:
+  - text: The ABC training split of the CALVIN benchmark, used for evaluating generalization.
+    quote:
+      paper: 2412x14058
+      page: 29
+      text: ABC
+  broader:
+  - robotics/benchmarks/calvin
