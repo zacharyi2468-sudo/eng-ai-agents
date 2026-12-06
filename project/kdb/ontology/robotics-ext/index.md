@@ -2,6 +2,8 @@
 
 * [About this ontology](ontology.md) - what it covers and what it extends
 * [6DoF Mug Flipping real-world evaluation](benchmarks/6dof-mug-flipping-real-world-evaluation.md) - a term
+* [Action grid resolution ablation](benchmarks/action-grid-resolution-ablation.md) - a term
+* [Adaptive Action Grids evaluation](benchmarks/adaptive-action-grids-evaluation.md) - a term
 * [ALOHA real-world evaluation](benchmarks/aloha-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
@@ -17,6 +19,7 @@
 * [Bin-picking eval](benchmarks/bin-picking-eval.md) - a term
 * [Bin-picking evaluation](benchmarks/bin-picking-evaluation.md) - a term
 * [BridgeData V2 real-world evaluation](benchmarks/bridgedata-v2-real-world-evaluation.md) - a term
+* [BridgeV2 WidowX zero-shot tasks](benchmarks/bridgev2-widowx-zero-shot-tasks.md) - a term
 * [CALVIN 5x ABCD](benchmarks/calvin-5x-abcd.md) - a term
 * [CALVIN ABC](benchmarks/calvin-abc.md) - a term
 * [CALVIN ABCD](benchmarks/calvin-abcd.md) - a term
@@ -26,6 +29,8 @@
 * [Classroom eval](benchmarks/classroom-eval.md) - a term
 * [Classroom evaluation](benchmarks/classroom-evaluation.md) - a term
 * [Close Oven](benchmarks/close-oven.md) - a term
+* [Close the Drawer](benchmarks/close-the-drawer.md) - a term
+* [Close the microwave](benchmarks/close-the-microwave.md) - a term
 * [Cube Transfer](benchmarks/cube-transfer.md) - a term
 * [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
 * [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
@@ -36,23 +41,34 @@
 * [Everyday Robots kitchen evaluation](benchmarks/everyday-robots-kitchen-evaluation.md) - a term
 * [FlipMug](benchmarks/flipmug.md) - a term
 * [Franka-DROID real-world evaluation](benchmarks/franka-droid-real-world-evaluation.md) - a term
+* [Franka instruction following fine-tuning dataset](benchmarks/franka-instruction-following-fine-tuning-dataset.md) - a term
+* [Franka multi-task fine-tuning dataset](benchmarks/franka-multi-task-fine-tuning-dataset.md) - a term
 * [Franka real-world evaluation tasks](benchmarks/franka-real-world-evaluation-tasks.md) - a term
 * [Franka real-world evaluation](benchmarks/franka-real-world-evaluation.md) - a term
+* [Franka single-task fine-tuning dataset](benchmarks/franka-single-task-fine-tuning-dataset.md) - a term
+* [Franka spatial understanding dataset](benchmarks/franka-spatial-understanding-dataset.md) - a term
 * [Franka-Tabletop real-world evaluation](benchmarks/franka-tabletop-real-world-evaluation.md) - a term
 * [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
+* [Grasp carrot](benchmarks/grasp-carrot.md) - a term
+* [Grasp green cup](benchmarks/grasp-green-cup.md) - a term
+* [Grasp purple cup](benchmarks/grasp-purple-cup.md) - a term
+* [Grasp the Croissant in the Plate](benchmarks/grasp-the-croissant-in-the-plate.md) - a term
+* [Grasp the Orange in the Plate](benchmarks/grasp-the-orange-in-the-plate.md) - a term
 * [Illumination L1](benchmarks/illumination-l1.md) - a term
 * [in-distribution](benchmarks/in-distribution.md) - a term
 * [Language-Table simulation](benchmarks/language-table-simulation.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
+* [Lift the red chili pepper](benchmarks/lift-the-red-chili-pepper.md) - a term
 * [MetaWorld Easy](benchmarks/metaworld-easy.md) - a term
 * [MetaWorld Hard](benchmarks/metaworld-hard.md) - a term
 * [MetaWorld Medium](benchmarks/metaworld-medium.md) - a term
 * [MetaWorld Very Hard](benchmarks/metaworld-very-hard.md) - a term
 * [MetaWorld](benchmarks/metaworld.md) - a term
+* [Model Inference Speed (hz)](benchmarks/model-inference-speed-hz.md) - a term
 * [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
 * [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
@@ -62,9 +78,25 @@
 * [Person Recognition](benchmarks/person-recognition.md) - a term
 * [Pick Bowl](benchmarks/pick-bowl.md) - a term
 * [Pick Brush](benchmarks/pick-brush.md) - a term
+* [Pick Coke Can Laying](benchmarks/pick-coke-can-laying.md) - a term
+* [Pick Coke Can Standing Horizontal](benchmarks/pick-coke-can-standing-horizontal.md) - a term
+* [Pick Coke Can Standing Vertical](benchmarks/pick-coke-can-standing-vertical.md) - a term
+* [Place Plush Toy Closest to Robot on Car](benchmarks/place-plush-toy-closest-to-robot-on-car.md) - a term
+* [Place the White Pot on the Cutting Board](benchmarks/place-the-white-pot-on-the-cutting-board.md) - a term
 * [PlaceTennis](benchmarks/placetennis.md) - a term
 * [Prep Tape](benchmarks/prep-tape.md) - a term
+* [Push the Teapot Handle Aside](benchmarks/push-the-teapot-handle-aside.md) - a term
+* [Put Blue Cube on Green Car](benchmarks/put-blue-cube-on-green-car.md) - a term
+* [Put Carrot in Plate](benchmarks/put-carrot-in-plate.md) - a term
+* [Put Green Cube on Green Car](benchmarks/put-green-cube-on-green-car.md) - a term
+* [Put Green Cup on Pink Cloth (Sink)](benchmarks/put-green-cup-on-pink-cloth-sink.md) - a term
+* [Put Green Cup on Pink Cloth (Stove)](benchmarks/put-green-cup-on-pink-cloth-stove.md) - a term
+* [Put green cup on the pink cloth (cup on stove)](benchmarks/put-green-cup-on-the-pink-cloth-cup-on-stove.md) - a term
 * [Put On Shoe](benchmarks/put-on-shoe.md) - a term
+* [Put purple cup on pink cloth (cup in sink)](benchmarks/put-purple-cup-on-pink-cloth-cup-in-sink.md) - a term
+* [Put Red Cube on Green Car](benchmarks/put-red-cube-on-green-car.md) - a term
+* [Put the Banana in the Basket](benchmarks/put-the-banana-in-the-basket.md) - a term
+* [Put the carrot in the plate](benchmarks/put-the-carrot-in-the-plate.md) - a term
 * [Real-world evaluation](benchmarks/real-world-evaluation.md) - a term
 * [Real-World Seen evaluation](benchmarks/real-world-seen-evaluation.md) - a term
 * [Real-World Unseen evaluation](benchmarks/real-world-unseen-evaluation.md) - a term
@@ -78,11 +110,13 @@
 * [SIMPLER (Variant Aggregation)](benchmarks/simpler-variant-aggregation.md) - a term
 * [SIMPLER (Visual Matching)](benchmarks/simpler-visual-matching.md) - a term
 * [SimplerEnv-Bridge](benchmarks/simplerenv-bridge.md) - a term
+* [SimplerEnv Google Robot tasks](benchmarks/simplerenv-google-robot-tasks.md) - a term
 * [SimplerEnv-Google Robot](benchmarks/simplerenv-google-robot.md) - a term
 * [SimplerEnv-WidowX+Bridge](benchmarks/simplerenv-widowx-bridge.md) - a term
 * [Simulation Benchmark](benchmarks/simulation-benchmark.md) - a term
 * [Slide Ziploc](benchmarks/slide-ziploc.md) - a term
 * [Slot Battery](benchmarks/slot-battery.md) - a term
+* [SpatialVLA fine-grained manipulation evaluation](benchmarks/spatialvla-fine-grained-manipulation-evaluation.md) - a term
 * [StackCubes](benchmarks/stackcubes.md) - a term
 * [Stanford Coffee](benchmarks/stanford-coffee.md) - a term
 * [Symbol Understanding](benchmarks/symbol-understanding.md) - a term
@@ -107,6 +141,9 @@
 * [Unseen Tasks evaluation](benchmarks/unseen-tasks-evaluation.md) - a term
 * [Variant Aggregation](benchmarks/variant-aggregation.md) - a term
 * [Visual Aggregation](benchmarks/visual-aggregation.md) - a term
+* [Visual Matching Laying](benchmarks/visual-matching-laying.md) - a term
+* [Visual Matching Standing Horizontal](benchmarks/visual-matching-standing-horizontal.md) - a term
+* [Visual Matching Standing Vertical](benchmarks/visual-matching-standing-vertical.md) - a term
 * [Visual Matching](benchmarks/visual-matching.md) - a term
 * [Water-level instruction-following evaluation](benchmarks/water-level-instruction-following-evaluation.md) - a term
 * [WIDOWX-250 real robot evaluation](benchmarks/widowx-250-real-robot-evaluation.md) - a term

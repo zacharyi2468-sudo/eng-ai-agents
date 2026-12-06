@@ -24,6 +24,7 @@ papers:
   2412x10345: '2412.10345'
   2412x14058: '2412.14058'
   2501x09747: '2501.09747'
+  2501x15830: '2501.15830'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -2045,3 +2046,489 @@ terms:
       paper: 2501x09747
       page: 7
       text: a bi-manual ARX robot setup
+- slug: model-inference-speed-hz
+  kind: benchmarks
+  pref_label: Model Inference Speed (hz)
+  alt_labels: []
+  scope:
+  - text: A benchmark measuring model inference frequency in Hz on GPU hardware.
+    quote:
+      paper: 2501x15830
+      page: 1
+      text: Model Inference Speed (hz)
+- slug: action-grid-resolution-ablation
+  kind: benchmarks
+  pref_label: Action grid resolution ablation
+  alt_labels:
+  - Grid resolution ablation
+  - Table IX grid resolution experiment
+  scope:
+  - text: An ablation result (Table IX, Figure 10) showing SpatialVLA with 4610 adaptive
+      grid partitions outperforms 8196 uniform partitions, demonstrating the efficiency
+      of Gaussian-based partitioning.
+    quote:
+      paper: 2501x15830
+      page: 15
+      text: reso 4610, which is attributed to our adaptive grid partitioning strategy
+        based on Gaussian probability density, allowing the model to concentrate on
+        high-probability, fine-grained action spaces, as depicted in Fig. 3.
+- slug: spatialvla-fine-grained-manipulation-evaluation
+  kind: benchmarks
+  pref_label: SpatialVLA fine-grained manipulation evaluation
+  alt_labels:
+  - Fine-grained manipulation evaluation
+  scope:
+  - text: A benchmark consisting of four dexterity tasks (Clean Table, Push T, Insert
+      charger, Make Tea) designed to test fine-grained manipulation beyond pick-and-place.
+    quote:
+      paper: 2501x15830
+      page: 16
+      text: To address reviewers’ concerns on generalizability and fine-grained tasks,
+        we evaluate SpatialVLA with four new dexterity tasks in Fig. 10 and Tab. IX.
+- slug: simplerenv-google-robot-tasks
+  kind: benchmarks
+  pref_label: SimplerEnv Google Robot tasks
+  alt_labels:
+  - SimplerEnv-Google Robot evaluation
+  scope:
+  - text: 'Evaluation benchmark in SimplerEnv simulation on Google Robot with tasks:
+      Pick Coke Can (Standing Horizontal/Vertical/Laying), Move Near, Open/Close Drawer.'
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: 'TABLE X: SimplerEnv evaluation results across different policies on Google
+        Robot tasks.'
+  broader:
+  - simplerenv-bridge
+- slug: pick-coke-can-standing-horizontal
+  kind: benchmarks
+  pref_label: Pick Coke Can Standing Horizontal
+  alt_labels:
+  - Pick Coke Can Horizontal
+  scope:
+  - text: Pick Coke Can task with the can in standing horizontal orientation on Google
+      Robot in SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Pick Coke Can
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: pick-coke-can-standing-vertical
+  kind: benchmarks
+  pref_label: Pick Coke Can Standing Vertical
+  alt_labels:
+  - Pick Coke Can Vertical
+  scope:
+  - text: Pick Coke Can task with the can in standing vertical orientation on Google
+      Robot in SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Pick Coke Can
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: pick-coke-can-laying
+  kind: benchmarks
+  pref_label: Pick Coke Can Laying
+  alt_labels:
+  - Pick Coke Can Laying Horizontal
+  scope:
+  - text: Pick Coke Can task with the can in laying orientation on Google Robot in
+      SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Laying
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: visual-matching-standing-horizontal
+  kind: benchmarks
+  pref_label: Visual Matching Standing Horizontal
+  alt_labels:
+  - Visual Matching Horizontal
+  scope:
+  - text: Visual Matching evaluation with standing horizontal setup on Google Robot
+      in SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Visual Matching
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: visual-matching-standing-vertical
+  kind: benchmarks
+  pref_label: Visual Matching Standing Vertical
+  alt_labels:
+  - Visual Matching Vertical
+  scope:
+  - text: Visual Matching evaluation with standing vertical setup on Google Robot
+      in SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Visual Matching
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: visual-matching-laying
+  kind: benchmarks
+  pref_label: Visual Matching Laying
+  alt_labels:
+  - Visual Matching Laying Horizontal
+  scope:
+  - text: Visual Matching evaluation with laying setup on Google Robot in SimplerEnv.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Visual Matching
+  broader:
+  - simplerenv-google-robot-tasks
+- slug: bridgev2-widowx-zero-shot-tasks
+  kind: benchmarks
+  pref_label: BridgeV2 WidowX zero-shot tasks
+  alt_labels:
+  - BridgeV2 WidowX zero-shot evaluation
+  scope:
+  - text: A set of 7 real-world zero-shot manipulation tasks on WidowX-250 robot using
+      BridgeV2 dataset.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: 'TABLE XI: Detailed evaluation results on BridgeV2 WidowX zero-shot tasks.
+        SpatialVLA achieves SOTA performance'
+  broader:
+  - bridgedata-v2-real-world-evaluation
+- slug: close-the-microwave
+  kind: benchmarks
+  pref_label: Close the microwave
+  alt_labels: []
+  scope:
+  - text: Task to close the microwave door on WidowX-250 robot in BridgeV2 zero-shot
+      evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Close the microwave
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: lift-the-red-chili-pepper
+  kind: benchmarks
+  pref_label: Lift the red chili pepper
+  alt_labels: []
+  scope:
+  - text: Task to lift the red chili pepper on WidowX-250 robot in BridgeV2 zero-shot
+      evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Lift the red chili pepper
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: put-green-cup-on-the-pink-cloth-cup-on-stove
+  kind: benchmarks
+  pref_label: Put green cup on the pink cloth (cup on stove)
+  alt_labels: []
+  scope:
+  - text: Task to put green cup on pink cloth placed on stove on WidowX-250 robot
+      in BridgeV2 zero-shot evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Put green cup on the pink cloth (cup on stove)
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: grasp-green-cup
+  kind: benchmarks
+  pref_label: Grasp green cup
+  alt_labels: []
+  scope:
+  - text: Task to grasp the green cup on WidowX-250 robot in BridgeV2 zero-shot evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Grasp green cup
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: put-purple-cup-on-pink-cloth-cup-in-sink
+  kind: benchmarks
+  pref_label: Put purple cup on pink cloth (cup in sink)
+  alt_labels: []
+  scope:
+  - text: Task to put purple cup on pink cloth placed in sink on WidowX-250 robot
+      in BridgeV2 zero-shot evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Put purple cup on pink cloth (cup in sink)
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: grasp-purple-cup
+  kind: benchmarks
+  pref_label: Grasp purple cup
+  alt_labels: []
+  scope:
+  - text: Task to grasp the purple cup on WidowX-250 robot in BridgeV2 zero-shot evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Grasp purple cup
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: put-the-carrot-in-the-plate
+  kind: benchmarks
+  pref_label: Put the carrot in the plate
+  alt_labels: []
+  scope:
+  - text: Task to put the carrot in the plate on WidowX-250 robot in BridgeV2 zero-shot
+      evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Put the carrot in the plate
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: grasp-carrot
+  kind: benchmarks
+  pref_label: Grasp carrot
+  alt_labels: []
+  scope:
+  - text: Task to grasp the carrot on WidowX-250 robot in BridgeV2 zero-shot evaluation.
+    quote:
+      paper: 2501x15830
+      page: 19
+      text: Grasp carrot
+  broader:
+  - bridgev2-widowx-zero-shot-tasks
+- slug: franka-single-task-fine-tuning-dataset
+  kind: benchmarks
+  pref_label: Franka single-task fine-tuning dataset
+  alt_labels:
+  - Franka single-task fine-tuning evaluation
+  scope:
+  - text: 'Four single-task fine-tuning tasks on Franka Emika Panda: Push Teapot Handle
+      Aside, Place White Pot on Cutting Board, Put Banana in Basket, Close Drawer.'
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: 'TABLE XII: Detailed evaluation results on single-task fine-tuning. On
+        2 of 4 single-task fine-tuning tasks tested on Franka'
+  broader:
+  - franka-real-world-evaluation
+- slug: push-the-teapot-handle-aside
+  kind: benchmarks
+  pref_label: Push the Teapot Handle Aside
+  alt_labels: []
+  scope:
+  - text: Task to push the teapot handle aside on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Push the Teapot Handle Aside
+  broader:
+  - franka-single-task-fine-tuning-dataset
+- slug: place-the-white-pot-on-the-cutting-board
+  kind: benchmarks
+  pref_label: Place the White Pot on the Cutting Board
+  alt_labels: []
+  scope:
+  - text: Task to place the white pot on the cutting board on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Place the White Pot on the Cutting Board
+  broader:
+  - franka-single-task-fine-tuning-dataset
+- slug: put-the-banana-in-the-basket
+  kind: benchmarks
+  pref_label: Put the Banana in the Basket
+  alt_labels: []
+  scope:
+  - text: Task to put the banana in the basket on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put the Banana in the Basket
+  broader:
+  - franka-single-task-fine-tuning-dataset
+- slug: close-the-drawer
+  kind: benchmarks
+  pref_label: Close the Drawer
+  alt_labels: []
+  scope:
+  - text: Task to close the drawer on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Close the Drawer
+  broader:
+  - franka-single-task-fine-tuning-dataset
+- slug: franka-multi-task-fine-tuning-dataset
+  kind: benchmarks
+  pref_label: Franka multi-task fine-tuning dataset
+  alt_labels:
+  - Franka multi-task fine-tuning evaluation
+  scope:
+  - text: Four multi-task fine-tuning tasks on Franka Emika Panda (same tasks as single-task
+      but trained jointly).
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: 'TABLE XIII: Detailed evaluation results on multi-task fine-tuning. On
+        3 of 4 multi-task fine-tuning tasks tested on Franka'
+  broader:
+  - franka-real-world-evaluation
+- slug: franka-instruction-following-fine-tuning-dataset
+  kind: benchmarks
+  pref_label: Franka instruction following fine-tuning dataset
+  alt_labels:
+  - Franka instruction following evaluation
+  scope:
+  - text: 'Five instruction following fine-tuning tasks on Franka Emika Panda: Put
+      Red/Green/Blue Cube on Green Car, Grasp Orange/Croissant in Plate.'
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: 'TABLE XIV: Detailed evaluation results on instruction following fine-tuning
+        tasks. On 3 of 5 instruction following fine-'
+  broader:
+  - franka-real-world-evaluation
+- slug: put-red-cube-on-green-car
+  kind: benchmarks
+  pref_label: Put Red Cube on Green Car
+  alt_labels: []
+  scope:
+  - text: Task to put red cube on green car on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Red Cube on Green Car
+  broader:
+  - franka-instruction-following-fine-tuning-dataset
+- slug: put-green-cube-on-green-car
+  kind: benchmarks
+  pref_label: Put Green Cube on Green Car
+  alt_labels: []
+  scope:
+  - text: Task to put green cube on green car on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Green Cube on Green Car
+  broader:
+  - franka-instruction-following-fine-tuning-dataset
+- slug: put-blue-cube-on-green-car
+  kind: benchmarks
+  pref_label: Put Blue Cube on Green Car
+  alt_labels: []
+  scope:
+  - text: Task to put blue cube on green car on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Blue Cube on Green Car
+  broader:
+  - franka-instruction-following-fine-tuning-dataset
+- slug: grasp-the-orange-in-the-plate
+  kind: benchmarks
+  pref_label: Grasp the Orange in the Plate
+  alt_labels: []
+  scope:
+  - text: Task to grasp the orange in the plate on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Grasp the Orange in the Plate
+  broader:
+  - franka-instruction-following-fine-tuning-dataset
+- slug: grasp-the-croissant-in-the-plate
+  kind: benchmarks
+  pref_label: Grasp the Croissant in the Plate
+  alt_labels: []
+  scope:
+  - text: Task to grasp the croissant in the plate on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Grasp the Croissant in the Plate
+  broader:
+  - franka-instruction-following-fine-tuning-dataset
+- slug: franka-spatial-understanding-dataset
+  kind: benchmarks
+  pref_label: Franka spatial understanding dataset
+  alt_labels:
+  - Franka spatial understanding evaluation
+  scope:
+  - text: One fine-tuning task (Place Plush Toy Closest to Robot on Car) and three
+      zero-shot tasks (Put Green Cup on Pink Cloth Stove/Sink, Put Carrot in Plate)
+      on Franka Emika Panda.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: 'TABLE XV: Detailed evaluation results on spatial understanding capabilities
+        on fine-tuning and zero-shot tasks.'
+  broader:
+  - franka-real-world-evaluation
+- slug: place-plush-toy-closest-to-robot-on-car
+  kind: benchmarks
+  pref_label: Place Plush Toy Closest to Robot on Car
+  alt_labels: []
+  scope:
+  - text: Task to place plush toy closest to robot on car on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Place Plush Toy Closest to Robot on Car
+  broader:
+  - franka-spatial-understanding-dataset
+- slug: put-green-cup-on-pink-cloth-stove
+  kind: benchmarks
+  pref_label: Put Green Cup on Pink Cloth (Stove)
+  alt_labels: []
+  scope:
+  - text: Task to put green cup on pink cloth on stove on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Green Cup on Pink Cloth (Stove)
+  broader:
+  - franka-spatial-understanding-dataset
+- slug: put-green-cup-on-pink-cloth-sink
+  kind: benchmarks
+  pref_label: Put Green Cup on Pink Cloth (Sink)
+  alt_labels: []
+  scope:
+  - text: Task to put green cup on pink cloth in sink on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Green Cup on Pink Cloth (Sink)
+  broader:
+  - franka-spatial-understanding-dataset
+- slug: put-carrot-in-plate
+  kind: benchmarks
+  pref_label: Put Carrot in Plate
+  alt_labels: []
+  scope:
+  - text: Task to put carrot in plate on Franka Emika Panda robot.
+    quote:
+      paper: 2501x15830
+      page: 20
+      text: Put Carrot in Plate
+  broader:
+  - franka-spatial-understanding-dataset
+- slug: adaptive-action-grids-evaluation
+  kind: benchmarks
+  pref_label: Adaptive Action Grids evaluation
+  alt_labels:
+  - Adaptive Action Grids
+  scope:
+  - text: An evaluation of SpatialVLA's adaptive action grid discretization method
+      that maps heterogeneous robotic actions to 3D space using Gaussian probability
+      density for efficient action representation.
+    quote:
+      paper: 2501x15830
+      page: 14
+      text: The proposed Adaptive Action Grids adaptively align heterogeneous robotic
+        actions to 3D space (Fig. 2), delivering notable strengths in efficient action
+        representation (Fig. 3), fast token decoding (Fig. 1), and flexible post-training
+        transfer (Sec. III-B).
