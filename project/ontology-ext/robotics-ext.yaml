@@ -33,6 +33,7 @@ papers:
   2505x06111: '2505.06111'
   2505x19789: '2505.19789'
   2506x01844: '2506.01844'
+  2509x09674: '2509.09674'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -3375,3 +3376,166 @@ terms:
       page: 11
       text: For the SO101 benchmark, the model is trained on a combination of three
         datasets, and success rates are reported per task as well as on average.
+- slug: robotwin-1-0
+  kind: benchmarks
+  pref_label: RoboTwin 1.0
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark for evaluating VLA models on manipulation tasks,
+      version 1.0.
+    quote:
+      paper: 2509x09674
+      page: 1
+      text: outperforms 𝜋 0 on RoboTwin 1.0&2.0
+- slug: robotwin-2-0
+  kind: benchmarks
+  pref_label: RoboTwin 2.0
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark for evaluating VLA models on manipulation tasks,
+      version 2.0.
+    quote:
+      paper: 2509x09674
+      page: 1
+      text: outperforms 𝜋 0 on RoboTwin 1.0&2.0
+- slug: robotwin-1-0-2-0
+  kind: benchmarks
+  pref_label: RoboTwin 1.0 & 2.0
+  alt_labels:
+  - RoboTwin
+  scope:
+  - text: A simulation benchmark for evaluating VLA models on embodied manipulation
+      tasks, with versions 1.0 and 2.0.
+    quote:
+      paper: 2509x09674
+      page: 4
+      text: baselines on both LIBERO and RoboTwin 1.0 & 2.0.
+- slug: robotwin-2-0-horizon-groups
+  kind: tasks
+  pref_label: RoboTwin 2.0 horizon groups
+  alt_labels:
+  - Short Horizon
+  - Medium Horizon
+  - Extra Long Horizon
+  scope:
+  - text: Task classification in RoboTwin 2.0 based on planning horizon and required
+      steps, ranging from 112 to 637 steps.
+    quote:
+      paper: 2509x09674
+      page: 9
+      text: Table 1 | RoboTwin 2.0 task classification based on planning horizon and
+        required steps.
+  broader:
+  - robotics/tasks/manipulation
+- slug: domain-randomization-clutter-lighting-background-tabletop-height-language-instructions
+  kind: perturbations
+  pref_label: Domain randomization (clutter, lighting, background, tabletop height,
+    language instructions)
+  alt_labels:
+  - Domain randomization
+  scope:
+  - text: Domain randomization in RoboTwin2.0 includes variations in clutter, lighting,
+      background, tabletop height, and language instructions.
+    quote:
+      paper: 2509x09674
+      page: 10
+      text: comprehensive domain randomization (clutter, lighting, background, tabletop
+        height, and language instructions)
+  broader:
+  - robotics/perturbations/perturbation
+- slug: robotwin2-0-real-world-evaluation
+  kind: benchmarks
+  pref_label: RoboTwin2.0 real-world evaluation
+  alt_labels:
+  - RoboTwin2.0 sim2real
+  scope:
+  - text: A real-world evaluation benchmark using four manipulation tasks (Stack Bowls,
+      Handover Block, Pick Bottle, Click Bell) on AgileX Piper arms with 50 trials
+      each.
+    quote:
+      paper: 2509x09674
+      page: 14
+      text: 'four RoboTwin2.0 tasks2: Stack Bowls, Handover Block, Pick Bottle, and
+        Click Bell. We employ'
+  broader:
+  - robotwin-2-0
+- slug: place-a2b-left
+  kind: tasks
+  pref_label: Place A2B Left
+  alt_labels:
+  - Place A2B left/right
+  scope:
+  - text: A RoboTwin2.0 task where the robot must place an object A next to object
+      B on the left side, with the RL-trained model discovering a pushing strategy
+      instead of grasping.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: the place a2b left/right task
+  broader:
+  - robotics/tasks/manipulation
+- slug: place-a2b-right
+  kind: tasks
+  pref_label: Place A2B Right
+  alt_labels: []
+  scope:
+  - text: A RoboTwin2.0 task variant where the robot places object A next to object
+      B on the right side.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: Place A2B Right
+  broader:
+  - robotics/tasks/manipulation
+- slug: move-can-pot
+  kind: tasks
+  pref_label: Move Can Pot
+  alt_labels: []
+  scope:
+  - text: A RoboTwin2.0 task involving moving a can into a pot, where the 100-trajectory
+      SFT model improves from 9.4% to 51.6% with RL.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: Move Can Pot
+  broader:
+  - robotics/tasks/manipulation
+- slug: place-a2b-lift
+  kind: tasks
+  pref_label: Place A2B Lift
+  alt_labels: []
+  scope:
+  - text: A RoboTwin2.0 task involving placing and lifting, with 7.8% SFT success
+      rate improving to 25.0% with RL for 100 trajectories.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: Place A2B Lift
+  broader:
+  - robotics/tasks/manipulation
+- slug: place-phone-stand
+  kind: tasks
+  pref_label: Place Phone Stand
+  alt_labels: []
+  scope:
+  - text: A RoboTwin2.0 task where the robot places a phone on a stand, showing low
+      initial success (1.2%) but improving to 4.3% with RL for 100 trajectories.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: Place Phone Stand
+  broader:
+  - robotics/tasks/manipulation
+- slug: pick-dual-bottles
+  kind: tasks
+  pref_label: Pick Dual Bottles
+  alt_labels: []
+  scope:
+  - text: A RoboTwin2.0 task involving picking up two bottles, with 7.3% SFT success
+      rate improving to 25.4% with RL for 100 trajectories.
+    quote:
+      paper: 2509x09674
+      page: 16
+      text: Pick Dual Bottles
+  broader:
+  - robotics/tasks/manipulation

@@ -139,6 +139,10 @@
 * [RoboCasa Kitchen](benchmarks/robocasa-kitchen.md) - a term
 * [RoboCasa post-training evaluation](benchmarks/robocasa-post-training-evaluation.md) - a term
 * [RoboCasa simulation benchmark](benchmarks/robocasa-simulation-benchmark.md) - a term
+* [RoboTwin 1.0 & 2.0](benchmarks/robotwin-1-0-2-0.md) - a term
+* [RoboTwin 1.0](benchmarks/robotwin-1-0.md) - a term
+* [RoboTwin 2.0](benchmarks/robotwin-2-0.md) - a term
+* [RoboTwin2.0 real-world evaluation](benchmarks/robotwin2-0-real-world-evaluation.md) - a term
 * [RT-1 Generalization Evaluation](benchmarks/rt-1-generalization-evaluation.md) - a term
 * [RT-1 training evaluation](benchmarks/rt-1-training-evaluation.md) - a term
 * [Sauce Pouring real-world evaluation](benchmarks/sauce-pouring-real-world-evaluation.md) - a term
@@ -204,6 +208,7 @@
 * [SO101 robot](embodiments/so101-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
+* [Domain randomization (clutter, lighting, background, tabletop height, language instructions)](perturbations/domain-randomization-clutter-lighting-background-tabletop-height-language-instructions.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
 * [Language grounding](perturbations/language-grounding.md) - a term
 * [Language instruction (disjunctive)](perturbations/language-instruction-disjunctive.md) - a term
@@ -242,7 +247,14 @@
 * [Visual Distractor](perturbations/visual-distractor.md) - a term
 * [Visual generalization (cluttered environments)](perturbations/visual-generalization-cluttered-environments.md) - a term
 * [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
+* [Move Can Pot](tasks/move-can-pot.md) - a term
 * [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term
 * [Open articulated objects](tasks/open-articulated-objects.md) - a term
 * [Open close drawer](tasks/open-close-drawer.md) - a term
+* [Pick Dual Bottles](tasks/pick-dual-bottles.md) - a term
+* [Place A2B Left](tasks/place-a2b-left.md) - a term
+* [Place A2B Lift](tasks/place-a2b-lift.md) - a term
+* [Place A2B Right](tasks/place-a2b-right.md) - a term
+* [Place Phone Stand](tasks/place-phone-stand.md) - a term
+* [RoboTwin 2.0 horizon groups](tasks/robotwin-2-0-horizon-groups.md) - a term
 * [Turn Sink Spout](tasks/turn-sink-spout.md) - a term
