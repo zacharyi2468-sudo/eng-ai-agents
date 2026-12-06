@@ -26,6 +26,7 @@ papers:
   2501x09747: '2501.09747'
   2501x15830: '2501.15830'
   2502x19645: '2502.19645'
+  2503x14734: '2503.14734'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -2615,3 +2616,316 @@ terms:
         results for in-distribution and out-of-distribution evaluations).'
   broader:
   - aloha-real-world-evaluation
+- slug: fourier-gr1
+  kind: embodiments
+  pref_label: Fourier GR1
+  alt_labels:
+  - GR1
+  scope:
+  - text: A humanoid robot platform from Fourier Intelligence used for teleoperation
+      data collection in the GR00T N1 Humanoid Pre-Training Dataset.
+    quote:
+      paper: 2503x14734
+      page: 9
+      text: Our internally collected dataset covers a broad range of general manipulation
+        tasks, focused on Fourier GR1 through teleoperation.
+- slug: robocasa-kitchen
+  kind: benchmarks
+  pref_label: RoboCasa Kitchen
+  alt_labels:
+  - RoboCasa
+  scope:
+  - text: A simulation benchmark with 24 atomic kitchen manipulation tasks for Franka
+      Emika Panda using 3000 MimicGen demonstrations per task.
+    quote:
+      paper: 2503x14734
+      page: 12
+      text: RoboCasa (Nasiriany et al., 2024) features a collection of tasks in simulated
+        kitchen environments.
+- slug: dexmimicgen-cross-embodiment-suite
+  kind: benchmarks
+  pref_label: DexMimicGen Cross-Embodiment Suite
+  alt_labels:
+  - DexMimicGen
+  - DexMG
+  scope:
+  - text: 'A cross-embodiment benchmark with 9 bimanual tasks across three robot embodiments:
+      Bimanual Panda Arms with Parallel-Jaw Grippers, Bimanual Panda Arms with Dexterous
+      Hands, and GR-1 Humanoid with Dexterous Hands.'
+    quote:
+      paper: 2503x14734
+      page: 12
+      text: DexMimicGen (Jiang et al., 2024) includes an array of nine bimanual dexterous
+        manipulation tasks requiring precise two-arm coordination.
+- slug: object-to-container-pick-and-place
+  kind: benchmarks
+  pref_label: Object-to-Container Pick-and-Place
+  alt_labels:
+  - GR00T N1 real-world Pick-and-Place
+  scope:
+  - text: A real-world benchmark category with 5 pick-and-place tasks evaluating object
+      grasping and container placement using the GR-1 humanoid robot.
+    quote:
+      paper: 2503x14734
+      page: 12
+      text: This category evaluates the model's ability to grasp objects and place
+        them into designated containers, a fundamental capability for robotic manipulation.
+- slug: gr-1-simulation-benchmark
+  kind: benchmarks
+  pref_label: GR-1 Simulation Benchmark
+  alt_labels:
+  - GR-1 Sim
+  scope:
+  - text: A simulation benchmark with 24 tasks designed for the GR-1 humanoid robot,
+      used to evaluate simulated humanoid manipulation performance.
+    quote:
+      paper: 2503x14734
+      page: 15
+      text: For each benchmark, we post-train using 30, 100, and 300 demonstrations
+        per task (24 tasks for RoboCasa, 9 tasks for DexMG, and 24 tasks for GR-1).
+  broader:
+  - simulation-benchmark
+- slug: gr-1-real-world-pre-training-evaluation
+  kind: benchmarks
+  pref_label: GR-1 Real-World Pre-Training Evaluation
+  alt_labels: []
+  scope:
+  - text: Real-world evaluation on GR-1 humanoid testing coordinated bimanual handover
+      and novel object placement into unseen containers, 5 objects x 3 trials each.
+    quote:
+      paper: 2503x14734
+      page: 13
+      text: We design two manipulation tasks to assess our pretrained models. The
+        left image shows a left-to-right handover, while the right image illustrates
+        the placement of novel objects into an unseen target container.
+  broader:
+  - real-world-evaluation
+- slug: gr-1-real-world-post-training-evaluation
+  kind: benchmarks
+  pref_label: GR-1 Real-World Post-Training Evaluation
+  alt_labels: []
+  scope:
+  - text: Comprehensive real-world benchmark on GR-1 humanoid with four task categories
+      (Pick-and-Place, Articulated, Industrial, Coordination) evaluating fine-tuned
+      policies with 10 trials per task.
+    quote:
+      paper: 2503x14734
+      page: 13
+      text: From top to bottom, we present examples of object-to-container pick-and-place,
+        articulated object manipulation, industrial object manipulation, and multi-agent
+        coordination.
+  broader:
+  - real-world-evaluation
+- slug: industrial-object-manipulation
+  kind: tasks
+  pref_label: Industrial Object Manipulation
+  alt_labels:
+  - Industrial
+  scope:
+  - text: 'Task category with three industrial workflows: packing machinery parts
+      into a bin, pouring contents from a mesh cup, and bilateral cylinder handover
+      into a bin.'
+    quote:
+      paper: 2503x14734
+      page: 14
+      text: 'We design this category for industrial scenarios, which involve three
+        structured workflows and tool-based interactions: 1) Machinery Packing: Pick
+        up various machinery parts and tools and place them into a designated yellow
+        bin; 2) Mesh Cup Pouring: Grasp a mesh cup containing small industrial components
+        (e.g., screws and bolts) and pour its contents into a plastic bin; and 3)
+        Cylinder Handover: Pick up a cylindrical object, transfer it from one hand
+        to the other, and place it into a yellow bin.'
+  broader:
+  - robotics/tasks/manipulation
+- slug: multi-agent-coordination
+  kind: tasks
+  pref_label: Multi-Agent Coordination
+  alt_labels:
+  - Coordination
+  scope:
+  - text: 'Task category requiring two robots to coordinate: first robot places cylinder
+      into mesh cup and hands it over; second robot places cylinder into bin and pours
+      remaining contents into another bin.'
+    quote:
+      paper: 2503x14734
+      page: 14
+      text: 'Collaborative tasks require synchronization between multiple agents,
+        emphasizing role coordination and adaptive decision-making: 1) Coordination
+        Part 1: Pick up a cylinder, place it into a mesh cup, and hand it over to
+        another robot; and 2) Coordination Part 2: The receiving robot places the
+        cylinder into one yellow bin, then pours the remaining contents of the mesh
+        cup into another yellow bin.'
+  broader:
+  - robotics/tasks/manipulation
+- slug: average
+  kind: benchmarks
+  pref_label: Average
+  alt_labels: []
+  scope:
+  - text: A suite label representing the average across all task categories (Articulated,
+      Industrial, Coordination) in the GR-1 real-world post-training evaluation.
+    quote:
+      paper: 2503x14734
+      page: 15
+      text: Articulated Industrial Coordination Average
+  broader:
+  - gr-1-real-world-post-training-evaluation
+- slug: turn-sink-spout
+  kind: tasks
+  pref_label: Turn Sink Spout
+  alt_labels: []
+  scope:
+  - text: A RoboCasa simulation task where the robot must turn a sink spout, evaluated
+      in the 100 demonstration regime.
+    quote:
+      paper: 2503x14734
+      page: 16
+      text: in the 100 sample regime, the DP baseline gets 11.8% success rate whereas
+        GR00T N1 gets 42.2%.
+  broader:
+  - robotics/tasks/manipulation
+- slug: gr-1-humanoid-real-world-evaluation
+  kind: benchmarks
+  pref_label: GR-1 Humanoid real-world evaluation
+  alt_labels:
+  - GR-1 real-world evaluation
+  scope:
+  - text: Real-world evaluation on the GR-1 humanoid robot covering Pick-and-Place
+      (seen) and Industrial tasks, 8 tasks total.
+    quote:
+      paper: 2503x14734
+      page: 16
+      text: Pick-and-Place (seen) and Industrial for the real-world evaluation
+- slug: robocasa-simulation-benchmark
+  kind: benchmarks
+  pref_label: RoboCasa simulation benchmark
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark for manipulation tasks used to evaluate GR00T-N1-2B
+      and Diffusion Policy with varying demonstration counts, shown in Figure 10.
+    quote:
+      paper: 2503x14734
+      page: 20
+      text: 'Figure 10: Average policy success rate on simulated manipulation tasks
+        with varying numbers of demonstrations.'
+- slug: dexmg-simulation-benchmark
+  kind: benchmarks
+  pref_label: DexMG simulation benchmark
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark based on DexMimicGen used to evaluate GR00T-N1-2B
+      and Diffusion Policy with varying demonstration counts, shown in Figure 10.
+    quote:
+      paper: 2503x14734
+      page: 20
+      text: 'Figure 10: Average policy success rate on simulated manipulation tasks
+        with varying numbers of demonstrations.'
+- slug: robocasa-post-training-evaluation
+  kind: benchmarks
+  pref_label: RoboCasa post-training evaluation
+  alt_labels: []
+  scope:
+  - text: A simulation environment (RoboCasa) used for post-training evaluation of
+      multi-view trajectory generation for GR00T N1.
+    quote:
+      paper: 2503x14734
+      page: 22
+      text: The first three rows shows an example of a multi-view trajectory generated
+        for the post-training in RoboCasa;
+- slug: pick-and-place-seen-average
+  kind: benchmarks
+  pref_label: Pick-and-Place Seen Average
+  alt_labels: []
+  scope:
+  - text: The average success rate across pick-and-place tasks with seen objects.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Pick-and-Place Seen Object Average
+- slug: pick-and-place-unseen-average
+  kind: benchmarks
+  pref_label: Pick-and-Place Unseen Average
+  alt_labels: []
+  scope:
+  - text: The average success rate across pick-and-place tasks with unseen objects.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Pick-and-Place Unseen Object Average
+- slug: pick-and-place-average
+  kind: benchmarks
+  pref_label: Pick-and-Place Average
+  alt_labels: []
+  scope:
+  - text: The overall average success rate across both seen and unseen pick-and-place
+      tasks.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Pick-and-Place Average
+- slug: articulated-average
+  kind: benchmarks
+  pref_label: Articulated Average
+  alt_labels: []
+  scope:
+  - text: The average success rate across articulated object manipulation tasks.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Articulated Average
+- slug: industrial-average
+  kind: benchmarks
+  pref_label: Industrial Average
+  alt_labels: []
+  scope:
+  - text: The average success rate across industrial manipulation tasks.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Industrial Average
+- slug: coordination-average
+  kind: benchmarks
+  pref_label: Coordination Average
+  alt_labels: []
+  scope:
+  - text: The average success rate across bimanual coordination tasks.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Coordination Average
+- slug: overall-average
+  kind: benchmarks
+  pref_label: Overall Average
+  alt_labels: []
+  scope:
+  - text: The overall average success rate across all real-world evaluation tasks.
+    quote:
+      paper: 2503x14734
+      page: 27
+      text: Average
+- slug: simulated-robot
+  kind: embodiments
+  pref_label: Simulated robot
+  alt_labels: []
+  scope:
+  - text: A generic simulated robot embodiment used for the RoboCasa Kitchen, DexMimicGen,
+      and GR-1 Tabletop simulation benchmarks.
+    quote:
+      paper: 2503x14734
+      page: 26
+      text: RoboCasa Kitchen (24 tasks, PnP = Pick-and-Place)
+- slug: gr00t-n1-real-world-evaluation
+  kind: benchmarks
+  pref_label: GR00T N1 real-world evaluation
+  alt_labels:
+  - GR00T N1 GR-1 humanoid evaluation
+  scope:
+  - text: Real-world deployment of GR00T N1 on the Fourier GR-1 humanoid robot for
+      language-conditioned bimanual manipulation tasks.
+    quote:
+      paper: 2503x14734
+      page: 2
+      text: The System 2 reasoning module is a pre-trained Vision-Language Model (VLM)
+        that runs at 10Hz on an NVIDIA L40 GPU.
+  broader:
+  - real-world-evaluation

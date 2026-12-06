@@ -11,6 +11,8 @@
 * [ALOHA scoop X into bowl real-world evaluation](benchmarks/aloha-scoop-x-into-bowl-real-world-evaluation.md) - a term
 * [ALOHA simulated evaluation](benchmarks/aloha-simulated-evaluation.md) - a term
 * [ALOHA user study](benchmarks/aloha-user-study.md) - a term
+* [Articulated Average](benchmarks/articulated-average.md) - a term
+* [Average](benchmarks/average.md) - a term
 * [Avg](benchmarks/avg.md) - a term
 * [Berkeley Bimanual](benchmarks/berkeley-bimanual.md) - a term
 * [Berkeley Coke](benchmarks/berkeley-coke.md) - a term
@@ -35,9 +37,12 @@
 * [Close Oven](benchmarks/close-oven.md) - a term
 * [Close the Drawer](benchmarks/close-the-drawer.md) - a term
 * [Close the microwave](benchmarks/close-the-microwave.md) - a term
+* [Coordination Average](benchmarks/coordination-average.md) - a term
 * [Cube Transfer](benchmarks/cube-transfer.md) - a term
 * [Data Diversity Ablation](benchmarks/data-diversity-ablation.md) - a term
 * [Data Quantity Ablation](benchmarks/data-quantity-ablation.md) - a term
+* [DexMG simulation benchmark](benchmarks/dexmg-simulation-benchmark.md) - a term
+* [DexMimicGen Cross-Embodiment Suite](benchmarks/dexmimicgen-cross-embodiment-suite.md) - a term
 * [Diffusion Policy main paper benchmark](benchmarks/diffusion-policy-main-paper-benchmark.md) - a term
 * [Distractor L1](benchmarks/distractor-l1.md) - a term
 * [DROID real-world evaluation](benchmarks/droid-real-world-evaluation.md) - a term
@@ -55,6 +60,11 @@
 * [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
+* [GR-1 Humanoid real-world evaluation](benchmarks/gr-1-humanoid-real-world-evaluation.md) - a term
+* [GR-1 Real-World Post-Training Evaluation](benchmarks/gr-1-real-world-post-training-evaluation.md) - a term
+* [GR-1 Real-World Pre-Training Evaluation](benchmarks/gr-1-real-world-pre-training-evaluation.md) - a term
+* [GR-1 Simulation Benchmark](benchmarks/gr-1-simulation-benchmark.md) - a term
+* [GR00T N1 real-world evaluation](benchmarks/gr00t-n1-real-world-evaluation.md) - a term
 * [Grasp carrot](benchmarks/grasp-carrot.md) - a term
 * [Grasp green cup](benchmarks/grasp-green-cup.md) - a term
 * [Grasp purple cup](benchmarks/grasp-purple-cup.md) - a term
@@ -62,6 +72,7 @@
 * [Grasp the Orange in the Plate](benchmarks/grasp-the-orange-in-the-plate.md) - a term
 * [Illumination L1](benchmarks/illumination-l1.md) - a term
 * [in-distribution](benchmarks/in-distribution.md) - a term
+* [Industrial Average](benchmarks/industrial-average.md) - a term
 * [Language-Table simulation](benchmarks/language-table-simulation.md) - a term
 * [LIBERO-100](benchmarks/libero-100.md) - a term
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
@@ -73,13 +84,18 @@
 * [MetaWorld Very Hard](benchmarks/metaworld-very-hard.md) - a term
 * [MetaWorld](benchmarks/metaworld.md) - a term
 * [Model Inference Speed (hz)](benchmarks/model-inference-speed-hz.md) - a term
+* [Object-to-Container Pick-and-Place](benchmarks/object-to-container-pick-and-place.md) - a term
 * [Octo Finetuning Evaluation](benchmarks/octo-finetuning-evaluation.md) - a term
 * [Octo Model Ablations](benchmarks/octo-model-ablations.md) - a term
 * [Open Cup](benchmarks/open-cup.md) - a term
 * [Open Oven](benchmarks/open-oven.md) - a term
 * [OpenVLA 29-task evaluation on WidowX and Google Robot](benchmarks/openvla-29-task-evaluation-on-widowx-and-google-robot.md) - a term
 * [out-of-distribution](benchmarks/out-of-distribution.md) - a term
+* [Overall Average](benchmarks/overall-average.md) - a term
 * [Person Recognition](benchmarks/person-recognition.md) - a term
+* [Pick-and-Place Average](benchmarks/pick-and-place-average.md) - a term
+* [Pick-and-Place Seen Average](benchmarks/pick-and-place-seen-average.md) - a term
+* [Pick-and-Place Unseen Average](benchmarks/pick-and-place-unseen-average.md) - a term
 * [Pick Bowl](benchmarks/pick-bowl.md) - a term
 * [Pick Brush](benchmarks/pick-brush.md) - a term
 * [Pick Coke Can Laying](benchmarks/pick-coke-can-laying.md) - a term
@@ -106,6 +122,9 @@
 * [Real-World Unseen evaluation](benchmarks/real-world-unseen-evaluation.md) - a term
 * [Realman real-world evaluation](benchmarks/realman-real-world-evaluation.md) - a term
 * [Reasoning](benchmarks/reasoning.md) - a term
+* [RoboCasa Kitchen](benchmarks/robocasa-kitchen.md) - a term
+* [RoboCasa post-training evaluation](benchmarks/robocasa-post-training-evaluation.md) - a term
+* [RoboCasa simulation benchmark](benchmarks/robocasa-simulation-benchmark.md) - a term
 * [RT-1 Generalization Evaluation](benchmarks/rt-1-generalization-evaluation.md) - a term
 * [RT-1 training evaluation](benchmarks/rt-1-training-evaluation.md) - a term
 * [Sauce Pouring real-world evaluation](benchmarks/sauce-pouring-real-world-evaluation.md) - a term
@@ -155,11 +174,13 @@
 * [A6000 GPU](embodiments/a6000-gpu.md) - a term
 * [ARX robot (bi-manual)](embodiments/arx-robot-bi-manual.md) - a term
 * [CALVIN simulated robot](embodiments/calvin-simulated-robot.md) - a term
+* [Fourier GR1](embodiments/fourier-gr1.md) - a term
 * [Language-Table simulated robot](embodiments/language-table-simulated-robot.md) - a term
 * [LIBERO simulated robot](embodiments/libero-simulated-robot.md) - a term
 * [MetaWorld simulated robot](embodiments/metaworld-simulated-robot.md) - a term
 * [Realman Robot](embodiments/realman-robot.md) - a term
 * [SimplerEnv simulated robot](embodiments/simplerenv-simulated-robot.md) - a term
+* [Simulated robot](embodiments/simulated-robot.md) - a term
 * [UR5](embodiments/ur5.md) - a term
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
@@ -191,3 +212,6 @@
 * [Unseen environments (Hard)](perturbations/unseen-environments-hard.md) - a term
 * [Unseen objects (Easy)](perturbations/unseen-objects-easy.md) - a term
 * [Unseen objects, unseen environment](perturbations/unseen-objects-unseen-environment.md) - a term
+* [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
+* [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term
+* [Turn Sink Spout](tasks/turn-sink-spout.md) - a term
