@@ -60,6 +60,7 @@
 * [Franka-Tabletop tasks](benchmarks/franka-tabletop-tasks.md) - a term
 * [Generalization Evaluation](benchmarks/generalization-evaluation.md) - a term
 * [Google Robot real-world evaluation](benchmarks/google-robot-real-world-evaluation.md) - a term
+* [Google Robot Simulation](benchmarks/google-robot-simulation.md) - a term
 * [GR-1 Humanoid real-world evaluation](benchmarks/gr-1-humanoid-real-world-evaluation.md) - a term
 * [GR-1 Real-World Post-Training Evaluation](benchmarks/gr-1-real-world-post-training-evaluation.md) - a term
 * [GR-1 Real-World Pre-Training Evaluation](benchmarks/gr-1-real-world-pre-training-evaluation.md) - a term
@@ -78,6 +79,13 @@
 * [LIBERO task suites](benchmarks/libero-task-suites.md) - a term
 * [Lifelong learning in decision making (LLDM)](benchmarks/lifelong-learning-in-decision-making-lldm.md) - a term
 * [Lift the red chili pepper](benchmarks/lift-the-red-chili-pepper.md) - a term
+* [ManiSkill2-All](benchmarks/maniskill2-all.md) - a term
+* [ManiSkill2-C-YCB](benchmarks/maniskill2-c-ycb.md) - a term
+* [ManiSkill2-EGAD](benchmarks/maniskill2-egad.md) - a term
+* [ManiSkill2-PickC](benchmarks/maniskill2-pickc.md) - a term
+* [ManiSkill2-S-YCB](benchmarks/maniskill2-s-ycb.md) - a term
+* [ManiSkill2-StackC](benchmarks/maniskill2-stackc.md) - a term
+* [ManiSkill2](benchmarks/maniskill2.md) - a term
 * [MetaWorld Easy](benchmarks/metaworld-easy.md) - a term
 * [MetaWorld Hard](benchmarks/metaworld-hard.md) - a term
 * [MetaWorld Medium](benchmarks/metaworld-medium.md) - a term
@@ -185,6 +193,7 @@
 * [Distractors](perturbations/distractors.md) - a term
 * [Instruction Following (Q2)](perturbations/instruction-following-q2.md) - a term
 * [Language grounding](perturbations/language-grounding.md) - a term
+* [match](perturbations/match.md) - a term
 * [Motion generalization (unseen positions/orientations)](perturbations/motion-generalization-unseen-positions-orientations.md) - a term
 * [Motion generalization](perturbations/motion-generalization.md) - a term
 * [Multi-human demonstrations](perturbations/multi-human-demonstrations.md) - a term
@@ -212,6 +221,8 @@
 * [Unseen environments (Hard)](perturbations/unseen-environments-hard.md) - a term
 * [Unseen objects (Easy)](perturbations/unseen-objects-easy.md) - a term
 * [Unseen objects, unseen environment](perturbations/unseen-objects-unseen-environment.md) - a term
+* [variant](perturbations/variant.md) - a term
 * [Industrial Object Manipulation](tasks/industrial-object-manipulation.md) - a term
 * [Multi-Agent Coordination](tasks/multi-agent-coordination.md) - a term
+* [Open close drawer](tasks/open-close-drawer.md) - a term
 * [Turn Sink Spout](tasks/turn-sink-spout.md) - a term

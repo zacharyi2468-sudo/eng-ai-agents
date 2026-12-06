@@ -27,6 +27,7 @@ papers:
   2501x15830: '2501.15830'
   2502x19645: '2502.19645'
   2503x14734: '2503.14734'
+  2503x19757: '2503.19757'
 terms:
 - slug: libero-100
   kind: benchmarks
@@ -2929,3 +2930,152 @@ terms:
         that runs at 10Hz on an NVIDIA L40 GPU.
   broader:
   - real-world-evaluation
+- slug: match
+  kind: perturbations
+  pref_label: match
+  alt_labels: []
+  scope:
+  - text: In-distribution evaluation scenario in SimplerEnv where test conditions
+      match the training distribution (denoted by 'match' column in results tables).
+    quote:
+      paper: 2503x19757
+      page: 5
+      text: match variant match variant match variant
+  broader:
+  - robotics/perturbations/perturbation
+- slug: variant
+  kind: perturbations
+  pref_label: variant
+  alt_labels: []
+  scope:
+  - text: Out-of-distribution evaluation scenario in SimplerEnv with variations in
+      background, texture, objects, and spatial positions (denoted by 'variant' column
+      in results tables).
+    quote:
+      paper: 2503x19757
+      page: 5
+      text: match variant match variant match variant
+  broader:
+  - robotics/perturbations/perturbation
+- slug: maniskill2
+  kind: benchmarks
+  pref_label: ManiSkill2
+  alt_labels: []
+  scope:
+  - text: A simulation benchmark with 20 manipulation task families and over 4M demonstration
+      frames, used to create a novel camera view generalization benchmark with 300K
+      random cameras.
+    quote:
+      paper: 2503x19757
+      page: 6
+      text: Leveraging ManiSkill2, we estab-
+- slug: maniskill2-all
+  kind: benchmarks
+  pref_label: ManiSkill2-All
+  alt_labels:
+  - All
+  scope:
+  - text: The aggregate suite in ManiSkill2 averaging across all task categories,
+      used as the primary metric in the ablation table.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: maniskill2-pickc
+  kind: benchmarks
+  pref_label: ManiSkill2-PickC
+  alt_labels:
+  - PickC
+  scope:
+  - text: A task suite in ManiSkill2 focusing on picking tasks, used to evaluate pick-and-place
+      performance.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: maniskill2-stackc
+  kind: benchmarks
+  pref_label: ManiSkill2-StackC
+  alt_labels:
+  - StackC
+  scope:
+  - text: A task suite in ManiSkill2 focusing on stacking tasks, used to evaluate
+      stacking performance.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: maniskill2-s-ycb
+  kind: benchmarks
+  pref_label: ManiSkill2-S-YCB
+  alt_labels:
+  - S-YCB
+  scope:
+  - text: A task suite in ManiSkill2 involving YCB objects, likely simplified or single-object
+      variants.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: maniskill2-c-ycb
+  kind: benchmarks
+  pref_label: ManiSkill2-C-YCB
+  alt_labels:
+  - C-YCB
+  scope:
+  - text: A task suite in ManiSkill2 involving YCB objects, likely complex or multi-object
+      variants.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: maniskill2-egad
+  kind: benchmarks
+  pref_label: ManiSkill2-EGAD
+  alt_labels:
+  - EGAD
+  scope:
+  - text: A task suite in ManiSkill2 based on the EGAD dataset for evaluating geometric
+      reasoning.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: '# obs # traj All PickC StackC S-YCB C-YCB EGAD'
+  broader:
+  - maniskill2
+- slug: open-close-drawer
+  kind: tasks
+  pref_label: Open close drawer
+  alt_labels: []
+  scope:
+  - text: A single-step task evaluating pull and push abilities by opening and closing
+      a drawer.
+    quote:
+      paper: 2503x19757
+      page: 7
+      text: We design the task "open/close the drawer"
+  broader:
+  - robotics/tasks/pushing
+- slug: google-robot-simulation
+  kind: benchmarks
+  pref_label: Google Robot Simulation
+  alt_labels: []
+  scope:
+  - text: A simulated Google Robot environment used to evaluate denoising steps for
+      diffusion policy inference.
+    quote:
+      paper: 2503x19757
+      page: 17
+      text: Table 12. The impact of the number of denoising steps (# Steps) of DDIM
+        on Google Robot Simulation during inference, trained with 1000 DDPM denoising
+        steps.
