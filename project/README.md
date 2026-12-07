@@ -1,3 +1,16 @@
+# Submission (Zachary Ibrahim, team `zai`)
+
+- **Demo video:** [CS370Demo.mp4](https://drive.google.com/file/d/1PauPEA6B67qSxSRVybBaW_JM-1KhIpFn/view?usp=sharing)
+- **Lake exports (shared Google Drive folder):** [https://drive.google.com/drive/folders/18J_RDL2JTNUZkvuy1xbwvm3fby9pStm-?usp=drive_link](https://drive.google.com/drive/folders/18J_RDL2JTNUZkvuy1xbwvm3fby9pStm-?usp=drive_link)
+  - `zai-261`: Submission 1, the kDB built from the 30 papers (git commit `24e4be6`)
+  - `zai-269`: Submission 2, after one ingest of LIBERO-Plus (2510.13626)
+- **Findings report (Submission 2):** [FINDINGS.md](FINDINGS.md), with the full list of changed rows and pages in
+  [FINDINGS-appendix-rows.md](FINDINGS-appendix-rows.md)
+- The kDB bundle (ontology, papers, annotated PDFs) is in [`kdb/`](kdb/); team ontology extensions
+  are in [`ontology-ext/`](ontology-ext/).
+
+To check an export: `uv run okf-restore "<Drive folder>/zai-269" restored`
+
 # Physical AI kDB agent
 
 A Pydantic AI agent that reads the 30 VLA papers into a grounded knowledge base (kDB) and answers
