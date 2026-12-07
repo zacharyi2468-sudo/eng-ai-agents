@@ -65,10 +65,18 @@ class AskDeps:
     ctx: Context
     tools: KdbTools
     terms: T.Terms
+    _media: dict | None = None  # sha256 -> paper id, read once per question
+    _titles: dict | None = None  # row iri -> title, read once per question
 
     @classmethod
     def of(cls, ctx: Context) -> AskDeps:
         return cls(ctx, KdbTools(ctx.root, ctx=ctx), T.Terms.load(ctx.root))
+
+    def media(self) -> dict:
+        if self._media is None:
+            self._media = {sha: re.sub(r"\.pdf$", "", name or "") for sha, name in
+                           self.ctx.lake.con.execute("SELECT sha256, name FROM kdb.media").fetchall()}
+        return self._media
 
 
 MAX_ROWS = 40
@@ -113,19 +121,20 @@ def _label(deps: AskDeps, iri) -> str | None:
 
 
 def _titles(deps: AskDeps) -> dict[str, str]:
-    out = {}
-    for table in ("models", "datasets", "papers"):
-        for r in _query(deps, f'SELECT iri, title FROM "{table}"'):
-            out[r["iri"]] = r["title"]
-    return out
+    if deps._titles is None:
+        out = {}
+        for table in ("models", "datasets", "papers"):
+            for r in _query(deps, f'SELECT iri, title FROM "{table}"'):
+                out[r["iri"]] = r["title"]
+        deps._titles = out
+    return deps._titles
 
 
 def _paper_of(deps: AskDeps, evidence) -> str | None:
     ev = json.loads(evidence) if isinstance(evidence, str) else (evidence or [])
     if not ev:
         return None
-    row = _query(deps, "SELECT name FROM kdb.media WHERE sha256 = ?", [ev[0].get("sha256")])
-    return re.sub(r"\.pdf$", "", row[0]["name"]) if row else None
+    return deps.media().get(ev[0].get("sha256"))
 
 
 def resolve_model(deps: AskDeps, name: str) -> list[str]:
